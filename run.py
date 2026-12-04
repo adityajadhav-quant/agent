@@ -41,6 +41,9 @@ Rules:
 - Put anything unverified or paywalled under "## Open questions".
 - Output ONLY the Markdown profile. The first line must be "# {name}".
 - No preamble, no note describing the profile or how it was compiled, and no dates of compilation.
+- Report what you found, not what you failed to find. Do not write lines such as "no published
+  KPI list was found"; if a section has little, write what is known and leave it short.
+- Do not write "see Open questions" or any other pointer to that section.
 """
 
 VERIFY_PROMPT = """You are a strict fact checker. Below is a profile of {name}.
@@ -57,6 +60,11 @@ Output rules:
 - Do not say what you checked or changed, before or after the profile.
 - No note describing the profile or how it was compiled, and no "Verified" or "Compiled" line.
 - No warning signs or emoji anywhere in the profile.
+- Report what you found, not what you failed to find. Do not write lines such as "no published
+  KPI list was found"; if a section has little, write what is known and leave it short.
+- Do not write "see Open questions" or any other pointer to that section.
+- Do not describe corrections or removals inside the sections; removed items go only under
+  "## Open questions".
 
 {profile}
 """

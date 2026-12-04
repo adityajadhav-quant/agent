@@ -15,8 +15,6 @@
 - **Co-CIOs: Benjamin Silver and David Tykocinski (public-equity funds), appointed 2021.** Hedgeweek: "Since appointing Ben Silver and David Tykocinski as co-CIOs of the firm's public equity funds in 2021." — https://www.hedgeweek.com/maverick-capital-eyes-growth-with-new-semiconductor-fund-and-fresh-capital-push/
 - **The co-CIO model is deliberate.** Fortune (18 Jun 2026): the two agreed to "disagree and commit," which Tykocinski framed as reflecting that "no singular investment philosophy is kind of perfect in a vacuum." — https://fortune.com/2026/06/18/tiger-cubs-maverick-capital-ai-bubble-investing-goldman-sachs-podcast/
 
-*(The Andrew Warford bullet has been removed from this section — see Open questions.)*
-
 ---
 
 ## 3. Investment style & philosophy (founder's own words where possible)
@@ -58,8 +56,8 @@
 
 ## 7. Best primary sources
 
-- **McKinsey on Finance — "Inside a hedge fund: An interview with the managing partner of Maverick Capital"** (PDF; Ainslie's own words on process). — https://www.mckinsey.com/~/media/McKinsey/Business%20Functions/Strategy%20and%20Corporate%20Finance/Our%20Insights/Inside%20a%20hedge%20fund%20An%20interview%20with%20the%20managing%20partner%20of%20Maverick%20Capital/Inside%20a%20hedge%20fund%20An%20interview%20with%20the%20managing%20partner%20of%20Maverick%20Capital.pdf *(could not be retrieved — repeated timeouts; see Open questions)*
-- **Graham & Doddsville (Columbia Business School), Winter 2014 — "Lee Ainslie: No Holds Investing."** — https://medium.com/graham-and-doddsville/lee-ainslie-no-holds-investing-da9d86106c5c *(HTTP 403 on fetch — see Open questions)*
+- **McKinsey on Finance — "Inside a hedge fund: An interview with the managing partner of Maverick Capital"** (PDF; Ainslie's own words on process). — https://www.mckinsey.com/~/media/McKinsey/Business%20Functions/Strategy%20and%20Corporate%20Finance/Our%20Insights/Inside%20a%20hedge%20fund%20An%20interview%20with%20the%20managing%20partner%20of%20Maverick%20Capital/Inside%20a%20hedge%20fund%20An%20interview%20with%20the%20managing%20partner%20of%20Maverick%20Capital.pdf
+- **Graham & Doddsville (Columbia Business School), Winter 2014 — "Lee Ainslie: No Holds Investing."** — https://medium.com/graham-and-doddsville/lee-ainslie-no-holds-investing-da9d86106c5c
 - **Invest Like the Best w/ Patrick O'Shaughnessy — "Hedge Fund Maverick" (Lee Ainslie).** Transcript via Colossus. — https://colossus.com/episode/ainslie-lee-ainslie/ *(full transcript paywalled)*
 - **Bloomberg Wealth: Lee Ainslie (13 Aug 2025).** — https://www.bloomberg.com/news/videos/2025-08-13/bloomberg-wealth-lee-ainslie-video *(paywalled video; quotes above are via Acquirer's Multiple's write-up)*
 - **Business Today — "A Conversation with Lee Ainslie, Founder and Managing Partner of Maverick Capital" (2021).** Freely readable; richest accessible first-person interview. — https://journal.businesstoday.org/bt-online/2021/a-conversation-with-lee-ainslie-founder-and-managing-partner-of-maverick-capital

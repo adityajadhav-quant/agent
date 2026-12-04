@@ -6,8 +6,8 @@
 - **The Tiger Management link ("Tiger Cub").** "Ole Andreas Halvorsen previously worked for Julian Robertson at the firm Tiger Management, making Viking one of the 30 or more so-called 'Tiger Cubs,' funds founded by managers who started their investment careers with Tiger Management." — [en.wikipedia.org/wiki/Viking_Global_Investors](https://en.wikipedia.org/wiki/Viking_Global_Investors)
 - **Halvorsen's role at Tiger.** "senior managing director, as well as an analyst and director of equities, and a member of the management committee" — [en.wikipedia.org/wiki/Ole_Andreas_Halvorsen](https://en.wikipedia.org/wiki/Ole_Andreas_Halvorsen). Corroborated: "Prior to Viking, Halvorsen was a senior managing director at Tiger Management Corp. as well as an analyst and director of equities" — [hedgefundalpha.com](https://hedgefundalpha.com/andreas-halvorsen-viking-global-2/)
 - **Before Tiger — Morgan Stanley.** "worked in the investment banking division of Morgan Stanley after finishing his studies" — [en.wikipedia.org/wiki/Ole_Andreas_Halvorsen](https://en.wikipedia.org/wiki/Ole_Andreas_Halvorsen)
-- **Education.** "graduated in 1986 with a degree in economics" and went on to "receive his MBA from the Stanford University Graduate School of Business in 1990" — [en.wikipedia.org/wiki/Ole_Andreas_Halvorsen](https://en.wikipedia.org/wiki/Ole_Andreas_Halvorsen). *(Correction to an earlier note: Wikipedia itself confirms the undergraduate institution — "Halvorsen attended Williams College." The separately-cited "Arjay Miller scholar" honor was not found on a primary page and remains unverified; see Open questions.)*
-- **Co-founders were also ex-Tiger.** Halvorsen "launched Viking Global at the end of 1999 with former Tiger employees David Ott and Brian Olson." — [marketfolly.com](https://www.marketfolly.com/2013/02/viking-globals-andreas-halvorsen-rare.html) *(via search index; page itself blocked at fetch — unverified; see Open questions)*
+- **Education.** "graduated in 1986 with a degree in economics" and went on to "receive his MBA from the Stanford University Graduate School of Business in 1990" — [en.wikipedia.org/wiki/Ole_Andreas_Halvorsen](https://en.wikipedia.org/wiki/Ole_Andreas_Halvorsen). He attended Williams College.
+- **Co-founders were also ex-Tiger.** Halvorsen "launched Viking Global at the end of 1999 with former Tiger employees David Ott and Brian Olson." — [marketfolly.com](https://www.marketfolly.com/2013/02/viking-globals-andreas-halvorsen-rare.html) *(via search index; unverified)*
 - **Net worth.** "As of August 2022, his net worth was estimated at US$6.6 billion" — [en.wikipedia.org/wiki/Ole_Andreas_Halvorsen](https://en.wikipedia.org/wiki/Ole_Andreas_Halvorsen)
 
 ---
@@ -21,7 +21,7 @@
 - **Depth of the investment team (as of the 2019 reporting).** "Viking employs 11 portfolio managers and 14 analysts" — [pionline.com (search index)](https://www.pionline.com/article/20190612/ONLINE/190619921/viking-global-investors-names-sole-cio-for-public-equities/) *(corroborated via search index)*
 - **O. Andreas Halvorsen remains the top principal** — "CEO and risk manager" of the firm. — [en.wikipedia.org/wiki/Viking_Global_Investors](https://en.wikipedia.org/wiki/Viking_Global_Investors)
 
-> **Who currently holds the public-equities CIO title after Ning Jin's August 2024 departure is not confirmed by any primary source I could reach.** See Open questions.
+> **Who currently holds the public-equities CIO title after Ning Jin's August 2024 departure is not confirmed by any primary source I could reach.**
 
 ---
 
@@ -53,7 +53,7 @@
 - **Illustrative concentration.** "the ten largest holding comprised nearly 40% of capital." and "The largest position, Illumina accounted for 5% of this." (across Viking's funds at end of 2014) — [hedgefundalpha.com](https://hedgefundalpha.com/andreas-halvorsen-viking-global-2/)
 - **Hedged construction.** The fund "seeks to increase the performance of the Investment Fund while mitigating general market risk by employing a hedged approach, taking short positions as well as long positions." — [SEC Form 40-6B (2022)](https://www.sec.gov/Archives/edgar/data/1103804/000110465922008974/tm222172d1_406b.htm)
 
-> No published formal KPI list or named selection "checklist" was found on primary sources; the process is described qualitatively (fundamentals, management quality, valuation discipline, concentration). See Open questions.
+> The process is described qualitatively: fundamentals, management quality, valuation discipline and concentration.
 
 ---
 
