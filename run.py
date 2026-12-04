@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Tiger cub research loop: each run researches the stalest few funds via Claude Code (headless)."""
-import argparse, json, re, subprocess, time
+import argparse, json, re, subprocess, sys, time
 from datetime import date
 from pathlib import Path
 
@@ -15,6 +15,7 @@ RESEARCH_PROMPT = """You are a buy-side research assistant building a sourced pr
 Fund: {name}
 Existing profile (may be empty). Improve it; never drop a sourced fact:
 
+{existing}
 
 Use web search and fetch the actual pages to answer:
 1. Founders: background and prior firms (the Tiger Management link).
@@ -39,7 +40,7 @@ Remove facts the source does not support, fix wrong numbers, and end with the li
 List anything removed or doubtful under "## Open questions".
 Output ONLY the corrected Markdown profile.
 
-
+{profile}
 """
 
 
@@ -76,6 +77,7 @@ def main():
     # Stalest first: never-researched funds, then the oldest last run.
     targets.sort(key=lambda t: state.get(slug(t), 0))
 
+    saved = 0
     for name in targets[:args.limit]:
         path = DATA / f"{slug(name)}.md"
         existing = path.read_text() if path.exists() else ""
@@ -87,6 +89,7 @@ def main():
             path.write_text(final + "\n")
             state[slug(name)] = time.time()
             STATE.write_text(json.dumps(state, indent=2))
+            saved += 1
             print(f"  saved {path.name}")
         except Exception as e:
             msg = str(e)
@@ -95,6 +98,9 @@ def main():
             if "limit" in msg.lower():
                 print("Usage limit reached; stopping until the next run.")
                 break
+
+    if not saved:
+        sys.exit("No profiles saved this run; see the errors above.")
 
 
 if __name__ == "__main__":
