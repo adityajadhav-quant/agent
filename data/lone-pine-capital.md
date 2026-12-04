@@ -6,7 +6,7 @@
 - Corroborated: *"Lone Pine Capital was established in 1997 by its president and portfolio manager, Stephen Mandel."* — https://en.wikipedia.org/wiki/Lone_Pine_Capital
 - **Name origin:** *"The firm was named after a pine tree on the Dartmouth College campus that survived a lightning strike in 1887."* — https://en.wikipedia.org/wiki/Lone_Pine_Capital
 - **Tiger Management link ("Tiger Cub"):** *"Mandel previously worked for Julian Robertson at the firm Tiger Management, making Lone Pine one of the 30 or more so-called 'Tiger Cubs'."* — https://en.wikipedia.org/wiki/Lone_Pine_Capital
-- **Prior firms / career:** Per aggregator profile — *"Senior Managing Director and Consumer Analyst at Tiger Management Corporation from 1990 till 1997, Mass-Market Retailing Analyst at Goldman Sachs from 1984 till 1990, and Senior Consultant at Mars and Company from 1982 till 1984."* — https://hedgefundalpha.com/stephen-mandel/ *(secondary/aggregator; see Open questions for ADV/primary confirmation)*
+- **Prior firms / career:** Per aggregator profile — *"Senior Managing Director and Consumer Analyst at Tiger Management Corporation from 1990 till 1997, Mass-Market Retailing Analyst at Goldman Sachs from 1984 till 1990, and Senior Consultant at Mars and Company from 1982 till 1984."* — https://hedgefundalpha.com/stephen-mandel/ *(aggregator)*
 - **Education:** *"graduated from Harvard Business School in 1982, Dartmouth College in 1978, and Phillips Academy in 1974."* — https://hedgefundalpha.com/stephen-mandel/ *(aggregator)*
 - **Reputation among peers:** Julian Robertson called him *"the greatest analyst of all time"*; Seth Klarman called him *"the best industry analyst I've ever met, who became the best long-short hedge fund manager of his generation."* — https://colossus.com/episode/lessons-from-steve-mandel/ (ep. dated 09/15/2025)
 
@@ -37,7 +37,7 @@ Transition and PM history:
 ## 4. Stock selection process — what they look for
 
 - **Management quality is central (Yale SOM talk, March 30, 2026):** article reports *"Mandel returned repeatedly to the centrality of management quality as an essential component of Lone Pine's investment decisions,"* and that *"Nearly every major investment mistake he has made traces back to a misjudgment of the people running a business,"* citing *"An early deep dive into Walmart that shaped his admiration for Sam Walton, and then into Costco's leadership team."* — https://som.yale.edu/story/2026/food-finance-stephen-mandel-founder-lone-pine-capital-evolving-markets-and-building *(paraphrase, not direct quote)*
-- **"The Home Depot test"** and **use of AI in equity research** are explicit discussion topics in a Sept 18, 2025 interview, but the specifics are paywalled (*"Login required to continue reading"*) — see **Open questions**. — https://hedgefundalpha.com/education/steve-mandel-lone-pine-podcast/
+- **"The Home Depot test"** and **use of AI in equity research** are explicit discussion topics in a Sept 18, 2025 interview, but the specifics are paywalled (*"Login required to continue reading"*). — https://hedgefundalpha.com/education/steve-mandel-lone-pine-podcast/
 
 ## 5. Size (Form ADV) and status
 
