@@ -1,1 +1,2 @@
 - 2026-12-04 **Egerton Capital**: research pass failed: You've hit your session limit · resets 6:30pm (UTC)
+- 2026-12-04 **Anomaly Capital**: fact-check pass failed: You've hit your session limit · resets 12am (UTC)
