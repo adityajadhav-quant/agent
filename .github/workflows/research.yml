@@ -5,6 +5,10 @@ on:
   workflow_dispatch:
 permissions:
   contents: write
+# One run at a time, so two runs never race to push results.
+concurrency:
+  group: tiger-research
+  cancel-in-progress: false
 jobs:
   research:
     runs-on: ubuntu-latest
@@ -18,15 +22,52 @@ jobs:
         with:
           python-version: "3.12"
       - run: npm install -g @anthropic-ai/claude-code
+      # Fail in seconds on a missing or expired token, before any research is paid for.
+      - name: Check Claude sign-in
+        timeout-minutes: 5
+        env:
+          CLAUDE_CODE_OAUTH_TOKEN: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
+        run: |
+          if [ -z "$CLAUDE_CODE_OAUTH_TOKEN" ]; then
+            echo "::error::The CLAUDE_CODE_OAUTH_TOKEN secret is missing."
+            exit 1
+          fi
+          claude -p "Reply with OK" --model haiku --max-turns 1
       - name: Research
+        # Stops before the job limit so the steps below still get to save the results.
+        timeout-minutes: 270
         env:
           CLAUDE_CODE_OAUTH_TOKEN: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
         run: python run.py --limit 3
+      # A copy of the results that survives even if the push below fails.
+      - name: Upload results
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: research-results-${{ github.run_id }}-${{ github.run_attempt }}
+          path: |
+            data/
+            state.json
+            needs_human.md
+          if-no-files-found: ignore
       - name: Commit results
         if: always()
         run: |
           git config user.name "research-bot"
           git config user.email "research-bot@users.noreply.github.com"
           for f in data state.json needs_human.md; do [ -e "$f" ] && git add "$f"; done
-          git diff --cached --quiet || git commit -m "Research run $(date -u +%F-%H%M)"
-          git push
+          if git diff --cached --quiet; then
+            echo "Nothing to commit."
+            exit 0
+          fi
+          git commit -m "Research run $(date -u +%F-%H%M)"
+          # main may have moved while the run was going: rebase onto it, then push.
+          for attempt in 1 2 3; do
+            if git pull --rebase origin "${{ github.ref_name }}" && git push origin "HEAD:${{ github.ref_name }}"; then
+              exit 0
+            fi
+            echo "Push attempt $attempt failed; retrying."
+            sleep 10
+          done
+          echo "::error::Could not push the results. Download them from the run's artifacts."
+          exit 1
