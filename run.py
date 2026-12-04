@@ -5,10 +5,11 @@ from datetime import date
 from pathlib import Path
 
 ROOT = Path(__file__).parent
-DATA = ROOT / "data"
-STATE = ROOT / "state.json"
-TARGETS = ROOT / "targets.txt"
-NEEDS_HUMAN = ROOT / "needs_human.md"
+FUNDS = ROOT / "funds.txt"                          # the funds to research, one per line
+PROFILES = ROOT / "profiles"                        # one Markdown profile per fund
+STATUS = ROOT / "status"
+LAST_RESEARCHED = STATUS / "last_researched.json"   # when each fund was last researched
+FAILURES = STATUS / "failures.md"                   # funds that failed and need a look
 PASS_TIMEOUT = 1800  # seconds allowed for one research or fact-check pass
 
 RESEARCH_PROMPT = """You are a buy-side research assistant building a sourced profile of a hedge fund.
@@ -154,8 +155,8 @@ def ask_claude(prompt, max_turns, label):
     return text
 
 
-def log_needs_human(name, msg):
-    with NEEDS_HUMAN.open("a") as f:
+def log_failure(name, msg):
+    with FAILURES.open("a") as f:
         f.write(f"- {date.today()} **{name}**: {msg}\n")
 
 
@@ -165,11 +166,12 @@ def main():
     ap.add_argument("--max-turns", type=int, default=40, help="agent steps per pass")
     args = ap.parse_args()
 
-    DATA.mkdir(exist_ok=True)
-    NEEDS_HUMAN.touch()
-    state = json.loads(STATE.read_text()) if STATE.exists() else {}
+    PROFILES.mkdir(exist_ok=True)
+    STATUS.mkdir(exist_ok=True)
+    FAILURES.touch()
+    state = json.loads(LAST_RESEARCHED.read_text()) if LAST_RESEARCHED.exists() else {}
 
-    targets = [t.strip() for t in TARGETS.read_text().splitlines()
+    targets = [t.strip() for t in FUNDS.read_text().splitlines()
                if t.strip() and not t.startswith("#")]
     # Stalest first: never-researched funds, then the oldest last run.
     targets.sort(key=lambda t: state.get(slug(t), 0))
@@ -178,7 +180,7 @@ def main():
     batch = targets[:args.limit]
     log(f"This run: {', '.join(batch)}")
     for i, name in enumerate(batch, 1):
-        path = DATA / f"{slug(name)}.md"
+        path = PROFILES / f"{slug(name)}.md"
         existing = path.read_text() if path.exists() else ""
         log(f"\n[{i}/{len(batch)}] {name}: {'updating existing profile' if existing else 'new profile'}")
         try:
@@ -192,12 +194,12 @@ def main():
                 log(f"  fact-check note: {note[:600]}")
             path.write_text(final + "\n")
             state[slug(name)] = time.time()
-            STATE.write_text(json.dumps(state, indent=2))
+            LAST_RESEARCHED.write_text(json.dumps(state, indent=2))
             saved += 1
             log(f"  saved {path.name} ({len(final.split())} words)")
         except Exception as e:
             msg = str(e)
-            log_needs_human(name, msg[:300])
+            log_failure(name, msg[:300])
             log(f"  failed: {msg[:200]}")
             if "limit" in msg.lower():
                 log("Usage limit reached; stopping until the next run.")

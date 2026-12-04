@@ -9,7 +9,7 @@ what they look for, how they build a long/short book, and where to hear it in th
 This repo does two things:
 
 1. **Automated profiles.** A scheduled job researches a few funds at a time on the web,
-   fact-checks its own output, and saves a sourced Markdown profile per fund in `data/`.
+   fact-checks its own output, and saves a sourced Markdown profile per fund in `profiles/`.
 2. **Research notes.** The sections below collect what has been learned so far and the best
    sources to read and watch.
 
@@ -66,7 +66,7 @@ The fullest public list is
 [Wikipedia's list of Tiger cubs](https://en.wikipedia.org/wiki/List_of_Tiger_Cubs_(finance)).
 Its status column can be out of date.
 
-The funds this repo researches are in [`targets.txt`](targets.txt).
+The funds this repo researches are in [`funds.txt`](funds.txt).
 
 ## What the cubs have in common
 
@@ -150,14 +150,25 @@ podcasts are the main sources.
 
 ## How the automated research works
 
-| File | Purpose |
-| --- | --- |
-| `targets.txt` | Funds to research, one per line. Lines starting with `#` are ignored. |
-| `run.py` | Researches the funds that were researched least recently: a research pass, then a fact-checking pass. Both run on Claude Opus through Claude Code. |
-| `.github/workflows/research.yml` | Runs `run.py --limit 3` every 6 hours on GitHub Actions and commits the results. |
-| `data/<fund>.md` | The profile for each fund. Each run improves the existing one. |
-| `state.json` | When each fund was last researched, which decides who goes next. |
-| `needs_human.md` | Log of failed runs that need a look. |
+```
+funds.txt                      the funds to research, one per line
+profiles/                      one sourced Markdown profile per fund
+status/last_researched.json    when each fund was last researched
+status/failures.md             funds that failed and need a look
+run.py                         the research script
+.github/workflows/research.yml the schedule that runs it
+```
+
+- **`funds.txt`**: lines starting with `#` are ignored.
+- **`profiles/`**: each run improves the existing profile for a fund.
+- **`status/last_researched.json`**: decides which funds go next. Keep it; without it the
+  rotation starts over.
+- **`status/failures.md`**: one line per failure with the date, the fund and the reason.
+  Empty means every fund so far succeeded.
+- **`run.py`**: researches the funds that were researched least recently: a research pass,
+  then a fact-checking pass. Both run on Claude Opus through Claude Code.
+- **`research.yml`**: runs `run.py --limit 3` every 6 hours on GitHub Actions and commits the
+  results.
 
 Each profile covers the founders and their Tiger link, current investment leadership, style and
 philosophy, stock selection process, size and status, reported performance, and the best
@@ -168,11 +179,11 @@ With 19 funds and 3 per run every 6 hours, a full cycle takes about two days.
 ## Day to day
 
 - **Get the latest results:** `git pull`. The job commits to `main`, so pull before you push.
-- **Add or remove funds:** edit `targets.txt` and push.
+- **Add or remove funds:** edit `funds.txt` and push.
 - **Change the pace:** edit the `cron` line or `--limit` in `.github/workflows/research.yml`.
 - **Run it now:** Actions → tiger-research → Run workflow.
 - **Pause it:** Actions → tiger-research → `...` → Disable workflow.
-- **Check for failures:** read `needs_human.md` and the Actions run logs.
+- **Check for failures:** read `status/failures.md` and the Actions run logs.
 
 ## Things to know
 
@@ -184,4 +195,4 @@ With 19 funds and 3 per run every 6 hours, a full cycle takes about two days.
 - **Token:** the job signs in with the `CLAUDE_CODE_OAUTH_TOKEN` repository secret, which lasts
   one year. When runs start failing with a sign-in error, create a new one with
   `claude setup-token` and update the secret.
-- **Visibility:** this repo is public, so the profiles in `data/` are public too.
+- **Visibility:** this repo is public, so the profiles in `profiles/` are public too.
