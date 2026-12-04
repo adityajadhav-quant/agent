@@ -1,6 +1,6 @@
 # Lone Pine Capital
 
-## 1. Founders — background and prior firms (Tiger link)
+## 1. Founders — background and prior firms
 
 - **Founded 1997 by Stephen (Steve) Mandel, Jr.** Firm site: *"Founded by Steve Mandel"* and *"Lone Pine is a research-driven, fundamental equity investor founded in 1997."* — https://www.lonepinecapital.com/story/
 - Corroborated: *"Lone Pine Capital was established in 1997 by its president and portfolio manager, Stephen Mandel."* — https://en.wikipedia.org/wiki/Lone_Pine_Capital
