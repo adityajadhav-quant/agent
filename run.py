@@ -30,7 +30,12 @@ Use web search and fetch the actual pages to answer:
 Rules:
 - Every fact needs a source URL and a short exact quote from that page. No source, no fact.
 - Prefer primary sources (firm site, SEC filings, transcripts) over aggregators.
-- If sources conflict, keep both and flag the conflict.
+- Size and performance: these are private firms, so figures differ by source and date and
+  only need to be right in the ballpark. Give one figure from the source you trust most
+  (the firm or a regulatory filing first, then established financial press), with its date.
+  Do not list competing figures or add conflict flags or caveats about them.
+- If sources disagree on other facts, state the better-supported version in plain words.
+- No warning signs or emoji anywhere in the profile.
 - Put anything unverified or paywalled under "## Open questions".
 - Output ONLY the Markdown profile. The first line must be "# {name}".
 - No preamble, no note describing the profile or how it was compiled, and no dates of compilation.
@@ -40,11 +45,15 @@ VERIFY_PROMPT = """You are a strict fact checker. Below is a profile of {name}.
 For each fact, fetch its cited URL and check that the quote supports the claim.
 Remove facts the source does not support and fix wrong numbers.
 List anything removed or doubtful under "## Open questions".
+Size and performance figures for private firms differ by source and date and only need to be
+right in the ballpark: keep one figure from the most trustworthy source and its date, and do
+not add conflict flags, caveats or open questions about competing figures.
 
 Output rules:
 - Output ONLY the corrected Markdown profile. The first line must be "# {name}".
 - Do not say what you checked or changed, before or after the profile.
 - No note describing the profile or how it was compiled, and no "Verified" or "Compiled" line.
+- No warning signs or emoji anywhere in the profile.
 
 {profile}
 """

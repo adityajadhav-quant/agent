@@ -45,12 +45,6 @@ Transition and PM history:
 - **Status:** Active, SEC-registered investment adviser, headquartered in Greenwich, Connecticut. — https://www.wealthmetrica.com/advisors/lone-pine-capital-llc-156602
 - **Outflows context:** the firm *"faced a wave of client redemptions over the past 18 months,"* with *"clients pulling roughly $3bn from the firm in the 12 months ending July 2023."* — https://www.hedgeweek.com/lone-pine-bounces-back-in-2023/ (Jan 12, 2024)
 
-> **Conflict flag — AUM figures vary by date/source:**
-> - **$21.6B** — Form ADV filed March 30, 2026 (https://www.wealthmetrica.com/advisors/lone-pine-capital-llc-156602)
-> - **"As of October 2025, Lone Pine Capital reported $19 billion under management."** — https://en.wikipedia.org/wiki/Lone_Pine_Capital
-> - A **"$35.5 billion … Form ADV … filed March 31, 2023"** figure appeared in one search summary; it is **not** confirmed against the current ADV and appears stale/possibly mis-attributed. Treat as unverified (see Open questions).
-> $21.6B and $19B kept pending direct reading of the SEC Form ADV PDF (did not parse on fetch).
-
 ## 6. Publicly reported performance
 
 - **2022:** Cypress *"top losses of 38%"*; Cascade *"top losses of 42%."* — https://www.hedgeweek.com/lone-pine-bounces-back-in-2023/
@@ -63,12 +57,9 @@ Transition and PM history:
 
 - **Removed — concentration figures unsupported by cited source.** The claim *"20-25 stocks, top 10 holdings ≈57% of assets"* was cited to https://www.daytrading.com/stephen-mandel, but that page contains no such numbers (it only says the firm *"concentrates its capital in a select group of companies"*). Removed pending a source that actually states the figures.
 - **Removed — qualitative-screen list unsupported by cited source.** The list *"management caliber, growth potential, favorable unit economics, high margin profiles, durable competitive advantages, franchise value, and alignment with secular trends"* was cited to the Acquirer's Multiple page, but that page does not contain it (it only discusses technological/managerial/regulatory "change"). Removed.
-- **Removed — "~US$17 billion (early 2025)" AUM line.** Cited to Wikipedia, but the current Wikipedia page fetch does not contain this figure (only the "$19 billion as of October 2025" figure). Removed from the AUM conflict block.
 - **Removed from verified performance — 2026 intra-year swing (+44% H1 → +0.6% through Sept; Cypress −30% Q3).** The sole citation (https://x.com/_Investinq/status/2109666660831404122) returned HTTP 402 and could not be fetched; it is a social post citing Bloomberg. Needs the primary Bloomberg/investor-letter source before use.
 - **Removed from verified performance — 2024 (+36%, ~$5bn gains).** Rested on an uncited search summary; no primary source located. Needs a primary Bloomberg/investor-letter source.
 - **Granat departure date attribution corrected.** The Atreides Hedgeweek article does **not** contain the verbatim "February 1, 2027" date (it says Granat is "expected to join Atreides early next year"); the Feb 1, 2027 date is sourced from the firm team-page note instead. Attribution adjusted above.
 - **Rahul Anne "effective start of 2026" parenthetical dropped.** Not confirmed in the Feb 12, 2026 Hedgeweek article, which states only that he was "promoted…to portfolio manager." Effective date needs confirmation.
-- **Form ADV figures not read directly.** The SEC ADV PDF (CRD 156602) returned as unparsed binary on fetch; the **$21.6B / 17 accounts (filed 2026-03-30)** figure comes from an RIA aggregator reading the ADV, not the filing itself. *Action: open https://reports.adviserinfo.sec.gov/reports/ADV/156602/PDF/156602.pdf and read Item 5.F directly.*
-- **"$35.5B / ADV filed 2023-03-31"** figure unconfirmed and likely stale — not found in the current ADV aggregator reading.
 - **"The Home Depot test," AI-in-research methodology, and short-selling views** — topics confirmed in the Sept 18, 2025 Hedge Fund Alpha interview, but substance is behind *"Login required to continue reading."* Needs the full transcript. https://hedgefundalpha.com/education/steve-mandel-lone-pine-podcast/
 - **Exact prior-firm dates and titles** for Mandel (Tiger 1990–1997, Goldman 1984–1990, Mars 1982–1984) and his education dates come from an aggregator; confirm via a primary bio/ADV.
