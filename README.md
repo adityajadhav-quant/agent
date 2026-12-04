@@ -6,13 +6,6 @@ Julian Robertson at Tiger Management, and the "grand-cubs" founded by their alum
 The goal is to understand how these investors actually pick stocks: who runs each firm,
 what they look for, how they build a long/short book, and where to hear it in their own words.
 
-This repo does two things:
-
-1. **Automated profiles.** A scheduled job researches a few funds at a time on the web,
-   fact-checks its own output, and saves a sourced profile per fund in `profiles/` and a
-   readable write-up in `briefs/`.
-2. **Research notes.** The sections below collect what has been learned so far and the best
-   sources to read and watch.
 
 ## The Tiger family
 
@@ -111,7 +104,6 @@ The fullest public list is
 [Wikipedia's list of Tiger cubs](https://en.wikipedia.org/wiki/List_of_Tiger_Cubs_(finance)).
 Its status column can be out of date.
 
-The funds this repo researches are in [`funds.txt`](funds.txt).
 
 ## What the cubs have in common
 
@@ -190,59 +182,3 @@ Video titles are as listed on YouTube. These are leads to watch, not yet summari
 - Harvard Business School case: *Maverick Capital* (204-013), on growth and portfolio construction
 - Harvard Business School case: *Viking Global Investors: Public Heritage, Private Opportunities* (2023)
 
-None of the big cubs has written a book on their own process, which is why talks, letters and
-podcasts are the main sources.
-
-## How the automated research works
-
-```
-funds.txt                      the funds to research, one per line
-profiles/                      one sourced fact sheet per fund, with exact quotes and links
-briefs/                        one readable write-up per fund and its founder
-status/last_researched.json    when each fund was last researched
-status/failures.md             funds that failed and need a look
-run.py                         the research script
-.github/workflows/research.yml the schedule that runs it
-```
-
-- **`funds.txt`**: lines starting with `#` are ignored.
-- **`profiles/`**: each run improves the existing profile for a fund.
-- **`briefs/`**: the founder's story, how they invest, their lessons, and a section on each
-  current investment leader. Written from the fact-checked profile only, so nothing is added that the
-  profile does not support. Start here to read about a fund; go to the profile for the evidence.
-- **`status/last_researched.json`**: decides which funds go next. Keep it; without it the
-  rotation starts over.
-- **`status/failures.md`**: one line per failure with the date, the fund and the reason.
-  Empty means every fund so far succeeded.
-- **`run.py`**: researches the funds that were researched least recently: a research pass,
-  a fact-checking pass, then a pass that writes the brief. All run on Claude Opus through
-  Claude Code.
-- **`research.yml`**: runs `run.py --limit 3` every 6 hours on GitHub Actions and commits the
-  results.
-
-Each profile covers the founders and their Tiger link, current investment leadership, style and
-philosophy, stock selection process, size and status, reported performance, and the best
-primary sources. Every fact must carry a source link and a short quote from that page.
-
-With 19 funds and 3 per run every 6 hours, a full cycle takes about two days.
-
-## Day to day
-
-- **Get the latest results:** `git pull`. The job commits to `main`, so pull before you push.
-- **Add or remove funds:** edit `funds.txt` and push.
-- **Change the pace:** edit the `cron` line or `--limit` in `.github/workflows/research.yml`.
-- **Run it now:** Actions → tiger-research → Run workflow.
-- **Pause it:** Actions → tiger-research → `...` → Disable workflow.
-- **Check for failures:** read `status/failures.md` and the Actions run logs.
-
-## Things to know
-
-- **Accuracy:** profiles are AI-generated. The fact-checking pass removes unsupported claims,
-  but check the cited sources before relying on any fact. The notes in this README are
-  hand-compiled and dated; firm sizes and leadership change.
-- **Usage:** runs draw from the same Claude subscription limits as your own use, and Opus uses
-  them faster. If a limit is hit, the run stops and retries at the next scheduled time.
-- **Token:** the job signs in with the `CLAUDE_CODE_OAUTH_TOKEN` repository secret, which lasts
-  one year. When runs start failing with a sign-in error, create a new one with
-  `claude setup-token` and update the secret.
-- **Visibility:** this repo is public, so the profiles in `profiles/` are public too.
