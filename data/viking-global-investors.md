@@ -95,7 +95,7 @@
 
 ---
 
-## Open questions (unverified, paywalled, or conflicting)
+## Open questions (unverified or paywalled)
 
 - **Corrected — Ning Jin departure.** A prior draft cited the Yahoo Finance article for "co-chief investment officer for roughly a decade, departed in early 2024." The source does not support this; it says "the former chief investment officer of Viking, left the firm in August 2024 to start his own fund, Avantyr Capital." Date corrected to **August 2024** and the "co-CIO for a decade" characterization removed (he was co-CIO only 2017–2019, then sole CIO 2019–2024).
 - **Current public-equities CIO.** After Ning Jin's August 2024 departure, no primary source retrieved names the current CIO. Needs confirmation from the firm or the latest Form ADV Part 1 schedules.

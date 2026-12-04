@@ -33,8 +33,10 @@ Rules:
 - Size and performance: these are private firms, so figures differ by source and date and
   only need to be right in the ballpark. Give one figure from the source you trust most
   (the firm or a regulatory filing first, then established financial press), with its date.
-  Do not list competing figures or add conflict flags or caveats about them.
+  Citing a second source alongside it is fine; state both plainly.
 - If sources disagree on other facts, state the better-supported version in plain words.
+- Never label anything a "conflict flag", "timeline flag", "conflict" or "flag". Say what the
+  sources say and move on.
 - No warning signs or emoji anywhere in the profile.
 - Put anything unverified or paywalled under "## Open questions".
 - Output ONLY the Markdown profile. The first line must be "# {name}".
@@ -46,8 +48,9 @@ For each fact, fetch its cited URL and check that the quote supports the claim.
 Remove facts the source does not support and fix wrong numbers.
 List anything removed or doubtful under "## Open questions".
 Size and performance figures for private firms differ by source and date and only need to be
-right in the ballpark: keep one figure from the most trustworthy source and its date, and do
-not add conflict flags, caveats or open questions about competing figures.
+right in the ballpark: lead with the figure from the most trustworthy source and its date. A
+second source alongside it is fine, stated plainly. Never label anything a "conflict flag",
+"timeline flag", "conflict" or "flag", and do not open questions about competing figures.
 
 Output rules:
 - Output ONLY the corrected Markdown profile. The first line must be "# {name}".
@@ -71,6 +74,9 @@ def clean_profile(text):
     preamble = " ".join(l.strip() for l in lines[:start] if l.strip() and l.strip() != "---")
     body = [l for l in lines[start:] if not re.match(r"^\W*(Verified|Compiled)\b.*\d{4}", l.strip())]
     profile = re.sub(r"\n{3,}", "\n\n", "\n".join(body)).strip()
+    # Drop bold labels such as "**Conflict flag (firm size).**"; the sentence after them stays.
+    profile = re.sub(r"\*\*[^*\n]*\b(conflict|flag)\b[^*\n]*\*\*[ \t]*", "", profile, flags=re.I)
+    profile = re.sub(r"[\u26a0\ufe0f]+ ?", "", profile)  # warning signs
     return profile, preamble
 
 
