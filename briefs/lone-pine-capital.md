@@ -46,7 +46,7 @@ The firm launched its long/short strategy in 1998, moved to a multi-portfolio-ma
 ## Lessons and mistakes
 
 - **Most mistakes are about people.** He traces nearly every major investment mistake to misjudging the people running a business ([Yale SOM](https://som.yale.edu/story/2026/food-finance-stephen-mandel-founder-lone-pine-capital-evolving-markets-and-building)).
-- **Separate capital budgets shrink positions.** When portfolio managers each ran their own slice of capital, positions came out too small, so the firm moved to a looser, debate-driven arrangement.
+- **Size the best ideas against the whole fund.** Early on, the healthcare portfolio manager would not put 5% of the fund into a high-conviction idea, because that could be half of the capital she ran. Mandel saw this as a flaw that held returns back. The firm moved to a looser set-up in which portfolio managers debate ideas against each other and size them across the whole portfolio.
 - **Match your liabilities to your assets.** From Tiger: avoid heavy leverage and do not promise investors more liquidity than the holdings can give.
 - **Hold your discipline in a boom.** He admits the firm has had its moments of excitement and fear of missing out. He expects the AI boom to waste a lot of capital, as the dot-com boom did, even while it funds a few great companies.
 
@@ -57,6 +57,40 @@ The firm launched its long/short strategy in 1998, moved to a multi-portfolio-ma
 Mandel designed Lone Pine to survive its founder: ownership is spread widely, offices are the same size, and junior staff get the better views ([Yale SOM](https://som.yale.edu/story/2026/food-finance-stephen-mandel-founder-lone-pine-capital-evolving-markets-and-building)). He says keeping good people comes down to three things: they enjoy the work, the workplace is pleasant, and there is real economic opportunity ([A Letter a Day transcript](https://aletteraday.substack.com/p/letter-298-steve-mandel-paul-buser)).
 
 He handed portfolio management to co-CIOs in 2019 and is now founder and executive chairman. The firm's team page lists David Craver and Rahul Anne as co-CIOs and Paul Eisenstein as director of research ([Lone Pine](https://www.lonepinecapital.com/team/)). Anne was promoted to portfolio manager in early 2026, the firm's first such appointment in more than a decade. Kelly Granat, co-CIO alongside Craver until then, is leaving to become president and co-CIO of Atreides ([Hedgeweek](https://hedgeweek.com/news/atreides-taps-lone-pine-co-cio-in-senior-leadership-hire)). Mala Gaonkar, another long-time portfolio manager, left in 2022 to start SurgoCap ([Hedgeweek](https://hedgeweek.com/news/lone-pine-names-new-pm-as-senior-investors-depart-to-launch-new-funds)).
+
+## David Craver, co-CIO
+
+Craver has been at Lone Pine since 1998 and has worked alongside Mandel since their Tiger days, about 33 years. He grew up in South Carolina and went to public school. Julian Robertson was his first boss; Mandel is the investor he says he admires most.
+
+- **What Robertson taught him.** Looking in the rear-view mirror is the wrong way to see the world. He watched Robertson change position when the facts changed, and he calls his own willingness to change his mind his greatest strength.
+- **What Mandel taught him.** To trust his own instincts, advice he says Mandel repeated in reviews for roughly 25 years.
+- **How he learned the craft.** By studying retailers as they expanded from state to state, mapping the store roll-outs and working out the economics of each store.
+- **Style.** He describes himself as a growth-at-a-reasonable-price investor. He wants companies with a moat and a long-term tailwind that he can hold for years. His test: if the market closed tomorrow and reopened in three years, what would you want to own?
+- **Edge.** A small team working on a few big questions about how industries will look in three to five years. He says he does not care whether a company beats the quarter.
+- **Risk.** Knowing the companies is the main control. The long book is concentrated, there is no pair trading, and the short book is smaller than it used to be, aimed at industries where value is being destroyed and unrelated to the longs.
+- **How markets have changed.** Passive funds take no view on valuation and multi-strategy funds play a levered, relative game, so single-stock moves around news are often bigger than the news deserves. He sees that as the opportunity for fundamental research.
+- **On AI.** He is bullish on the build-out and watches three things: models keep improving with more computing power, demand for capacity exceeds supply, and companies he trusts are already getting real efficiency gains. His next theme, which he calls "revenge of the dinosaurs", is large established companies cutting costs with AI.
+
+([Goldman Sachs Great Investors, January 2026](https://www.goldmansachs.com/pdfs/insights/goldman-sachs-exchanges/fundamentals-still-matter-lone-pines-david-craver/transcript.pdf))
+
+## Kelly Granat, co-CIO until 2026
+
+Granat started as an analyst at JP Morgan and worked at Gilbert Global Equity Partners, Chilton Investment Company and Angelo, Gordon before Lone Pine. Mandel describes her as strong with people and quick to spot new trends, and Craver as the broadest thinker at the level of the whole portfolio ([A Letter a Day transcript](https://aletteraday.substack.com/p/letter-298-steve-mandel-paul-buser)). She is leaving to become president and co-CIO of Atreides.
+
+- **Why public markets.** So much trading is now passive or algorithmic that a research-driven fund finds plenty of mispricing.
+- **Research.** Bottom-up and independent: the firm's own work, third-party data, time with management, and research on the people it backs.
+- **Judging management.** She looks at how leaders motivate, keep and pay their teams and how they deal with investors, and weighs that as heavily as the financials.
+- **Position sizing.** Results days now turn on outside data and whisper numbers as much as the reported figures, so she sizes positions with room to add when a stock is knocked down.
+- **Consensus can be right.** She points to Apple as a winner that was consensus for years.
+- **On AI.** The largest companies have the scale, data and cash to fund the spending, and are not priced like the late-1990s leaders. Her view is that value will end up at the application layer, though she is unsure of the timing.
+- **On China.** Lone Pine once had as much as a quarter of the fund there and has been out for about three years. Her main concern is regulatory risk that cannot be priced.
+- **Hiring.** Curiosity first, then resilience, then a balance of intellect and people skills.
+
+([Milken panel transcript, A Letter a Day](https://aletteraday.substack.com/p/letter-262-kelly-granat-2024))
+
+## Rahul Anne, co-CIO
+
+Anne has spent a decade at Lone Pine and worked at KKR and Goldman Sachs before that. He was promoted to portfolio manager in early 2026 and is now listed as co-CIO alongside Craver ([Hedgeweek](https://hedgeweek.com/news/lone-pine-names-new-pm-as-senior-investors-depart-to-launch-new-funds); [Lone Pine](https://www.lonepinecapital.com/team/)).
 
 ## The firm today
 
@@ -72,5 +106,7 @@ In the interviews above he names people, not books: Julian Robertson for the cra
 
 - [Lessons from Steve Mandel](https://colossus.com/episode/lessons-from-steve-mandel/), Joys of Compounding, September 2025. Full transcript at [A Letter a Day](https://aletteraday.substack.com/p/letter-298-steve-mandel-paul-buser).
 - [Investing Behind Change](https://www.joincolossus.com/episodes/17309631/mandel-investing-behind-change), Invest Like the Best, July 2021.
+- [Fundamentals Still Matter](https://www.goldmansachs.com/pdfs/insights/goldman-sachs-exchanges/fundamentals-still-matter-lone-pines-david-craver/transcript.pdf), David Craver on Goldman Sachs Great Investors, January 2026.
+- [Kelly Granat on a Milken Institute panel](https://aletteraday.substack.com/p/letter-262-kelly-granat-2024), transcript.
 - [Yale SOM write-up of his March 2026 talk](https://som.yale.edu/story/2026/food-finance-stephen-mandel-founder-lone-pine-capital-evolving-markets-and-building).
 - The sourced fact sheet with exact quotes: [profiles/lone-pine-capital.md](../profiles/lone-pine-capital.md).

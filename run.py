@@ -22,7 +22,9 @@ Existing profile (may be empty). Improve it; never drop a sourced fact:
 
 Use web search and fetch the actual pages to answer:
 1. Founders: background and prior firms (the Tiger Management link).
-2. Current investment leadership: CIO, co-CIOs, key portfolio managers.
+2. Current investment leadership: CIO, co-CIOs, deputies and key portfolio managers. For each
+   one, in depth: background and career path, when they joined, what they cover, and their own
+   views on investing from interviews, podcasts, panels and letters (search for each by name).
 3. Investment style and philosophy, in the founders' own words where possible.
 4. Stock selection process: what they look for, KPIs, checklists.
 5. Size (latest regulatory AUM from Form ADV if possible) and status (active, closed, family office).
@@ -90,7 +92,9 @@ Rules:
   naturally, and keep short exact quotes in quotation marks.
 - Write it so it reads naturally from the top: who the founder is, early life and education,
   career before the fund, founding the fund, how they invest, how they analyse a company,
-  lessons and mistakes, who runs the firm now, the firm today (size, funds, performance),
+  lessons and mistakes, then a section of its own for each current investment leader (CIO,
+  co-CIOs, deputy) covering their background and their own views in depth, a short table of
+  other portfolio managers if the profile lists them, the firm today (size, funds, performance),
   people and books that shaped them, and a short "Go deeper" list of the best sources.
   Skip any section the profile has nothing for.
 - Short paragraphs and bullets. Link the source after each paragraph or bullet group as
