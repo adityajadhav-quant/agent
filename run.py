@@ -49,7 +49,7 @@ def slug(name):
 
 
 def ask_claude(prompt, max_turns):
-    cmd = ["claude", "-p", prompt, "--output-format", "json",
+    cmd = ["claude", "-p", prompt, "--output-format", "json", "--model", "opus",
            "--allowedTools", "WebSearch,WebFetch", "--max-turns", str(max_turns)]
     out = subprocess.run(cmd, capture_output=True, text=True, timeout=1800)
     if out.returncode != 0:
