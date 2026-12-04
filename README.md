@@ -15,7 +15,51 @@ This repo does two things:
 
 ## The Tiger family
 
-![Tiger Management family tree: founders, current investment leaders and grand-cubs](docs/tiger-family-tree.svg)
+```mermaid
+flowchart LR
+    T["<b>Julian Robertson</b><br/>Tiger Management"]
+
+    T --> LP["<b>Lone Pine</b> · Steve Mandel<br/>now: Granat and Craver, co-CIOs"]
+    T --> VK["<b>Viking Global</b> · Andreas Halvorsen<br/>now: Walsh, CIO; Mankodi, deputy CIO"]
+    T --> MV["<b>Maverick</b> · Lee Ainslie<br/>now: Silver and Tykocinski, co-CIOs"]
+    T --> CT["<b>Coatue</b> · Philippe Laffont<br/>Thomas Laffont leads privates"]
+    T --> TG["<b>Tiger Global</b> · Chase Coleman<br/>Coleman leads all investing"]
+    T --> DC["<b>Discovery</b> · Rob Citrone<br/>macro and EM"]
+    T --> SF["<b>Steadfast</b> · Robert Pitts<br/>equity, about $10B"]
+    T --> EG["<b>Egerton</b> · W. Bollinger<br/>European equity"]
+    T --> DF["<b>Deerfield</b> · Arnold Snider<br/>healthcare"]
+    T --> LS["<b>Light Street</b> · Glen Kacher<br/>tech long/short"]
+    T --> PT["<b>Pantera</b> · Dan Morehead<br/>crypto"]
+    T --> BR["<b>Blue Ridge</b> · John Griffin<br/>closed 2017"]
+    T --> SH["<b>Shumway</b> · Chris Shumway<br/>family office since 2011"]
+    T --> MX["<b>Matrix</b> · David Goel<br/>closed 2024"]
+    T --> AR["<b>Archegos</b> · Bill Hwang<br/>failed 2021"]
+
+    LP --> TY["<b>Tybourne</b> · Eashwar Krishnan<br/>2012, Asia"]
+    VK --> D1["<b>D1 Capital</b> · Dan Sundheim<br/>2018"]
+    VK --> AV["<b>Avantyr</b> · Ning Jin<br/>ex-Viking co-CIO, 2025"]
+    VK --> AG["<b>Avala Global</b> · Divya Nettimi<br/>2022"]
+    VK --> AN["<b>Anomaly</b> · Ben Jacobs<br/>2019"]
+    CT --> SY["<b>Sylebra</b> · Fieler and Gibson<br/>2011"]
+    TG --> AD["<b>Addition</b> · Lee Fixel<br/>2020"]
+    TG --> SRS["<b>SRS</b> · Karthik Sarma<br/>2007"]
+    BR --> AW["<b>Alpha Wave Global</b> · Rick Gerson<br/>2011"]
+    SH --> TC["<b>Trend Capital</b> · Ashwin Vasan<br/>closed 2023"]
+
+    classDef root fill:#ddf4ff,stroke:#0969da,stroke-width:2px,color:#1f2328
+    classDef big fill:#dafbe1,stroke:#1a7f37,stroke-width:2px,color:#1f2328
+    classDef active fill:#ffffff,stroke:#1a7f37,color:#1f2328
+    classDef closed fill:#f6f8fa,stroke:#8c959f,color:#59636e,stroke-dasharray:4 3
+    classDef failed fill:#ffebe9,stroke:#cf222e,stroke-width:2px,color:#1f2328
+    class T root
+    class LP,VK,MV,CT,TG big
+    class DC,SF,EG,DF,LS,PT,TY,D1,AV,AG,AN,SY,AD,SRS,AW active
+    class BR,SH,MX,TC closed
+    class AR failed
+```
+
+Filled green: the five largest active cubs. Green outline: active. Grey dashed: closed. Red: failed.
+The right-hand column shows grand-cubs, with the year each started.
 
 Julian Robertson started Tiger Management in 1980 and closed it to outside money in 2000.
 Tiger was an equity fund with a macro book alongside it. Most of the cubs kept only the equity
