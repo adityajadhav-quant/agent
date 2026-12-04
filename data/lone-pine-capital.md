@@ -1,12 +1,4 @@
-I've now verified all fetchable sources. The X/Twitter post returned HTTP 402 (unfetchable). Here is the corrected profile.
-
----
-
 # Lone Pine Capital
-
-> Sourced buy-side profile. Every fact carries a source URL and a short exact quote from that page. Primary sources (firm site, SEC/Form ADV, transcripts) are preferred; aggregators are flagged. Conflicts are kept and marked. Unverified/paywalled items are under **Open questions**. Compiled December 2026; fact-checked against cited sources Dec 2026.
-
----
 
 ## 1. Founders — background and prior firms (Tiger link)
 
@@ -80,5 +72,3 @@ Transition and PM history:
 - **"$35.5B / ADV filed 2023-03-31"** figure unconfirmed and likely stale — not found in the current ADV aggregator reading.
 - **"The Home Depot test," AI-in-research methodology, and short-selling views** — topics confirmed in the Sept 18, 2025 Hedge Fund Alpha interview, but substance is behind *"Login required to continue reading."* Needs the full transcript. https://hedgefundalpha.com/education/steve-mandel-lone-pine-podcast/
 - **Exact prior-firm dates and titles** for Mandel (Tiger 1990–1997, Goldman 1984–1990, Mars 1982–1984) and his education dates come from an aggregator; confirm via a primary bio/ADV.
-
-Verified: 2026-12-04

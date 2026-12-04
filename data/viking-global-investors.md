@@ -1,14 +1,4 @@
-I now have everything I need. The fetches confirmed most facts, but surfaced one material error (the Ning Jin departure claim misquoted its Yahoo source and had the wrong date), and one incorrect Open-questions note (Wikipedia *does* confirm Williams College). The blocked sources (pionline, caproasia) were corroborated via independent secondary reporting, and the brochure's $57.21B figure was corroborated via the filing's search index.
-
-Here is the corrected profile:
-
----
-
 # Viking Global Investors
-
-*Buy-side research profile. Every fact carries a source URL and a short exact quote from that page. Primary sources (firm site, SEC filings) are preferred; where only secondary coverage or a search-index summary could be retrieved, this is flagged. Conflicts are kept and marked.*
-
----
 
 ## 1. Founders — background and prior firms (the Tiger Management link)
 
@@ -123,5 +113,3 @@ Here is the corrected profile:
 - **SmartAsset exact AUM.** The precise "$42,123,111,000" previously cited was not found verbatim in the retrieved page text, which states "over $42 billion … across 12 pooled investment vehicles"; treat as approximate, date unstated.
 - **2025 performance** rests on secondary/aggregator sources (13finsight, itself citing Business Insider); the widely-seen 2024 "21.07%" is explicitly a *simulated* number and should not be used as a reported return.
 - **"Arjay Miller scholar" honor** could not be verified on a primary page. (Williams College as the undergraduate institution *is* confirmed on Wikipedia, correcting an earlier note that placed it only in aggregator snippets.)
-
-Verified: 2026-12-04

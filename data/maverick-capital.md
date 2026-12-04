@@ -1,12 +1,4 @@
-All sources check out except the inkl page (403), which I resolved via the underlying Bloomberg article, and the Andrew Warford claim, which I found to be partly contradicted. Here is the corrected profile.
-
----
-
 # Maverick Capital
-
-*Sourced profile. Every fact below carries a source URL and an exact quote from that page. Primary sources (firm, SEC, interview transcripts) are preferred; aggregators are flagged as such. Conflicts are kept and flagged.*
-
----
 
 ## 1. Founder & background (the Tiger Management link)
 
@@ -86,5 +78,3 @@ All sources check out except the inkl page (403), which I resolved via the under
 - **Official SEC ADV text.** AUM figures here are from FormDS's rendering of the Form ADV; the SEC IAPD page (adviserinfo.sec.gov/firm/summary/108262) is JS-rendered and the SEC ADV PDF could not be converted in this environment. Confirm the exact Item 5 RAUM and client-account count against the official SEC filing.
 - **The "16%" performance figure.** The Bloomberg headline is confirmed to exist and is dated 8 Dec 2015 (so it is a 2015 figure), but whether the 16% is full-year or year-to-date could not be confirmed from the paywalled article; the inkl mirror returned HTTP 403.
 - **Paywalled primaries** not quoted directly here: Colossus/Invest Like the Best full transcript, hedgefundalpha's "uncorrelated alpha in shorts" interview, Bloomberg Wealth video, and the Pari Passu/Restructuring Newsletter deep-dive.
-
-Verified: 2026-12-04

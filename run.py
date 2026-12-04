@@ -32,17 +32,37 @@ Rules:
 - Prefer primary sources (firm site, SEC filings, transcripts) over aggregators.
 - If sources conflict, keep both and flag the conflict.
 - Put anything unverified or paywalled under "## Open questions".
-- Output ONLY the Markdown profile, starting with "# {name}". No preamble.
+- Output ONLY the Markdown profile. The first line must be "# {name}".
+- No preamble, no note describing the profile or how it was compiled, and no dates of compilation.
 """
 
 VERIFY_PROMPT = """You are a strict fact checker. Below is a profile of {name}.
 For each fact, fetch its cited URL and check that the quote supports the claim.
-Remove facts the source does not support, fix wrong numbers, and end with the line "Verified: {today}".
+Remove facts the source does not support and fix wrong numbers.
 List anything removed or doubtful under "## Open questions".
-Output ONLY the corrected Markdown profile.
+
+Output rules:
+- Output ONLY the corrected Markdown profile. The first line must be "# {name}".
+- Do not say what you checked or changed, before or after the profile.
+- No note describing the profile or how it was compiled, and no "Verified" or "Compiled" line.
 
 {profile}
 """
+
+
+def clean_profile(text):
+    """Keep only the profile: drop any chatter before the title and any sign-off line.
+
+    Returns (profile, dropped_preamble). The prompts already ask for this; this is the backstop.
+    """
+    lines = text.strip().splitlines()
+    start = next((i for i, line in enumerate(lines) if line.startswith("# ")), None)
+    if start is None:
+        raise RuntimeError("no '# ' title found in the output")
+    preamble = " ".join(l.strip() for l in lines[:start] if l.strip() and l.strip() != "---")
+    body = [l for l in lines[start:] if not re.match(r"^\W*(Verified|Compiled)\b.*\d{4}", l.strip())]
+    profile = re.sub(r"\n{3,}", "\n\n", "\n".join(body)).strip()
+    return profile, preamble
 
 
 def slug(name):
@@ -141,8 +161,12 @@ def main():
         try:
             draft = ask_claude(RESEARCH_PROMPT.format(name=name, existing=existing),
                                args.max_turns, "research")
-            final = ask_claude(VERIFY_PROMPT.format(name=name, profile=draft, today=date.today()),
+            draft, _ = clean_profile(draft)
+            final = ask_claude(VERIFY_PROMPT.format(name=name, profile=draft),
                                args.max_turns, "fact-check")
+            final, note = clean_profile(final)
+            if note:  # the fact-checker's remarks belong in the run log, not the profile
+                log(f"  fact-check note: {note[:600]}")
             path.write_text(final + "\n")
             state[slug(name)] = time.time()
             STATE.write_text(json.dumps(state, indent=2))
