@@ -15,6 +15,8 @@ This repo does two things:
 
 ## The Tiger family
 
+![Tiger Management family tree: founders, current investment leaders and grand-cubs](docs/tiger-family-tree.svg)
+
 Julian Robertson started Tiger Management in 1980 and closed it to outside money in 2000.
 Tiger was an equity fund with a macro book alongside it. Most of the cubs kept only the equity
 side: fundamental, single-stock long/short, with the short book meant to earn money and not
