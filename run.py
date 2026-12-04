@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Tiger cub research loop: each run researches the stalest few funds via Claude Code (headless)."""
-import argparse, json, re, subprocess, sys, time
+import argparse, json, re, subprocess, sys, threading, time
 from datetime import date
 from pathlib import Path
 
@@ -9,6 +9,7 @@ DATA = ROOT / "data"
 STATE = ROOT / "state.json"
 TARGETS = ROOT / "targets.txt"
 NEEDS_HUMAN = ROOT / "needs_human.md"
+PASS_TIMEOUT = 1800  # seconds allowed for one research or fact-check pass
 
 RESEARCH_PROMPT = """You are a buy-side research assistant building a sourced profile of a hedge fund.
 
@@ -48,13 +49,66 @@ def slug(name):
     return re.sub(r"[^a-z0-9]+", "-", name.lower()).strip("-")
 
 
-def ask_claude(prompt, max_turns):
-    cmd = ["claude", "-p", prompt, "--output-format", "json", "--model", "opus",
-           "--allowedTools", "WebSearch,WebFetch", "--max-turns", str(max_turns)]
-    out = subprocess.run(cmd, capture_output=True, text=True, timeout=1800)
-    if out.returncode != 0:
-        raise RuntimeError((out.stderr or out.stdout).strip()[:500])
-    return json.loads(out.stdout)["result"].strip()
+def log(msg):
+    print(msg, flush=True)
+
+
+def ask_claude(prompt, max_turns, label):
+    """Run one headless Claude Code pass and print what it does as it goes."""
+    cmd = ["claude", "-p", prompt, "--output-format", "stream-json", "--verbose",
+           "--model", "opus", "--allowedTools", "WebSearch,WebFetch",
+           "--max-turns", str(max_turns)]
+    start = time.time()
+    proc = subprocess.Popen(cmd, stdout=subprocess.PIPE, stderr=subprocess.STDOUT, text=True)
+    killer = threading.Timer(PASS_TIMEOUT, proc.kill)
+    killer.start()
+    result, stray, step = None, [], 0
+
+    def stamp():
+        mins, secs = divmod(int(time.time() - start), 60)
+        return f"    [{label} {mins:02d}:{secs:02d}]"
+
+    try:
+        for line in proc.stdout:
+            line = line.strip()
+            if not line:
+                continue
+            try:
+                event = json.loads(line)
+            except ValueError:
+                stray.append(line)  # not JSON: usually an error message from the CLI
+                continue
+            kind = event.get("type")
+            if kind == "system" and event.get("subtype") == "init":
+                log(f"{stamp()} started, model {event.get('model', 'unknown')}")
+            elif kind == "assistant":
+                for block in event.get("message", {}).get("content") or []:
+                    if block.get("type") != "tool_use":
+                        continue
+                    step += 1
+                    args = block.get("input") or {}
+                    what = args.get("query") or args.get("url") or ""
+                    verb = {"WebSearch": "search", "WebFetch": "fetch"}.get(
+                        block.get("name"), block.get("name"))
+                    log(f"{stamp()} step {step}: {verb} {what}"[:240])
+            elif kind == "result":
+                result = event
+    finally:
+        killer.cancel()
+        proc.wait()
+
+    if result is None:
+        if time.time() - start >= PASS_TIMEOUT:
+            raise RuntimeError(f"{label} pass timed out after {PASS_TIMEOUT // 60} minutes")
+        raise RuntimeError(("\n".join(stray[-5:]) or f"claude exited with code {proc.returncode}")[:500])
+    text = (result.get("result") or "").strip()
+    if result.get("is_error") or result.get("subtype") != "success" or not text:
+        reason = text or result.get("subtype") or "no output"
+        raise RuntimeError(f"{label} pass failed: {reason}"[:500])
+    cost = result.get("total_cost_usd")
+    log(f"{stamp()} done: {result.get('num_turns', '?')} turns, {step} web calls"
+        + (f", ${cost:.2f} at API prices" if isinstance(cost, (int, float)) else ""))
+    return text
 
 
 def log_needs_human(name, msg):
@@ -78,27 +132,31 @@ def main():
     targets.sort(key=lambda t: state.get(slug(t), 0))
 
     saved = 0
-    for name in targets[:args.limit]:
+    batch = targets[:args.limit]
+    log(f"This run: {', '.join(batch)}")
+    for i, name in enumerate(batch, 1):
         path = DATA / f"{slug(name)}.md"
         existing = path.read_text() if path.exists() else ""
-        print(f"Researching {name} ...", flush=True)
+        log(f"\n[{i}/{len(batch)}] {name}: {'updating existing profile' if existing else 'new profile'}")
         try:
-            draft = ask_claude(RESEARCH_PROMPT.format(name=name, existing=existing), args.max_turns)
-            final = ask_claude(VERIFY_PROMPT.format(name=name, profile=draft,
-                                                    today=date.today()), args.max_turns)
+            draft = ask_claude(RESEARCH_PROMPT.format(name=name, existing=existing),
+                               args.max_turns, "research")
+            final = ask_claude(VERIFY_PROMPT.format(name=name, profile=draft, today=date.today()),
+                               args.max_turns, "fact-check")
             path.write_text(final + "\n")
             state[slug(name)] = time.time()
             STATE.write_text(json.dumps(state, indent=2))
             saved += 1
-            print(f"  saved {path.name}")
+            log(f"  saved {path.name} ({len(final.split())} words)")
         except Exception as e:
             msg = str(e)
             log_needs_human(name, msg[:300])
-            print(f"  failed: {msg[:200]}")
+            log(f"  failed: {msg[:200]}")
             if "limit" in msg.lower():
-                print("Usage limit reached; stopping until the next run.")
+                log("Usage limit reached; stopping until the next run.")
                 break
 
+    log(f"\nRun finished: {saved} of {len(batch)} profiles saved.")
     if not saved:
         sys.exit("No profiles saved this run; see the errors above.")
 
