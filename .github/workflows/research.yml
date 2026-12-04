@@ -1,11 +1,13 @@
 name: tiger-research
 on:
   schedule:
-    # Every hour at 17 past. Off the top of the hour, when GitHub often delays or drops scheduled runs.
+    # Backup only. GitHub has not been firing this schedule, so each run also
+    # starts the next one an hour later (the last step below).
     - cron: "17 * * * *"
   workflow_dispatch:
 permissions:
   contents: write
+  actions: write   # lets the last step start the next run
 # One run at a time, so two runs never race to push results.
 concurrency:
   group: tiger-research
@@ -15,6 +17,8 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 300
     steps:
+      - name: Note the start time
+        run: echo "RUN_STARTED=$(date +%s)" >> "$GITHUB_ENV"
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
         with:
@@ -72,3 +76,27 @@ jobs:
           done
           echo "::error::Could not push the results. Download them from the run's artifacts."
           exit 1
+      # Keeps the hourly cycle going without relying on GitHub's schedule:
+      # waits until an hour after this run started, then starts the next run,
+      # unless another run is already queued or going. To stop the cycle,
+      # disable the workflow on the Actions tab.
+      - name: Start the next run in an hour
+        if: always() && github.ref_name == 'main'
+        timeout-minutes: 65
+        env:
+          GH_TOKEN: ${{ github.token }}
+          REPO: ${{ github.repository }}
+        run: |
+          wait=$(( 3600 - ($(date +%s) - RUN_STARTED) ))
+          if [ "$wait" -gt 0 ]; then
+            echo "Waiting $((wait / 60)) minutes before starting the next run."
+            sleep "$wait"
+          fi
+          others=$(gh run list -R "$REPO" -w research.yml -L 20 --json databaseId,status \
+            --jq '[.[] | select(.databaseId != ${{ github.run_id }}) | select(.status != "completed")] | length')
+          if [ "$others" -gt 0 ]; then
+            echo "Another run is already queued or going; not starting one."
+            exit 0
+          fi
+          gh workflow run research.yml -R "$REPO" --ref main
+          echo "Started the next run."
