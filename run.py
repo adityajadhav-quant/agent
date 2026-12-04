@@ -6,7 +6,8 @@ from pathlib import Path
 
 ROOT = Path(__file__).parent
 FUNDS = ROOT / "funds.txt"                          # the funds to research, one per line
-PROFILES = ROOT / "profiles"                        # one Markdown profile per fund
+PROFILES = ROOT / "profiles"                        # one sourced fact sheet per fund
+BRIEFS = ROOT / "briefs"                            # one readable write-up per fund
 STATUS = ROOT / "status"
 LAST_RESEARCHED = STATUS / "last_researched.json"   # when each fund was last researched
 FAILURES = STATUS / "failures.md"                   # funds that failed and need a look
@@ -27,6 +28,9 @@ Use web search and fetch the actual pages to answer:
 5. Size (latest regulatory AUM from Form ADV if possible) and status (active, closed, family office).
 6. Publicly reported performance.
 7. Best primary sources: interviews, talks, letters, podcast transcripts.
+8. The founder's story: early life, education, career path, mentors and influences, and any
+   books or reading they have recommended.
+9. Lessons and mistakes the founder or current leaders have described, and their advice to analysts.
 
 Rules:
 - Every fact needs a source URL and a short exact quote from that page. No source, no fact.
@@ -70,6 +74,37 @@ Output rules:
 {profile}
 """
 
+BRIEF_PROMPT = """You are writing a readable brief on {name} and its founder for an investor who wants
+to learn how they think. Your only material is the fact-checked profile below.
+
+Existing brief (may be empty). Keep what is in it unless the profile contradicts it, and add
+what is new:
+
+{existing}
+
+Rules:
+- Use only what the profile states. Do not add facts, numbers, opinions, interpretation or
+  colour of your own, and do not fill gaps with general knowledge. If the profile does not
+  cover something, leave it out.
+- Stay close to the wording of the sources quoted in the profile. Adjust grammar so it reads
+  naturally, and keep short exact quotes in quotation marks.
+- Write it so it reads naturally from the top: who the founder is, early life and education,
+  career before the fund, founding the fund, how they invest, how they analyse a company,
+  lessons and mistakes, who runs the firm now, the firm today (size, funds, performance),
+  people and books that shaped them, and a short "Go deeper" list of the best sources.
+  Skip any section the profile has nothing for.
+- Short paragraphs and bullets. Link the source after each paragraph or bullet group as
+  [Source name](URL).
+- Skip everything under "Open questions".
+- No warning signs or emoji, no "conflict" or "flag" labels, no notes about what was not found.
+- Output ONLY the Markdown brief. The first line must be a "# " title naming the founder
+  and the fund.
+
+Profile:
+
+{profile}
+"""
+
 
 def clean_profile(text):
     """Keep only the profile: drop any chatter before the title and any sign-off line.
@@ -97,11 +132,12 @@ def log(msg):
     print(msg, flush=True)
 
 
-def ask_claude(prompt, max_turns, label):
+def ask_claude(prompt, max_turns, label, tools="WebSearch,WebFetch"):
     """Run one headless Claude Code pass and print what it does as it goes."""
     cmd = ["claude", "-p", prompt, "--output-format", "stream-json", "--verbose",
-           "--model", "opus", "--allowedTools", "WebSearch,WebFetch",
-           "--max-turns", str(max_turns)]
+           "--model", "opus", "--max-turns", str(max_turns)]
+    if tools:
+        cmd += ["--allowedTools", tools]
     start = time.time()
     proc = subprocess.Popen(cmd, stdout=subprocess.PIPE, stderr=subprocess.STDOUT, text=True)
     killer = threading.Timer(PASS_TIMEOUT, proc.kill)
@@ -160,6 +196,21 @@ def log_failure(name, msg):
         f.write(f"- {date.today()} **{name}**: {msg}\n")
 
 
+def write_brief(name, profile):
+    """Turn the fact-checked profile into a readable brief. A failure here keeps the profile."""
+    path = BRIEFS / f"{slug(name)}.md"
+    existing = path.read_text() if path.exists() else ""
+    try:
+        brief = ask_claude(BRIEF_PROMPT.format(name=name, existing=existing, profile=profile),
+                           5, "brief", tools=None)
+        brief, _ = clean_profile(brief)
+        path.write_text(brief + "\n")
+        log(f"  saved briefs/{path.name} ({len(brief.split())} words)")
+    except Exception as e:
+        log_failure(name, f"brief: {str(e)[:280]}")
+        log(f"  brief failed: {str(e)[:200]}")
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--limit", type=int, default=3, help="funds per run")
@@ -167,6 +218,7 @@ def main():
     args = ap.parse_args()
 
     PROFILES.mkdir(exist_ok=True)
+    BRIEFS.mkdir(exist_ok=True)
     STATUS.mkdir(exist_ok=True)
     FAILURES.touch()
     state = json.loads(LAST_RESEARCHED.read_text()) if LAST_RESEARCHED.exists() else {}
@@ -196,7 +248,8 @@ def main():
             state[slug(name)] = time.time()
             LAST_RESEARCHED.write_text(json.dumps(state, indent=2))
             saved += 1
-            log(f"  saved {path.name} ({len(final.split())} words)")
+            log(f"  saved profiles/{path.name} ({len(final.split())} words)")
+            write_brief(name, final)
         except Exception as e:
             msg = str(e)
             log_failure(name, msg[:300])

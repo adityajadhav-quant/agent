@@ -9,7 +9,8 @@ what they look for, how they build a long/short book, and where to hear it in th
 This repo does two things:
 
 1. **Automated profiles.** A scheduled job researches a few funds at a time on the web,
-   fact-checks its own output, and saves a sourced Markdown profile per fund in `profiles/`.
+   fact-checks its own output, and saves a sourced profile per fund in `profiles/` and a
+   readable write-up in `briefs/`.
 2. **Research notes.** The sections below collect what has been learned so far and the best
    sources to read and watch.
 
@@ -19,7 +20,7 @@ This repo does two things:
 flowchart LR
     T["<b>Julian Robertson</b><br/>Tiger Management"]
 
-    T --> LP["<b>Lone Pine</b> · Steve Mandel<br/>now: Granat and Craver, co-CIOs"]
+    T --> LP["<b>Lone Pine</b> · Steve Mandel<br/>now: Craver and Anne, co-CIOs"]
     T --> VK["<b>Viking Global</b> · Andreas Halvorsen<br/>now: Walsh, CIO; Mankodi, deputy CIO"]
     T --> MV["<b>Maverick</b> · Lee Ainslie<br/>now: Silver and Tykocinski, co-CIOs"]
     T --> CT["<b>Coatue</b> · Philippe Laffont<br/>Thomas Laffont leads privates"]
@@ -73,7 +74,7 @@ As of December 2026, from firm websites and press reports.
 | Firm | Founder | Investment leadership now | Notes |
 | --- | --- | --- | --- |
 | Viking Global | Andreas Halvorsen (now CEO) | CIO Justin Walsh; Deputy CIO Previn Mankodi | About $55B. Ning Jin, co-CIO from 2017, left in 2024 to launch Avantyr |
-| Lone Pine Capital | Stephen Mandel (stepped back about 2018) | Co-CIOs Kelly Granat and David Craver | About $19–20B, about 75% long-only |
+| Lone Pine Capital | Stephen Mandel (stepped back about 2018) | Co-CIOs David Craver and Rahul Anne | About $20B, about 75% long-only. Kelly Granat, co-CIO until 2026, is leaving for Atreides |
 | Maverick Capital | Lee Ainslie | Co-CIOs Ben Silver and David Tykocinski | Fundamental book supported by a quant research team |
 | Coatue Management | Philippe Laffont | Philippe Laffont; Thomas Laffont leads private investing | Technology focus, large private book |
 | Tiger Global Management | Chase Coleman | Coleman oversees all investing | Over $50B, public and venture |
@@ -196,7 +197,8 @@ podcasts are the main sources.
 
 ```
 funds.txt                      the funds to research, one per line
-profiles/                      one sourced Markdown profile per fund
+profiles/                      one sourced fact sheet per fund, with exact quotes and links
+briefs/                        one readable write-up per fund and its founder
 status/last_researched.json    when each fund was last researched
 status/failures.md             funds that failed and need a look
 run.py                         the research script
@@ -205,12 +207,15 @@ run.py                         the research script
 
 - **`funds.txt`**: lines starting with `#` are ignored.
 - **`profiles/`**: each run improves the existing profile for a fund.
+- **`briefs/`**: written from the fact-checked profile only, so nothing is added that the
+  profile does not support. Start here to read about a fund; go to the profile for the evidence.
 - **`status/last_researched.json`**: decides which funds go next. Keep it; without it the
   rotation starts over.
 - **`status/failures.md`**: one line per failure with the date, the fund and the reason.
   Empty means every fund so far succeeded.
 - **`run.py`**: researches the funds that were researched least recently: a research pass,
-  then a fact-checking pass. Both run on Claude Opus through Claude Code.
+  a fact-checking pass, then a pass that writes the brief. All run on Claude Opus through
+  Claude Code.
 - **`research.yml`**: runs `run.py --limit 3` every 6 hours on GitHub Actions and commits the
   results.
 
