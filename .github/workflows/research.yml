@@ -1,7 +1,8 @@
 name: tiger-research
 on:
   schedule:
-    - cron: "0 */6 * * *"
+    # Every hour at 17 past. Off the top of the hour, when GitHub often delays or drops scheduled runs.
+    - cron: "17 * * * *"
   workflow_dispatch:
 permissions:
   contents: write
