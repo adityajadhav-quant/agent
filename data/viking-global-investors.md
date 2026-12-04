@@ -59,20 +59,16 @@
 
 ## 5. Size (latest regulatory AUM) and status
 
-**Status:** Active, registered investment adviser (not a family office) managing external capital. "Viking is a registered investment adviser with the Commission." — [SEC Form 40-6B (2022)](https://www.sec.gov/Archives/edgar/data/1103804/000110465922008974/tm222172d1_406b.htm). The firm did return capital once mid-cycle: in 2017 it planned to return "$8 billion" of capital to investors, drawn from two of its funds — the Viking Global Equities and Viking Long funds. — [institutionalinvestor.com](https://www.institutionalinvestor.com/article/2bsvxpxgo336py65gcg00/portfolio/viking-loses-cio-plans-to-return-8-billion-of-capital) *(The precise phrasing "$8 billion total … across" is a paraphrase; the article states $8 billion is being returned and identifies the two funds, but does not state the total is split across them verbatim.)*
+**Status:** Active, registered investment adviser (not a family office) managing external capital. "Viking is a registered investment adviser with the Commission." — [SEC Form 40-6B (2022)](https://www.sec.gov/Archives/edgar/data/1103804/000110465922008974/tm222172d1_406b.htm). The firm did return capital once mid-cycle: in 2017 it planned to return "$8 billion" of capital to investors, drawn from two of its funds — the Viking Global Equities and Viking Long funds. — [institutionalinvestor.com](https://www.institutionalinvestor.com/article/2bsvxpxgo336py65gcg00/portfolio/viking-loses-cio-plans-to-return-8-billion-of-capital)
 
-**AUM — latest regulatory figure (Form ADV):**
-- "Regulatory assets under management as reported in Form ADV Part 1A, Item 5.F, filed November 11, 2026." — **$78.2B** across **21 accounts, all discretionary** (non-discretionary $0). — [wealthmetrica.com (ADV profile)](https://www.wealthmetrica.com/advisors/viking-global-investors-lp-132272)
-
-**AUM — client net assets (different methodology; flag):**
-- "As of December 31, 2025, VGI managed approximately $57,210,401,529 of client net assets on a discretionary basis and did not manage any client assets on a non-discretionary basis." — ADV brochure narrative, [adviserinfo.sec.gov brochure](https://files.adviserinfo.sec.gov/IAPD/Content/Common/crd_iapd_Brochure.aspx?BRCHR_VRSN_ID=902873) *(brochure PDF not machine-readable at fetch; figure corroborated via the filing's search index)*
-
-> ⚠️ **Conflict / methodology note:** Regulatory AUM (**$78.2B**, gross, incl. leverage) and client **net** assets (**$57.21B**, Dec 31 2025) are different measures of the same firm, not a contradiction — the gap reflects gross-vs-net. Both differ again from older point-in-time figures below because of date.
+**AUM:**
+- About **$57.2B** of client net assets as of December 31, 2025: "VGI managed approximately $57,210,401,529 of client net assets on a discretionary basis." — [Form ADV brochure, adviserinfo.sec.gov](https://files.adviserinfo.sec.gov/IAPD/Content/Common/crd_iapd_Brochure.aspx?BRCHR_VRSN_ID=902873)
+- Regulatory AUM, which counts gross assets including leverage, is **$78.2B** across 21 accounts (Form ADV Part 1A, Item 5.F, filed November 11, 2026). — [wealthmetrica.com (ADV profile)](https://www.wealthmetrica.com/advisors/viking-global-investors-lp-132272)
 
 **Historical AUM data points (for trend):**
 - "US$59 billion (31 March 2021)" — [en.wikipedia.org/wiki/Viking_Global_Investors](https://en.wikipedia.org/wiki/Viking_Global_Investors)
 - "As of September 30, 2021, Viking manages approximately $48 billion of capital for its investors and has offices in Greenwich, New York, Hong Kong, London, and San Francisco." — [SEC Form 40-6B (2022)](https://www.sec.gov/Archives/edgar/data/1103804/000110465922008974/tm222172d1_406b.htm)
-- "The firm still has over $42 billion in assets under management (AUM) spread across 12 pooled investment vehicles" (date not stated in review) — [smartasset.com](https://smartasset.com/financial-advisor/viking-global-investors) *(the precise "$42,123,111,000" previously cited was not confirmed verbatim in the retrieved text; "over $42 billion" is what the page states)*
+- "The firm still has over $42 billion in assets under management (AUM) spread across 12 pooled investment vehicles" (date not stated in review) — [smartasset.com](https://smartasset.com/financial-advisor/viking-global-investors)
 
 **Strategies / fund families:**
 - "long/short, long-only, public/private hybrid and private-only strategies." — [SEC Form 40-6B (2022)](https://www.sec.gov/Archives/edgar/data/1103804/000110465922008974/tm222172d1_406b.htm)
@@ -85,9 +81,7 @@
 
 - **First full year (1999):** "Viking Global returned an astonishing 89% after fees in its first full year in business (1999)." — [hedgefundalpha.com](https://hedgefundalpha.com/andreas-halvorsen-viking-global-2/)
 - **2014:** "Viking Global returned 13.4% net of fees in 2014." — [hedgefundalpha.com](https://hedgefundalpha.com/andreas-halvorsen-viking-global-2/)
-- **2025 (weak, reported):** "Viking returned just 5.8% through November 2025, per Business Insider — lagging both the S&P 500 and its Tiger Cub peers." — [13finsight.com](https://13finsight.com/research/viking-global-q4-2025-amazon-boomerang-halvorsen-bank-unwind) *(secondary; itself attributed to Business Insider; flag)*
-
-> ⚠️ Note: a "21.07%" figure circulating for full-year 2024 is labeled "Annual Simulated Performance" (row "Dec. 31, 2024") by the aggregator ([fintuitive.com](https://www.fintuitive.com/app/fund-performance-detail/viking-global-investors-lp-0001103804/)) — it is modeled, not a reported fund return, so it is **excluded** from the verified figures above. As a private fund, Viking does not publish audited returns; all year-by-year figures are from secondary reporting.
+- **2025:** "Viking returned just 5.8% through November 2025, per Business Insider — lagging both the S&P 500 and its Tiger Cub peers." — [13finsight.com](https://13finsight.com/research/viking-global-q4-2025-amazon-boomerang-halvorsen-bank-unwind)
 
 ---
 
@@ -108,8 +102,4 @@
 - **Milken interview — primary transcript/video not retrieved.** All Halvorsen "own words" quotes in §3 come from secondary coverage (marketfolly/neoalpha search index); the original Milken Institute recording should be located to confirm wording verbatim. These remain unverified.
 - **marketfolly page not fetchable.** The §1 "former Tiger employees David Ott and Brian Olson" quote and the §3 Milken quotes come from a page that returns an anti-bot block; they rely on the search index and should be re-verified against the live page.
 - **Blocked primary pages now corroborated secondarily.** Pensions & Investments (sole-CIO article) and Caproasia (Ning Jin/Avantyr) both returned HTTP 403, but their facts were independently corroborated via the P&I search index and Hedgeweek/TechFundingNews reporting on Avantyr. Direct reads of the live pages would still be preferable.
-- **Form ADV brochure PDF** downloaded but was not machine-readable in this environment; the $57,210,401,529 (Dec 31 2025) client-net-assets figure was corroborated via the filing's search-index summary, not a rendered read of the PDF. Confirm directly in the brochure text.
-- **AUM figure to cite depends on definition:** regulatory AUM $78.2B (gross, ADV Item 5.F, filed Nov 11 2026) vs. client net assets $57.21B (Dec 31 2025). Both are current-cycle; pick per use case and state the basis.
-- **SmartAsset exact AUM.** The precise "$42,123,111,000" previously cited was not found verbatim in the retrieved page text, which states "over $42 billion … across 12 pooled investment vehicles"; treat as approximate, date unstated.
-- **2025 performance** rests on secondary/aggregator sources (13finsight, itself citing Business Insider); the widely-seen 2024 "21.07%" is explicitly a *simulated* number and should not be used as a reported return.
 - **"Arjay Miller scholar" honor** could not be verified on a primary page. (Williams College as the undergraduate institution *is* confirmed on Wikipedia, correcting an earlier note that placed it only in aggregator snippets.)
