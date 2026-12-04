@@ -207,7 +207,8 @@ run.py                         the research script
 
 - **`funds.txt`**: lines starting with `#` are ignored.
 - **`profiles/`**: each run improves the existing profile for a fund.
-- **`briefs/`**: written from the fact-checked profile only, so nothing is added that the
+- **`briefs/`**: the founder's story, how they invest, their lessons, and a section on each
+  current investment leader. Written from the fact-checked profile only, so nothing is added that the
   profile does not support. Start here to read about a fund; go to the profile for the evidence.
 - **`status/last_researched.json`**: decides which funds go next. Keep it; without it the
   rotation starts over.
