@@ -1,7 +1,8 @@
 name: tiger-research
 on:
-  # No schedule: each run starts the next one an hour later (the last step below),
-  # until every fund has finished its final pass and run.py writes status/done.txt.
+  # No schedule: each run starts the next one four hours after it began (the last step
+  # below), until every fund is finished and run.py writes status/complete.txt.
+  # Start the first run from the Actions tab ("Run workflow").
   workflow_dispatch:
 permissions:
   contents: write
@@ -13,7 +14,7 @@ concurrency:
 jobs:
   research:
     runs-on: ubuntu-latest
-    timeout-minutes: 300
+    timeout-minutes: 330
     steps:
       - name: Note the start time
         run: echo "RUN_STARTED=$(date +%s)" >> "$GITHUB_ENV"
@@ -25,6 +26,8 @@ jobs:
         with:
           python-version: "3.12"
       - run: npm install -g @anthropic-ai/claude-code
+      # Page text from HTML and PDF sources.
+      - run: pip install trafilatura pypdf
       # Fail in seconds on a missing or expired token, before any research is paid for.
       - name: Check Claude sign-in
         timeout-minutes: 5
@@ -37,21 +40,24 @@ jobs:
           fi
           claude -p "Reply with OK" --model haiku --max-turns 1
       - name: Research
-        # Stops before the job limit so the steps below still get to save the results.
-        timeout-minutes: 270
+        # run.py starts no new fund after 150 minutes; this stops a stuck run before the
+        # job limit so the steps below still save the results.
+        timeout-minutes: 220
         env:
           CLAUDE_CODE_OAUTH_TOKEN: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
-        run: python run.py --limit 3
-      # A copy of the results that survives even if the push below fails.
-      - name: Upload results
+        run: python run.py --limit 3 --budget-minutes 150
+      # The full source texts and a copy of the results. Source texts are not committed.
+      - name: Upload sources and results
         if: always()
         uses: actions/upload-artifact@v4
         with:
-          name: research-results-${{ github.run_id }}-${{ github.run_attempt }}
+          name: research-${{ github.run_id }}-${{ github.run_attempt }}
           path: |
+            sources/
             profiles/
             briefs/
             status/
+          retention-days: 30
           if-no-files-found: ignore
       - name: Commit results
         if: always()
@@ -74,22 +80,21 @@ jobs:
           done
           echo "::error::Could not push the results. Download them from the run's artifacts."
           exit 1
-      # Keeps the hourly cycle going without relying on GitHub's schedule:
-      # waits until an hour after this run started, then starts the next run,
-      # unless another run is already queued or going. To stop the cycle,
-      # disable the workflow on the Actions tab.
-      - name: Start the next run in an hour
+      # Four hours between runs, so each run starts with a fresh usage window.
+      # Waits until four hours after this run started, then starts the next run, unless
+      # every fund is finished or another run is already queued or going.
+      - name: Start the next run in four hours
         if: always() && github.ref_name == 'main'
-        timeout-minutes: 65
+        timeout-minutes: 245
         env:
           GH_TOKEN: ${{ github.token }}
           REPO: ${{ github.repository }}
         run: |
-          if [ -e status/done.txt ]; then
-            echo "Every fund has finished its final pass (status/done.txt); not starting another run."
+          if [ -e status/complete.txt ]; then
+            echo "Every fund is finished (status/complete.txt); not starting another run."
             exit 0
           fi
-          wait=$(( 3600 - ($(date +%s) - RUN_STARTED) ))
+          wait=$(( 14400 - ($(date +%s) - RUN_STARTED) ))
           if [ "$wait" -gt 0 ]; then
             echo "Waiting $((wait / 60)) minutes before starting the next run."
             sleep "$wait"
