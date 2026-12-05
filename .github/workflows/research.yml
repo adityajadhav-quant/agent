@@ -1,8 +1,8 @@
 name: tiger-research
 on:
-  # No schedule: each run starts the next one four hours after it began (the last step
-  # below), until every fund is finished and run.py writes status/complete.txt.
-  # Start the first run from the Actions tab ("Run workflow").
+  # Manual only: nothing starts a run automatically. Start each run from the Actions tab
+  # ("Run workflow"). A run researches up to 3 funds; once every fund is finished, run.py
+  # writes status/complete.txt and further runs do nothing.
   workflow_dispatch:
     inputs:
       fund:
@@ -11,7 +11,6 @@ on:
         default: ""
 permissions:
   contents: write
-  actions: write   # lets the last step start the next run
 # One run at a time, so two runs never race to push results.
 concurrency:
   group: tiger-research-${{ github.ref_name }}
@@ -19,7 +18,7 @@ concurrency:
 jobs:
   research:
     runs-on: ubuntu-latest
-    timeout-minutes: 330
+    timeout-minutes: 240
     steps:
       - name: Note the start time
         run: echo "RUN_STARTED=$(date +%s)" >> "$GITHUB_ENV"
@@ -91,30 +90,3 @@ jobs:
           done
           echo "::error::Could not push the results. Download them from the run's artifacts."
           exit 1
-      # Four hours between runs, so each run starts with a fresh usage window.
-      # Waits until four hours after this run started, then starts the next run, unless
-      # every fund is finished or another run is already queued or going.
-      - name: Start the next run in four hours
-        if: always() && github.ref_name == 'main' && inputs.fund == ''
-        timeout-minutes: 245
-        env:
-          GH_TOKEN: ${{ github.token }}
-          REPO: ${{ github.repository }}
-        run: |
-          if [ -e status/complete.txt ]; then
-            echo "Every fund is finished (status/complete.txt); not starting another run."
-            exit 0
-          fi
-          wait=$(( 14400 - ($(date +%s) - RUN_STARTED) ))
-          if [ "$wait" -gt 0 ]; then
-            echo "Waiting $((wait / 60)) minutes before starting the next run."
-            sleep "$wait"
-          fi
-          others=$(gh run list -R "$REPO" -w research.yml -L 20 --json databaseId,status \
-            --jq '[.[] | select(.databaseId != ${{ github.run_id }}) | select(.status != "completed")] | length')
-          if [ "$others" -gt 0 ]; then
-            echo "Another run is already queued or going; not starting one."
-            exit 0
-          fi
-          gh workflow run research.yml -R "$REPO" --ref main
-          echo "Started the next run."

@@ -31,7 +31,7 @@ the brief instead of searching again.
 
 The job is finite. A fund is finished once its brief is saved; a fund that errors twice is
 listed in status/failures.md and skipped. When none are left, status/complete.txt is written
-and the workflow stops. To research again, delete status/progress.json and status/complete.txt.
+and later runs do nothing. To research again, delete status/progress.json and status/complete.txt.
 """
 import argparse, hashlib, io, json, re, subprocess, threading, time, unicodedata
 import urllib.request
