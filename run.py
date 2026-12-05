@@ -340,11 +340,19 @@ def core(text):
 
 
 def parse_json(text, opener):
-    closer = "]" if opener == "[" else "}"
-    start, end = text.find(opener), text.rfind(closer)
-    if start < 0 or end < start:
-        raise ValueError("no JSON in the output")
-    return json.loads(text[start:end + 1])
+    """The first JSON value of the expected shape in the output, ignoring any text around it."""
+    want = list if opener == "[" else dict
+    decoder = json.JSONDecoder()
+    i = text.find(opener)
+    while i >= 0:
+        try:
+            obj, _ = decoder.raw_decode(text, i)
+            if isinstance(obj, want) and (want is dict or not obj or isinstance(obj[0], dict)):
+                return obj
+        except ValueError:
+            pass
+        i = text.find(opener, i + 1)
+    raise ValueError("no JSON of the expected shape in the output")
 
 
 def save_json(path, data):
