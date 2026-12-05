@@ -4,12 +4,17 @@ on:
   # below), until every fund is finished and run.py writes status/complete.txt.
   # Start the first run from the Actions tab ("Run workflow").
   workflow_dispatch:
+    inputs:
+      fund:
+        description: "Research only this fund now, as a test (blank: the normal pass)"
+        required: false
+        default: ""
 permissions:
   contents: write
   actions: write   # lets the last step start the next run
 # One run at a time, so two runs never race to push results.
 concurrency:
-  group: tiger-research
+  group: tiger-research-${{ github.ref_name }}
   cancel-in-progress: false
 jobs:
   research:
@@ -45,7 +50,13 @@ jobs:
         timeout-minutes: 220
         env:
           CLAUDE_CODE_OAUTH_TOKEN: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
-        run: python run.py --limit 3 --budget-minutes 150
+          FUND: ${{ inputs.fund }}
+        run: |
+          if [ -n "$FUND" ]; then
+            python run.py --fund "$FUND"
+          else
+            python run.py --limit 3 --budget-minutes 150
+          fi
       # The full source texts and a copy of the results. Source texts are not committed.
       - name: Upload sources and results
         if: always()
@@ -84,7 +95,7 @@ jobs:
       # Waits until four hours after this run started, then starts the next run, unless
       # every fund is finished or another run is already queued or going.
       - name: Start the next run in four hours
-        if: always() && github.ref_name == 'main'
+        if: always() && github.ref_name == 'main' && inputs.fund == ''
         timeout-minutes: 245
         env:
           GH_TOKEN: ${{ github.token }}
@@ -107,3 +118,25 @@ jobs:
           fi
           gh workflow run research.yml -R "$REPO" --ref main
           echo "Started the next run."
+      # A test run on another branch can make main's chain skip its next start (main sees a
+      # run still going). Restart main if nothing is running there and its pass is not done.
+      - name: Restart main's chain if a test run interrupted it
+        if: always() && github.ref_name != 'main'
+        env:
+          GH_TOKEN: ${{ github.token }}
+          REPO: ${{ github.repository }}
+        run: |
+          going=$(gh run list -R "$REPO" -w research.yml -b main -L 10 --json status \
+            --jq '[.[] | select(.status != "completed")] | length')
+          if [ "$going" -gt 0 ]; then
+            echo "A run on main is going or queued; nothing to do."
+            exit 0
+          fi
+          for f in status/done.txt status/complete.txt; do
+            if gh api "repos/$REPO/contents/$f?ref=main" >/dev/null 2>&1; then
+              echo "main's pass is finished ($f); not restarting it."
+              exit 0
+            fi
+          done
+          gh workflow run research.yml -R "$REPO" --ref main
+          echo "Restarted the run on main."

@@ -1,29 +1,39 @@
 #!/usr/bin/env python3
 """Tiger cub research, quote-first.
 
-Each fund goes through three stages, all in one run:
+Why it is built this way: these briefs shape how a reader understands an investor. A sentence
+the investor never said, or a real sentence bent out of its context, teaches the wrong lesson.
+So the investors speak in their own words, code checks every word, and a reviewer checks
+that each quote keeps the meaning it had where it was said.
 
-1. Collect. Opus searches for sources where the founder and current leaders speak in their
-   own words. This script downloads each page and saves its full text under sources/.
-2. Extract. Opus reads every saved source and copies out the people's exact sentences, plus
-   the facts each source states with the passage that states them. Code then checks every
-   quote and passage word for word against the saved text and drops anything that does not
-   match. Near-duplicate quotes are merged in code (own words over others', fullest version,
-   then newest).
-3. Assemble. Fable orders the checked quotes into a readable brief. Code checks every quote in
-   the brief against the checked list. A brief that still fails after one retry loses the
-   failing paragraphs, so no unchecked quote is ever saved.
+Each fund goes through these stages, and progress is saved after each one:
 
-Outputs per fund: profiles/<fund>.md (every checked quote and fact, grouped by section, with
-sources) and briefs/<fund>.md (the readable brief). Source texts stay out of git; each run
-uploads them as an artifact.
+0. People. Opus lists the fund's investment leaders: founders, CIOs, co-CIOs, deputy CIOs and
+   lead portfolio managers, current and recent. Investment roles only: no operations,
+   finance, legal, investor-relations or marketing people.
+1. Collect. Opus searches for sources where each of those people speaks in their own words.
+   This script downloads each page and saves its full text. A second search goes wider when
+   little is found, deeper when a lot is, and targets anyone with few sources.
+2. Extract. Opus reads every saved source in full and copies out what those people said,
+   plus the facts each source states. Code keeps only quotes and fact passages that appear
+   word for word in the saved text, attaches the paragraph around each quote, drops quotes
+   from anyone not on the list, and merges near-duplicates (own words over others', the
+   fullest version, then the newest).
+3. Assemble. Fable writes the brief from the checked quotes only, giving every investment
+   leader the same depth as the founder. Code checks every quote in the brief again.
+4. Review. Opus reads each quote in the brief beside the paragraph it came from and flags any
+   used in a sense it did not have, or given to the wrong speaker. Flagged passages go.
+
+Outputs: briefs/<fund>.md (the brief) and profiles/<fund>.md (every checked quote and fact
+with its source). Source texts stay out of git; each run uploads them as an artifact.
+Checked quotes are saved to status/work/ so a run cut short by the usage limit resumes at
+the brief instead of searching again.
 
 The job is finite. A fund is finished once its brief is saved; a fund that errors twice is
-given up on and listed in status/failures.md. When no fund is left, the run writes
-status/complete.txt and the workflow stops. To research again, delete status/progress.json
-and status/complete.txt.
+listed in status/failures.md and skipped. When none are left, status/complete.txt is written
+and the workflow stops. To research again, delete status/progress.json and status/complete.txt.
 """
-import argparse, hashlib, io, json, re, subprocess, sys, threading, time, unicodedata
+import argparse, hashlib, io, json, re, subprocess, threading, time, unicodedata
 import urllib.request
 from datetime import date
 from difflib import SequenceMatcher
@@ -35,18 +45,21 @@ SOURCES = ROOT / "sources"                 # full source texts (not committed)
 PROFILES = ROOT / "profiles"               # every checked quote and fact, per fund
 BRIEFS = ROOT / "briefs"                   # one readable brief per fund
 STATUS = ROOT / "status"
+WORK = STATUS / "work"                     # checked quotes per fund, kept until its brief is saved
 PROGRESS = STATUS / "progress.json"        # per-fund state for this pass
 FAILURES = STATUS / "failures.md"          # funds that failed and need a look
 COMPLETE = STATUS / "complete.txt"         # present once every fund is finished
 
-RESEARCH_MODEL = "opus"     # collect and extract
+RESEARCH_MODEL = "opus"     # people, collect, extract, review
 WRITER_MODEL = "fable"      # assemble; falls back to Opus if Fable is unavailable
 PASS_TIMEOUT = 1800         # seconds allowed for one Claude call
 MAX_ATTEMPTS = 2            # errors allowed per fund before it is given up on
 MIN_SOURCE_WORDS = 300      # pages shorter than this are paywalls, stubs or errors
 THIN_SOURCES = 8            # fewer readable sources than this after round 1: search wider
 MAX_SOURCES = 40            # cap on saved sources per fund
+PER_PERSON = 3              # people with fewer sources than this get a targeted search
 CHUNK_CHARS = 40000         # source text sent to the extractor per call
+CONTEXT_CHARS = 700         # characters kept on each side of a quote as its context
 SECTIONS = ["tiger", "background", "philosophy", "process", "lessons", "influences", "firm"]
 SECTION_TITLES = {
     "tiger": "Tiger years", "background": "Background", "philosophy": "How they think",
@@ -57,14 +70,50 @@ SECTION_TITLES = {
 KIND_RANK = {"transcript": 0, "letter": 0, "talk": 0, "interview": 1, "firm": 2,
              "filing": 2, "article": 3}
 
-COLLECT_PROMPT = """You are finding sources for a research file on the hedge fund {name}.
-Find where its founder and its current investment leaders speak in their own words, and the
-best factual sources on the firm and on their careers.
+WHY = """Why this matters: readers learn how these investors think from this file. A sentence they
+never said, or a real sentence taken out of its context, teaches the wrong lesson and can shape
+how someone invests. When unsure, leave it out."""
+
+PEOPLE_PROMPT = """List the people on the investment side of the hedge fund {name}, everyone whose
+investing views a reader would want to learn:
+- the founder or founders;
+- the CEO, if the CEO is an investor;
+- the current CIO, co-CIOs, deputy CIO, and senior portfolio managers;
+- former co-CIOs, CIOs and senior portfolio managers who shaped how the firm invests, including
+  those who left to start their own funds (for example, at Viking: Dan Sundheim, who left to
+  found D1, and Ning Jin, who left to found Avantyr);
+- analysts only if they have spoken publicly about how they invest.
+
+Investment roles only. Leave out operations, finance, legal, compliance, investor relations,
+marketing, technology and business-development people, however senior (for example a COO,
+CFO, general counsel, or a president with no investing role).
+
+Use web search to check current roles.
+
+Output ONLY a JSON array, no other text:
+[{{"name": "full name", "role": "role at the firm, with years if known", "current": true,
+  "founder": false}}]
+"""
+
+_SOURCE_JSON = """Output ONLY a JSON array, no other text:
+[{{"url": "...", "title": "...", "kind": "transcript|interview|letter|talk|article|filing|firm",
+  "speakers": ["full names of the people above who speak or are profiled in it"],
+  "date": "YYYY-MM-DD, YYYY-MM, YYYY or unknown"}}]
+"""
+
+COLLECT_PROMPT = """You are finding sources for a research file on the investment leaders of the
+hedge fund {name}:
+
+{people}
+
+Find where each of them speaks in their own words, and the best factual sources on their
+careers and the firm.
 
 Search for:
-- Interview and podcast transcripts, conference and panel transcripts, university talks,
-  student-magazine interviews (such as Graham & Doddsville), and investor letters published in full.
-- Each current investment leader by name (CIO, co-CIOs, deputy CIO), not only the founder.
+- Each person by name, not only the founder. Every person on the list matters equally.
+- Interview and podcast transcripts, conference and panel transcripts, university and
+  business-school talks, student-magazine interviews (such as Graham & Doddsville), and
+  investor letters published in full.
 - Their years at Tiger Management, or at the Tiger cub they came from: how they joined, what
   they covered, what they say they learned, why they left.
 - Firm facts: the firm's own website, SEC Form ADV, and established financial press.
@@ -77,63 +126,69 @@ Rules:
   Bloomberg, Institutional Investor).
 - Return 12 to 25 sources, the best first.
 
-Output ONLY a JSON array, no other text:
-[{{"url": "...", "title": "...", "kind": "transcript|interview|letter|talk|article|filing|firm",
-  "speakers": ["..."], "date": "YYYY-MM-DD, YYYY-MM, YYYY or unknown"}}]
-"""
+""" + _SOURCE_JSON
 
-_JSON_OUT = """Output ONLY a JSON array of new sources (none already tried), no other text:
-[{{"url": "...", "title": "...", "kind": "transcript|interview|letter|talk|article|filing|firm",
-  "speakers": ["..."], "date": "YYYY-MM-DD, YYYY-MM, YYYY or unknown"}}]
-Output [] if you find nothing new.
+MORE_PROMPT = """You are adding sources to a research file on the investment leaders of the hedge
+fund {name}:
 
+{people}
+
+{task}
+
+Skip video pages, audio-only pages, social media and paywalled sites. Use search results
+only; do not fetch pages. Return up to 20 new sources, none already tried. Output [] if you
+find nothing new.
+
+""" + _SOURCE_JSON + """
 Already tried:
 {tried}
 """
 
-MORE_THIN_PROMPT = """Little has been found so far on the hedge fund {name}. Search wider for any
-place its founder or current investment leaders speak in their own words: smaller podcasts and
-their show notes or transcripts, university and business-school talks, student publications,
-alumni magazines, conference agendas with transcripts, local and trade press, charity or board
-speeches, earlier roles before the fund, and interviews under former firm names.
-Skip video pages, social media and paywalled sites. Use search results only.
-Return up to 20 sources.
-""" + _JSON_OUT
+TASK_THIN = """Little has been found so far. Search wider for any place these people speak in
+their own words: smaller podcasts and their transcripts or show notes, university and
+business-school talks, student publications, alumni magazines, conference transcripts, local
+and trade press, and interviews from earlier roles or under former firm names."""
 
-MORE_RICH_PROMPT = """There is a lot published on the hedge fund {name}. Search deeper for where its
-founder and each current investment leader speak at length in their own words and are not yet
-covered: full transcripts of long interviews and podcasts, investor letters published in full,
-university talks, and anything on their early career, their Tiger years, their mistakes, and
-the people and books that shaped them. Search each leader by name.
-Skip video pages, social media and paywalled sites. Use search results only.
-Return up to 20 sources.
-""" + _JSON_OUT
+TASK_RICH = """A lot is published on this fund. Search deeper for where these people speak at
+length and are not yet covered: full transcripts of long interviews and podcasts, investor
+letters published in full, university talks, and anything on their early careers, their Tiger
+years, their mistakes, and the people and books that shaped them."""
+
+TASK_GAPS = """These people have few sources so far; search for each of them by name first:
+{gaps}"""
 
 EXTRACT_PROMPT = """Below is text from one source about the hedge fund {name}.
 Source: {title} ({url}); type: {kind}; date: {date}.
 
+""" + WHY + """
+
+The people to quote, and the only ones:
+{people}
+
 Copy out two things.
 
-A. QUOTES. Every passage where the founder or a current or former investment leader of {name}
-   speaks in their own words about: investing, their career, their years at Tiger Management
-   (or the cub they came from), how they analyse companies, mistakes and lessons, people and
-   books that shaped them, or how the firm works.
+A. QUOTES. Every passage where one of these people speaks in their own words about investing,
+   their career, their years at Tiger Management (or the cub they came from), how they analyse
+   companies, positions they explain, how their views changed, mistakes and lessons, people
+   and books that shaped them, or how the firm invests.
    - Copy the words exactly as they appear in the text: same words, same order, same
      spelling. No ellipses, no fixed grammar, no joined passages, no words added.
-   - Keep whole sentences, and enough of the passage that it cannot be misread out of context
-     (up to about 120 words).
-   - Only the person's own words: in a Q&A, the answer, not the question; in an article, only
-     words inside quotation marks that are attributed to them. Leave out the quotation marks.
+   - Keep whole sentences, and enough of the passage to be understood on its own (up to about
+     150 words).
+   - Only their own words: in a Q&A, the answer, never the question; in an article, only words
+     inside quotation marks attributed to them. Leave out the quotation marks.
+   - Never quote anyone not on the list, such as interviewers, operations, finance or
+     investor-relations staff.
 
-B. FACTS. Dates, roles, career moves, education, firm size and performance, and their Tiger
-   story, as this source states them. For each: the claim in one short plain sentence, and
-   the exact passage from the text that states it, copied word for word.
+B. FACTS about these people and the firm's investing: dates, roles, career moves, education,
+   firm size and performance, and their Tiger story, as this source states them. For each:
+   the claim in one short plain sentence, and the exact passage that states it, word for word.
 
 Give each item a section: tiger, background, philosophy, process, lessons, influences, firm.
 
 Output ONLY JSON, no other text:
 {{"quotes": [{{"speaker": "full name", "text": "...", "section": "...", "topic": "2 to 6 words"}}],
- "facts": [{{"claim": "...", "evidence": "...", "section": "..."}}]}}
+ "facts": [{{"about": "full name, or the firm", "claim": "...", "evidence": "...", "section": "..."}}]}}
 If the text has nothing relevant, output {{"quotes": [], "facts": []}}.
 
 Text:
@@ -142,30 +197,44 @@ Text:
 >>>
 """
 
-ASSEMBLE_PROMPT = """You are writing a brief on {name} for an investor who wants to learn how its
-founder and current leaders think. Your only material is the checked quotes and facts below,
+ASSEMBLE_PROMPT = """You are writing a brief on the investment leaders of {name} for an investor
+who wants to learn how they think. Your only material is the checked quotes and facts below,
 each with an id.
 
-Sections, in this order; skip any you have nothing for:
-1. A "# " title naming the founder and the fund.
-2. Who they are: early life, education and career before the fund. Then their own Tiger
-   story: how they came to Tiger Management (or the cub they came from), what they covered,
-   what they say they learned there, and how and why they left to start the firm. Write this
-   story properly for this person. Do not open with a general account of Julian Robertson or
-   of Tiger cubs; readers already have that.
-3. How they think.
-4. How they analyse a company.
-5. Mistakes and lessons.
-6. A section for each current investment leader other than the founder (CIO, co-CIO, deputy):
-   background and their own views.
-7. People and books that shaped them.
-8. The firm today: size, strategy and performance, with dates.
+""" + WHY + """
+
+The people, in the order to write them up:
+{people}
+
+Structure:
+1. A "# " title naming the fund and its founder.
+2. One "## " section per person above who has material, in that order, each headed with their
+   name and role. Give every person the same depth as the founder, as far as the material
+   allows: a co-CIO, portfolio manager or former co-CIO is as important as the founder, and a
+   brief that covers only the founder has failed. For someone who left to start their own
+   fund, cover their years here and their views in full, and say where they went. Within each
+   person, use these "### "
+   subsections, skipping any with nothing to say:
+   - Background and path: early life, education, career before the fund, and their own Tiger
+     story (how they came to Tiger Management or the cub they came from, what they covered,
+     what they say they learned, how and why they left). Write the story properly for this
+     person. Do not open with a general account of Julian Robertson or of Tiger cubs; readers
+     already know it.
+   - How they think.
+   - How they analyse a company: where ideas come from, what they look for, sizing, selling,
+     shorting and risk, and positions they have explained.
+   - How their views changed, with years.
+   - Mistakes and lessons.
+   - People and books that shaped them.
+3. "## The firm today": size, strategy and performance, with dates.
+
+Nobody outside the list gets a section or a quote. The brief covers the investing side only.
 
 How much to write: there are {n_quotes} checked quotes from {n_sources} sources.
-- If the material is rich, be selective and go deep: choose the quotes that best show how
-  they actually think and decide, the most specific and revealing ones over general remarks,
-  and build each section into a full, connected account.
-- If the material is thin, use what there is and keep the brief short. Never pad or stretch.
+- Where the material is rich, be selective and go deep: choose the quotes that best show how
+  each person actually thinks and decides, the specific and revealing over general remarks,
+  and build each subsection into a full, connected account.
+- Where it is thin, use what there is and keep it short. Never pad or stretch.
 
 How to write it:
 - Let them speak. Most of the brief should be their quotes, in double quotation marks, copied
@@ -175,13 +244,13 @@ How to write it:
   a fact, like [f4]. The ids are replaced with source links afterwards.
 - Your own words are only for two things: the background and Tiger story, where every
   sentence rests on listed facts and ends with their ids; and short linking phrases between
-  quotes, such as "On shorting, he said" or "Twenty years later, he put it this way". Add no
+  quotes, such as "On shorting, he said" or "Twenty years later, she put it this way". Add no
   interpretation, opinion or outside knowledge.
-- When quotes say the same thing, use one: their own telling over someone describing them,
-  the fullest version, and for views that change, the most recent with its year. If a view
-  clearly changed, keep both, each with its year.
+- When quotes make the same point, use the best one: their own telling over someone describing
+  them, the fullest version, and for views that change, the most recent with its year. If a
+  view clearly changed, keep both, each with its year.
 - If sources give different figures, state both with their ids; do not pick one.
-- Order quotes within a section so they read as a line of thought, or in time order. If two
+- Order quotes within a subsection so they read as a line of thought, or in time order. If two
   quotes do not connect without a bridge you would have to invent, start a new paragraph.
 - Use each quote at most once. One paragraph or bullet per line.
 - Before you finish, read the brief from the top as a new reader would and fix the order,
@@ -213,6 +282,30 @@ Brief:
 {brief}
 """
 
+REVIEW_PROMPT = """You are an independent reviewer of a brief on the investment leaders of {name}.
+
+""" + WHY + """
+
+For each quote used in the brief, you get the quote and the passage around it in the original
+source. Check, quote by quote:
+1. Is the speaker right? The words must be said by the person the brief gives them to, not by
+   an interviewer or someone they were quoting.
+2. Does the brief use the quote in the sense it has in its passage? Flag it if the brief's
+   framing, linking phrase or placement makes it mean something different, for example a view
+   they were describing and rejecting, a joke taken as literal, a past view presented as
+   current, or a remark about one company presented as a general rule.
+
+Flag only real problems, not style. Output ONLY JSON, no other text:
+{{"flagged": [{{"id": "q12", "reason": "one short sentence"}}]}}
+Output {{"flagged": []}} if every quote is used faithfully.
+
+Brief:
+{brief}
+
+Quotes used, with their passages:
+{used}
+"""
+
 
 # ---------------------------------------------------------------- helpers
 
@@ -230,20 +323,20 @@ _PUNCT = str.maketrans({"‘": "'", "’": "'", "‛": "'", "′": "'",
                         " ": " ", "…": "..."})
 
 
-def norm(text):
-    """Text for word-for-word matching: same characters, ignoring typography and case."""
+def flat(text):
+    """Text with typography unified and whitespace collapsed, case kept."""
     text = unicodedata.normalize("NFKC", text).translate(_PUNCT).replace('"', "")
-    return re.sub(r"\s+", " ", text).strip().lower()
+    return re.sub(r"\s+", " ", text).strip()
+
+
+def norm(text):
+    """Text for word-for-word matching: same words, ignoring typography and case."""
+    return flat(text).lower()
 
 
 def core(text):
     """The part of a quote that must be found: without outer punctuation."""
     return norm(text).strip(" .,;:!?-'")
-
-
-def found_in(snippet, haystack_norm):
-    c = core(snippet)
-    return bool(c) and c in haystack_norm
 
 
 def parse_json(text, opener):
@@ -254,12 +347,17 @@ def parse_json(text, opener):
     return json.loads(text[start:end + 1])
 
 
+def save_json(path, data):
+    path.parent.mkdir(parents=True, exist_ok=True)
+    path.write_text(json.dumps(data, indent=2, ensure_ascii=False))
+
+
 class UsageLimit(Exception):
     pass
 
 
 def ask_claude(prompt, label, model, max_turns, tools=None, fallback=None):
-    """Run one headless Claude Code call and print what it does as it goes."""
+    """Run one headless Claude Code call; on failure, try the fallback model once."""
     try:
         return _ask(prompt, label, model, max_turns, tools)
     except UsageLimit:
@@ -329,6 +427,35 @@ def _ask(prompt, label, model, max_turns, tools):
     return text
 
 
+# ---------------------------------------------------------------- stage 0: people
+
+def find_people(name):
+    people = parse_json(ask_claude(PEOPLE_PROMPT.format(name=name), "people",
+                                   RESEARCH_MODEL, 15, tools="WebSearch"), "[")
+    people = [p for p in people if (p.get("name") or "").strip()]
+    if not people:
+        raise RuntimeError("could not identify the fund's investment leaders")
+    # Founders first, then current leaders, then former ones.
+    people.sort(key=lambda p: (not p.get("founder"), not p.get("current")))
+    log("  people: " + "; ".join(f"{p['name']} ({p.get('role', '')})" for p in people))
+    return people
+
+
+def people_list(people):
+    return "\n".join(f"- {p['name']}: {p.get('role', '')}"
+                     + ("" if p.get("current", True) else " (former)") for p in people)
+
+
+def person_of(speaker, people):
+    """The listed person a speaker name refers to, matched on surname and given name."""
+    s = norm(speaker or "")
+    for p in people:
+        parts = norm(p["name"]).replace(".", "").split()
+        if parts and parts[-1] in s.split() and (len(parts) == 1 or parts[0][:3] in s):
+            return p["name"]
+    return None
+
+
 # ---------------------------------------------------------------- stage 1: collect
 
 def page_text(url):
@@ -349,31 +476,39 @@ def page_text(url):
                                favor_recall=True) or ""
 
 
-def collect(name, folder):
-    """Find sources and save their full text. Returns the list of saved sources.
-
-    Depth follows the material: a fund with few readable sources gets a second, wider search;
-    a well-covered fund gets a second search for more of the leaders' own words.
-    """
+def collect(name, people, folder):
+    """Find sources and save their full text. Returns the list of saved sources."""
     folder.mkdir(parents=True, exist_ok=True)
     saved, seen = [], set()
-    found = parse_json(ask_claude(COLLECT_PROMPT.format(name=name), "collect",
-                                  RESEARCH_MODEL, 30, tools="WebSearch"), "[")
+    plist = people_list(people)
+    found = parse_json(ask_claude(COLLECT_PROMPT.format(name=name, people=plist), "collect",
+                                  RESEARCH_MODEL, 40, tools="WebSearch"), "[")
     _save_sources(found, folder, saved, seen)
+
+    counts = {p["name"]: 0 for p in people}
+    for s in saved:
+        for sp in s.get("speakers") or []:
+            who = person_of(sp, people)
+            if who:
+                counts[who] += 1
+    gaps = [n for n, c in counts.items() if c < PER_PERSON]
     thin = len(saved) < THIN_SOURCES
-    log(f"    round 1: {len(saved)} readable sources; "
-        + ("thin, searching wider" if thin else "well covered, searching deeper"))
-    more = (MORE_THIN_PROMPT if thin else MORE_RICH_PROMPT).format(
-        name=name, tried="\n".join(sorted(seen)) or "(none)")
+    task = TASK_THIN if thin else TASK_RICH
+    if gaps:
+        task = TASK_GAPS.format(gaps="\n".join(f"- {g}" for g in gaps)) + "\n\n" + task
+    log(f"    round 1: {len(saved)} readable sources ({'thin' if thin else 'well covered'})"
+        + (f"; few sources for {', '.join(gaps)}" if gaps else ""))
     try:
-        found = parse_json(ask_claude(more, "collect 2", RESEARCH_MODEL, 30,
-                                      tools="WebSearch"), "[")
+        found = parse_json(ask_claude(
+            MORE_PROMPT.format(name=name, people=plist, task=task,
+                               tried="\n".join(sorted(seen)) or "(none)"),
+            "collect 2", RESEARCH_MODEL, 40, tools="WebSearch"), "[")
         _save_sources(found, folder, saved, seen)
     except UsageLimit:
         raise
     except Exception as e:
         log(f"    round 2 skipped: {str(e)[:120]}")
-    (folder / "index.json").write_text(json.dumps(saved, indent=2))
+    save_json(folder / "index.json", saved)
     return saved
 
 
@@ -402,7 +537,7 @@ def _save_sources(found, folder, saved, seen):
         (folder / f"{sid}.txt").write_text(text)
         saved.append({"id": sid, "url": url, "title": (item.get("title") or url).strip(),
                       "kind": item.get("kind") or "article", "date": item.get("date") or "unknown",
-                      "words": words, "hash": digest})
+                      "speakers": item.get("speakers") or [], "words": words, "hash": digest})
         log(f"    saved {sid}: {words} words, {url[:100]}")
 
 
@@ -413,17 +548,34 @@ def chunks(text):
     return [text[i:i + CHUNK_CHARS] for i in range(0, max(len(text), 1), step)]
 
 
-def extract(name, folder, sources):
+def context_of(snippet, flat_text, lower_text):
+    """The passage around a quote in its source, or None if the quote is not there."""
+    c = core(snippet)
+    i = lower_text.find(c) if c else -1
+    if i < 0:
+        return None
+    a, b = max(0, i - CONTEXT_CHARS), min(len(flat_text), i + len(c) + CONTEXT_CHARS)
+    return ("..." if a else "") + flat_text[a:b] + ("..." if b < len(flat_text) else "")
+
+
+def extract(name, people, folder, sources):
     """Pull quotes and facts from every source and keep only those found word for word."""
-    quotes, facts, dropped = [], [], 0
+    quotes, facts = [], []
+    dropped = {"not word for word": 0, "not an investment leader": 0}
+    plist = people_list(people)
     for src in sources:
         text = (folder / f"{src['id']}.txt").read_text()
-        haystack = norm(text)
+        flat_text = flat(text)
+        lower_text = flat_text.lower()
+        if len(lower_text) != len(flat_text):      # rare characters change length when lowered
+            lower_text = norm(text)
+            flat_text = lower_text
         for n, part in enumerate(chunks(text), 1):
             try:
                 out = parse_json(ask_claude(
                     EXTRACT_PROMPT.format(name=name, title=src["title"], url=src["url"],
-                                          kind=src["kind"], date=src["date"], text=part),
+                                          kind=src["kind"], date=src["date"], people=plist,
+                                          text=part),
                     f"extract {src['id']}.{n}", RESEARCH_MODEL, 3), "{")
             except UsageLimit:
                 raise
@@ -431,21 +583,26 @@ def extract(name, folder, sources):
                 log(f"    extract {src['id']}.{n} skipped: {str(e)[:120]}")
                 continue
             for q in out.get("quotes") or []:
-                ok = (len(core(q.get("text", "")).split()) >= 6
-                      and found_in(q["text"], haystack))
-                if ok:
-                    quotes.append({**q, "source": src["id"],
-                                   "section": q.get("section") if q.get("section") in SECTIONS else "philosophy"})
+                who = person_of(q.get("speaker"), people)
+                ctx = context_of(q.get("text", ""), flat_text, lower_text)
+                if not who:
+                    dropped["not an investment leader"] += 1
+                elif ctx is None or len(core(q["text"]).split()) < 6:
+                    dropped["not word for word"] += 1
                 else:
-                    dropped += 1
+                    sec = q.get("section") if q.get("section") in SECTIONS else "philosophy"
+                    quotes.append({"speaker": who, "text": q["text"].strip(), "section": sec,
+                                   "topic": q.get("topic", ""), "source": src["id"],
+                                   "context": ctx})
             for f in out.get("facts") or []:
-                ok = (len(core(f.get("evidence", "")).split()) >= 4
-                      and f.get("claim") and found_in(f["evidence"], haystack))
-                if ok:
-                    facts.append({**f, "source": src["id"],
-                                  "section": f.get("section") if f.get("section") in SECTIONS else "firm"})
+                ev = f.get("evidence", "")
+                if (f.get("claim") and len(core(ev).split()) >= 4
+                        and context_of(ev, flat_text, lower_text) is not None):
+                    sec = f.get("section") if f.get("section") in SECTIONS else "firm"
+                    facts.append({"about": f.get("about", ""), "claim": f["claim"].strip(),
+                                  "evidence": ev.strip(), "section": sec, "source": src["id"]})
                 else:
-                    dropped += 1
+                    dropped["not word for word"] += 1
     by_id = {s["id"]: s for s in sources}
     quotes = dedupe_quotes(quotes, by_id)
     facts = dedupe_facts(facts)
@@ -453,8 +610,10 @@ def extract(name, folder, sources):
         q["id"] = f"q{i}"
     for i, f in enumerate(facts, 1):
         f["id"] = f"f{i}"
-    log(f"  checked: {len(quotes)} quotes and {len(facts)} facts kept, "
-        f"{dropped} dropped for not matching their source word for word")
+    per = {p["name"]: sum(q["speaker"] == p["name"] for q in quotes) for p in people}
+    log(f"  checked: {len(quotes)} quotes and {len(facts)} facts kept; dropped "
+        + ", ".join(f"{v} {k}" for k, v in dropped.items()))
+    log("  quotes per person: " + "; ".join(f"{k} {v}" for k, v in per.items()))
     return quotes, facts
 
 
@@ -474,9 +633,9 @@ def _neg_date(d):
 def dedupe_quotes(quotes, by_id):
     kept = []
     for q in quotes:
-        cq, speaker = core(q["text"]), (q.get("speaker") or "").lower()
+        cq = core(q["text"])
         for i, k in enumerate(kept):
-            if (k.get("speaker") or "").lower() != speaker:
+            if k["speaker"] != q["speaker"]:
                 continue
             ck = core(k["text"])
             same = cq in ck or ck in cq
@@ -504,11 +663,11 @@ def dedupe_facts(facts):
 # ---------------------------------------------------------------- stage 3: assemble
 
 def material(quotes, facts, by_id):
-    q_lines = [f"[{q['id']}] {q.get('speaker', '?')} ({by_id[q['source']]['date']}, "
+    q_lines = [f"[{q['id']}] {q['speaker']} ({by_id[q['source']]['date']}, "
                f"{by_id[q['source']]['kind']}; {q['section']}, {q.get('topic', '')}): \"{q['text']}\""
                for q in quotes]
-    f_lines = [f"[{f['id']}] {f['claim']} (source date {by_id[f['source']]['date']}; "
-               f"passage: \"{f['evidence']}\")" for f in facts]
+    f_lines = [f"[{f['id']}] {f['claim']} (about {f.get('about') or 'the firm'}; source date "
+               f"{by_id[f['source']]['date']}; passage: \"{f['evidence']}\")" for f in facts]
     return "\n".join(q_lines), "\n".join(f_lines)
 
 
@@ -517,24 +676,31 @@ LOOSE_QUOTE_RE = re.compile(r'[“"]([^“”"\n]+)[”"]')
 ID_RE = re.compile(r"\s*\[((?:[qf]\d+)(?:\s*[,;]\s*[qf]\d+)*)\]")
 
 
+def ids_in(line):
+    return [i for g in ID_RE.findall(line) for i in re.split(r"\s*[,;]\s*", g)]
+
+
 def problems(brief, quotes, facts):
     """Every way the brief breaks the quote rules, as (line number, message)."""
     qtext = {q["id"]: norm(q["text"]) for q in quotes}
     known = set(qtext) | {f["id"] for f in facts}
-    found = []
+    found, used = [], set()
     for n, line in enumerate(brief.splitlines()):
         if not line.strip():
             continue
-        for ids in ID_RE.findall(line):
-            for i in re.split(r"\s*[,;]\s*", ids):
-                if i not in known:
-                    found.append((n, f"unknown id [{i}]"))
+        for i in ids_in(line):
+            if i not in known:
+                found.append((n, f"unknown id [{i}]"))
         attributed = set()
         for m in QUOTE_RE.finditer(line):
             attributed.add(m.start())
             ids = re.split(r"\s*[,;]\s*", m.group(2))
             if not any(i in qtext and core(m.group(1)) in qtext[i] for i in ids):
                 found.append((n, f'quote not found word for word in [{", ".join(ids)}]: "{m.group(1)[:80]}"'))
+            for i in ids:
+                if i in qtext and i in used:
+                    found.append((n, f"[{i}] is used more than once"))
+                used.add(i)
         for m in LOOSE_QUOTE_RE.finditer(line):
             if m.start() not in attributed and len(m.group(1).split()) >= 5:
                 found.append((n, f'quote without an id: "{m.group(1)[:80]}"'))
@@ -542,21 +708,78 @@ def problems(brief, quotes, facts):
             continue
         prose = ID_RE.sub("", LOOSE_QUOTE_RE.sub("", line))
         if len(prose.split()) > 30 and not ID_RE.search(line):
-            found.append((n, f"own-words passage with no fact ids: \"{line.strip()[:80]}\""))
+            found.append((n, f'own-words passage with no fact ids: "{line.strip()[:80]}"'))
     return found
 
+
+def remove_lines(brief, numbers):
+    return "\n".join(l for n, l in enumerate(brief.splitlines()) if n not in numbers)
+
+
+def first_heading(text):
+    return text[text.find("# "):] if "# " in text else text
+
+
+def assemble(name, people, quotes, facts, by_id):
+    """Write the brief and enforce the quote rules. Returns the brief with ids still in it."""
+    q_text, f_text = material(quotes, facts, by_id)
+    brief = first_heading(ask_claude(
+        ASSEMBLE_PROMPT.format(name=name, people=people_list(people), quotes=q_text,
+                               facts=f_text, n_quotes=len(quotes),
+                               n_sources=len({q["source"] for q in quotes})),
+        "assemble", WRITER_MODEL, 3, fallback=RESEARCH_MODEL))
+    found = problems(brief, quotes, facts)
+    if found:
+        log(f"  {len(found)} problems in the brief; asking for one fix")
+        listed = "\n".join(f"- {msg}" for _, msg in found[:60])
+        brief = first_heading(ask_claude(
+            FIX_PROMPT.format(name=name, problems=listed, quotes=q_text, facts=f_text, brief=brief),
+            "fix", WRITER_MODEL, 3, fallback=RESEARCH_MODEL))
+        found = problems(brief, quotes, facts)
+    for _, msg in found:
+        log(f"  removed: {msg}")
+    return remove_lines(brief, {n for n, _ in found}), len(found)
+
+
+# ---------------------------------------------------------------- stage 4: review
+
+def review(name, brief, quotes):
+    """Drop passages whose quotes lose their meaning or speaker out of context."""
+    by_q = {q["id"]: q for q in quotes}
+    used = [i for i in dict.fromkeys(i for l in brief.splitlines() for i in ids_in(l)) if i in by_q]
+    if not used:
+        return brief, 0
+    listing = "\n\n".join(f"[{i}] {by_q[i]['speaker']}: \"{by_q[i]['text']}\"\n"
+                          f"Passage: {by_q[i]['context']}" for i in used)
+    try:
+        out = parse_json(ask_claude(REVIEW_PROMPT.format(name=name, brief=brief, used=listing),
+                                    "review", RESEARCH_MODEL, 3), "{")
+    except UsageLimit:
+        raise
+    except Exception as e:
+        log(f"  review skipped: {str(e)[:120]}")
+        return brief, 0
+    flagged = {f.get("id"): f.get("reason", "") for f in out.get("flagged") or [] if f.get("id") in by_q}
+    lines = brief.splitlines()
+    bad = {n for n, l in enumerate(lines) if set(ids_in(l)) & set(flagged)}
+    for i, reason in flagged.items():
+        log(f"  review removed [{i}]: {reason[:150]}")
+    return remove_lines(brief, bad), len(flagged)
+
+
+# ---------------------------------------------------------------- outputs
 
 def link_sources(brief, quotes, facts, by_id):
     """Replace ids with source links at the end of each paragraph or bullet."""
     src_of = {x["id"]: x["source"] for x in quotes + facts}
     out = []
     for line in brief.splitlines():
-        ids = [i for g in ID_RE.findall(line) for i in re.split(r"\s*[,;]\s*", g)]
+        ids = ids_in(line)
         line = ID_RE.sub("", line).rstrip()
         sids = list(dict.fromkeys(src_of[i] for i in ids if i in src_of))
         if sids and not line.lstrip().startswith("#"):
-            links = "; ".join(f"[{_short(by_id[s]['title'])}]({by_id[s]['url']})" for s in sids)
-            line += f" ({links})"
+            line += " (" + "; ".join(f"[{_short(by_id[s]['title'])}]({by_id[s]['url']})"
+                                     for s in sids) + ")"
         out.append(line)
     return drop_empty_headings(re.sub(r"\n{3,}", "\n\n", "\n".join(out)).strip()) + "\n"
 
@@ -564,16 +787,18 @@ def link_sources(brief, quotes, facts, by_id):
 def drop_empty_headings(text):
     """Remove headings left with nothing under them (after failing passages are removed)."""
     lines = text.splitlines()
-    keep = []
-    for i, line in enumerate(lines):
-        level = len(line) - len(line.lstrip("#"))
-        if line.startswith("#") and line[level:level + 1] == " " and level > 1:
-            rest = next((l for l in lines[i + 1:] if l.strip()), "")
-            nxt = len(rest) - len(rest.lstrip("#"))
-            if not rest or (rest.startswith("#") and nxt <= level):
-                continue
-        keep.append(line)
-    return re.sub(r"\n{3,}", "\n\n", "\n".join(keep)).strip()
+    for _ in range(3):                      # repeat so a section left empty by its subsections goes too
+        keep = []
+        for i, line in enumerate(lines):
+            level = len(line) - len(line.lstrip("#"))
+            if line.startswith("#") and line[level:level + 1] == " " and level > 1:
+                rest = next((l for l in lines[i + 1:] if l.strip()), "")
+                nxt = len(rest) - len(rest.lstrip("#"))
+                if not rest or (rest.startswith("#") and nxt <= level):
+                    continue
+            keep.append(line)
+        lines = keep
+    return re.sub(r"\n{3,}", "\n\n", "\n".join(lines)).strip()
 
 
 def _short(title):
@@ -581,34 +806,8 @@ def _short(title):
     return title if len(title) <= 70 else title[:67].rsplit(" ", 1)[0] + "..."
 
 
-def assemble(name, quotes, facts, by_id):
-    q_text, f_text = material(quotes, facts, by_id)
-    brief = ask_claude(ASSEMBLE_PROMPT.format(name=name, quotes=q_text, facts=f_text,
-                                              n_quotes=len(quotes),
-                                              n_sources=len({q["source"] for q in quotes})),
-                       "assemble", WRITER_MODEL, 3, fallback=RESEARCH_MODEL)
-    brief = brief[brief.find("# "):] if "# " in brief else brief
-    found = problems(brief, quotes, facts)
-    if found:
-        log(f"  {len(found)} problems in the brief; asking for one fix")
-        listed = "\n".join(f"- {msg}" for _, msg in found[:60])
-        brief = ask_claude(FIX_PROMPT.format(name=name, problems=listed, quotes=q_text,
-                                             facts=f_text, brief=brief),
-                           "fix", WRITER_MODEL, 3, fallback=RESEARCH_MODEL)
-        brief = brief[brief.find("# "):] if "# " in brief else brief
-        found = problems(brief, quotes, facts)
-    if found:
-        bad = {n for n, _ in found}
-        for _, msg in found:
-            log(f"  removed: {msg}")
-        brief = "\n".join(l for n, l in enumerate(brief.splitlines()) if n not in bad)
-    return link_sources(brief, quotes, facts, by_id), len(found)
-
-
-# ---------------------------------------------------------------- outputs
-
-def write_profile(name, quotes, facts, sources):
-    """Every checked quote and fact, as found, grouped by section."""
+def write_profile(name, people, quotes, facts, sources):
+    """Every checked quote and fact, as found, grouped by person and section."""
     by_id = {s["id"]: s for s in sources}
 
     def cite(sid):
@@ -616,19 +815,21 @@ def write_profile(name, quotes, facts, sources):
         return f"[{_short(s['title'])}]({s['url']})" + (f", {s['date']}" if s["date"] != "unknown" else "")
 
     lines = [f"# {name}: quotes and facts", ""]
-    for sec in SECTIONS:
-        qs = [q for q in quotes if q["section"] == sec]
-        fs = [f for f in facts if f["section"] == sec]
-        if not qs and not fs:
+    for p in people:
+        qs = [q for q in quotes if q["speaker"] == p["name"]]
+        if not qs:
             continue
-        lines += [f"## {SECTION_TITLES[sec]}", ""]
-        for q in qs:
-            lines += [f"**{q.get('speaker', '')}**, {cite(q['source'])}", "",
-                      f"> {q['text'].strip()}", ""]
-        for f in fs:
-            lines.append(f"- {f['claim'].strip()} ({cite(f['source'])})")
-        if fs:
-            lines.append("")
+        lines += [f"## {p['name']}, {p.get('role', '')}".rstrip(", "), ""]
+        for sec in SECTIONS:
+            for q in (q for q in qs if q["section"] == sec):
+                lines += [f"**{SECTION_TITLES[sec]}**, {cite(q['source'])}", "",
+                          f"> {q['text']}", ""]
+    if facts:
+        lines += ["## Facts", ""]
+        for sec in SECTIONS:
+            for f in (f for f in facts if f["section"] == sec):
+                lines.append(f"- {f['claim']} ({cite(f['source'])})")
+        lines.append("")
     lines += ["## Sources", ""]
     lines += [f"{i}. [{_short(s['title'])}]({s['url']}), {s['kind']}, {s['date']}"
               for i, s in enumerate(sources, 1)]
@@ -636,23 +837,39 @@ def write_profile(name, quotes, facts, sources):
 
 
 def research(name):
-    folder = SOURCES / slug(name)
-    log("  stage 1: collect")
-    sources = collect(name, folder)
-    if not sources:
-        raise RuntimeError("no readable sources found")
-    log(f"  stage 2: extract from {len(sources)} sources")
-    quotes, facts = extract(name, folder, sources)
-    if not quotes and not facts:
-        raise RuntimeError("nothing in the sources could be checked word for word")
-    write_profile(name, quotes, facts, sources)
+    work_file = WORK / f"{slug(name)}.json"
+    work = json.loads(work_file.read_text()) if work_file.exists() else {}
+    if work.get("stage") == "extracted":
+        log("  resuming from saved checked quotes")
+        people, sources, quotes, facts = work["people"], work["sources"], work["quotes"], work["facts"]
+    else:
+        log("  stage 0: people")
+        people = find_people(name)
+        log("  stage 1: collect")
+        folder = SOURCES / slug(name)
+        sources = collect(name, people, folder)
+        if not sources:
+            raise RuntimeError("no readable sources found")
+        log(f"  stage 2: extract from {len(sources)} sources")
+        quotes, facts = extract(name, people, folder, sources)
+        if not quotes and not facts:
+            raise RuntimeError("nothing in the sources could be checked word for word")
+        sources = [{k: v for k, v in s.items() if k != "hash"} for s in sources]
+        save_json(work_file, {"stage": "extracted", "people": people, "sources": sources,
+                              "quotes": quotes, "facts": facts})
+    write_profile(name, people, quotes, facts, sources)
+    by_id = {s["id"]: s for s in sources}
     log("  stage 3: assemble")
-    brief, removed = assemble(name, quotes, facts, {s["id"]: s for s in sources})
+    brief, removed = assemble(name, people, quotes, facts, by_id)
+    log("  stage 4: review")
+    brief, flagged = review(name, brief, quotes)
+    brief = link_sources(brief, quotes, facts, by_id)
     (BRIEFS / f"{slug(name)}.md").write_text(brief)
-    log(f"  saved briefs/{slug(name)}.md ({len(brief.split())} words)"
-        + (f"; {removed} failing passages removed" if removed else ""))
-    return {"sources": len(sources), "quotes": len(quotes), "facts": len(facts),
-            "removed": removed}
+    work_file.unlink(missing_ok=True)
+    log(f"  saved briefs/{slug(name)}.md ({len(brief.split())} words); "
+        f"{removed} passages removed by the quote check, {flagged} by the review")
+    return {"people": len(people), "sources": len(sources), "quotes": len(quotes),
+            "facts": len(facts), "removed_by_check": removed, "removed_by_review": flagged}
 
 
 def log_failure(name, msg):
@@ -681,11 +898,13 @@ def main():
     def todo():
         return [t for t in targets if progress.get(slug(t), {}).get("state") not in ("done", "failed")]
 
-    batch = [args.fund] if args.fund else todo()[:args.limit]
-    if not batch:
+    def finish():
         COMPLETE.write_text(f"All funds finished on {date.today()}.\n")
         log("Every fund is finished. Wrote status/complete.txt; no more runs will start.")
-        return
+
+    batch = [args.fund] if args.fund else todo()[:args.limit]
+    if not batch:
+        return finish()
     log(f"This run: {', '.join(batch)} ({len(todo())} funds left)")
 
     started, done_now = time.time(), 0
@@ -696,8 +915,7 @@ def main():
         entry = progress.setdefault(slug(name), {"attempts": 0})
         log(f"\n[{i}/{len(batch)}] {name}")
         try:
-            stats = research(name)
-            entry.update(state="done", finished=date.today().isoformat(), **stats)
+            entry.update(state="done", finished=date.today().isoformat(), **research(name))
             done_now += 1
         except UsageLimit as e:
             log(f"  usage limit reached ({str(e)[:120]}); stopping until the next run")
@@ -710,12 +928,11 @@ def main():
                 entry["state"] = "failed"
                 log_failure(name, f"given up after {MAX_ATTEMPTS} attempts: {msg}")
         finally:
-            PROGRESS.write_text(json.dumps(progress, indent=2))
+            save_json(PROGRESS, progress)
 
     log(f"\nRun finished: {done_now} of {len(batch)} funds done; {len(todo())} left.")
     if not todo() and not args.fund:
-        COMPLETE.write_text(f"All funds finished on {date.today()}.\n")
-        log("Every fund is finished. Wrote status/complete.txt; no more runs will start.")
+        finish()
 
 
 if __name__ == "__main__":
