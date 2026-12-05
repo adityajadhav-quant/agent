@@ -118,25 +118,3 @@ jobs:
           fi
           gh workflow run research.yml -R "$REPO" --ref main
           echo "Started the next run."
-      # A test run on another branch can make main's chain skip its next start (main sees a
-      # run still going). Restart main if nothing is running there and its pass is not done.
-      - name: Restart main's chain if a test run interrupted it
-        if: always() && github.ref_name != 'main'
-        env:
-          GH_TOKEN: ${{ github.token }}
-          REPO: ${{ github.repository }}
-        run: |
-          going=$(gh run list -R "$REPO" -w research.yml -b main -L 10 --json status \
-            --jq '[.[] | select(.status != "completed")] | length')
-          if [ "$going" -gt 0 ]; then
-            echo "A run on main is going or queued; nothing to do."
-            exit 0
-          fi
-          for f in status/done.txt status/complete.txt; do
-            if gh api "repos/$REPO/contents/$f?ref=main" >/dev/null 2>&1; then
-              echo "main's pass is finished ($f); not restarting it."
-              exit 0
-            fi
-          done
-          gh workflow run research.yml -R "$REPO" --ref main
-          echo "Restarted the run on main."

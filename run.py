@@ -58,6 +58,7 @@ MIN_SOURCE_WORDS = 300      # pages shorter than this are paywalls, stubs or err
 THIN_SOURCES = 8            # fewer readable sources than this after round 1: search wider
 MAX_SOURCES = 40            # cap on saved sources per fund
 PER_PERSON = 3              # people with fewer sources than this get a targeted search
+MIN_QUOTES = 5              # people with fewer checked quotes than this get one more search
 CHUNK_CHARS = 40000         # source text sent to the extractor per call
 CONTEXT_CHARS = 700         # characters kept on each side of a quote as its context
 SECTIONS = ["tiger", "background", "philosophy", "process", "lessons", "influences", "firm"]
@@ -157,6 +158,15 @@ years, their mistakes, and the people and books that shaped them."""
 TASK_GAPS = """These people have few sources so far; search for each of them by name first:
 {gaps}"""
 
+TASK_QUOTE_GAPS = """The sources read so far contain few or none of these people's own words:
+{gaps}
+
+Search for each of them by name, for places where they speak at length: podcast transcripts
+(including transcript sites such as podscripts.co, spoken.md, signalcast.app and similar),
+newsletters that publish full transcripts, conference and university talks, student-magazine
+interviews, and long Q&A interviews. Pages that only describe them, short news items and
+speaker bios do not help. Paywalled sites such as Colossus do not help."""
+
 EXTRACT_PROMPT = """Below is text from one source about the hedge fund {name}.
 Source: {title} ({url}); type: {kind}; date: {date}.
 
@@ -253,6 +263,10 @@ How to write it:
 - Order quotes within a subsection so they read as a line of thought, or in time order. If two
   quotes do not connect without a bridge you would have to invent, start a new paragraph.
 - Use each quote at most once. One paragraph or bullet per line.
+- Never write about what the material lacks ("that is all the checked material on him", "no
+  sources cover this"). If someone has little, write the little there is.
+- When a quote is part of your sentence, end it cleanly: no stray comma before the closing
+  quotation mark.
 - Before you finish, read the brief from the top as a new reader would and fix the order,
   repeats and jumps in time.
 - Output ONLY the Markdown brief.
@@ -466,22 +480,72 @@ def person_of(speaker, people):
 
 # ---------------------------------------------------------------- stage 1: collect
 
-def page_text(url):
-    """Download a page or PDF and return its main text ('' if it cannot be read)."""
-    req = urllib.request.Request(url, headers={
-        "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 "
-                      "(KHTML, like Gecko) Chrome/130.0 Safari/537.36"})
+BROWSER_UA = ("Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 "
+              "(KHTML, like Gecko) Chrome/130.0 Safari/537.36")
+BOT_UA = "tiger-research/1.0 (https://github.com/adityajadhav-quant/agent)"
+
+
+def _get(url, ua=BROWSER_UA):
+    req = urllib.request.Request(url, headers={"User-Agent": ua, "Accept-Language": "en"})
     with urllib.request.urlopen(req, timeout=45) as resp:
-        data = resp.read(20_000_000)
-        ctype = resp.headers.get("Content-Type", "")
+        return resp.read(20_000_000), resp.headers.get("Content-Type", "")
+
+
+def _main_text(data, ctype, url):
     if "pdf" in ctype or url.lower().split("?")[0].endswith(".pdf"):
         from pypdf import PdfReader
         reader = PdfReader(io.BytesIO(data))
         return "\n".join(page.extract_text() or "" for page in reader.pages)
     import trafilatura
-    html = data.decode("utf-8", errors="replace")
-    return trafilatura.extract(html, include_comments=False, include_tables=True,
-                               favor_recall=True) or ""
+    return trafilatura.extract(data.decode("utf-8", errors="replace"), include_comments=False,
+                               include_tables=True, favor_recall=True) or ""
+
+
+def _other_routes(url):
+    """Other addresses that serve the same text, for sites that block servers."""
+    from urllib.parse import urlparse, quote
+    u = urlparse(url)
+    routes = []
+    m = re.match(r"/p/([^/?#]+)", u.path)
+    if m:                                   # Substack (incl. custom domains): the posts API
+        routes.append(("substack", f"{u.scheme}://{u.netloc}/api/v1/posts/{m.group(1)}", BOT_UA))
+    if u.netloc.endswith("wikipedia.org") and u.path.startswith("/wiki/"):
+        title = u.path[len("/wiki/"):]
+        routes.append(("html", f"{u.scheme}://{u.netloc}/api/rest_v1/page/html/{title}", BOT_UA))
+    routes.append(("html", f"https://web.archive.org/web/2026id_/{quote(url, safe=':/?=&%')}", BOT_UA))
+    return routes
+
+
+def page_text(url):
+    """Download a page or PDF and return its main text ('' if it cannot be read).
+
+    If the site blocks the download or returns too little (a block page), try other routes
+    to the same text: the Substack posts API, the Wikipedia API, then the Internet Archive.
+    """
+    best, error = "", None
+    try:
+        best = _main_text(*_get(url), url)
+    except Exception as e:
+        error = e
+    if len(best.split()) >= MIN_SOURCE_WORDS:
+        return best
+    for kind, alt, ua in _other_routes(url):
+        try:
+            data, ctype = _get(alt, ua)
+            if kind == "substack":
+                post = json.loads(data)
+                data, ctype = (post.get("body_html") or "").encode(), "text/html"
+            text = _main_text(data, ctype, url)
+        except Exception:
+            continue
+        if len(text.split()) > len(best.split()):
+            best = text
+        if len(best.split()) >= MIN_SOURCE_WORDS:
+            log(f"    read {url[:80]} via {alt.split('/')[2]}")
+            return best
+    if not best and error:
+        raise error
+    return best
 
 
 def collect(name, people, folder):
@@ -506,18 +570,25 @@ def collect(name, people, folder):
         task = TASK_GAPS.format(gaps="\n".join(f"- {g}" for g in gaps)) + "\n\n" + task
     log(f"    round 1: {len(saved)} readable sources ({'thin' if thin else 'well covered'})"
         + (f"; few sources for {', '.join(gaps)}" if gaps else ""))
+    search_more(name, people, folder, saved, seen, task, "collect 2")
+    return saved, seen
+
+
+def search_more(name, people, folder, saved, seen, task, label):
+    """One more search round. Returns the sources it added."""
+    before = len(saved)
     try:
         found = parse_json(ask_claude(
-            MORE_PROMPT.format(name=name, people=plist, task=task,
+            MORE_PROMPT.format(name=name, people=people_list(people), task=task,
                                tried="\n".join(sorted(seen)) or "(none)"),
-            "collect 2", RESEARCH_MODEL, 40, tools="WebSearch"), "[")
+            label, RESEARCH_MODEL, 40, tools="WebSearch"), "[")
         _save_sources(found, folder, saved, seen)
     except UsageLimit:
         raise
     except Exception as e:
-        log(f"    round 2 skipped: {str(e)[:120]}")
+        log(f"    {label} skipped: {str(e)[:120]}")
     save_json(folder / "index.json", saved)
-    return saved
+    return saved[before:]
 
 
 def _save_sources(found, folder, saved, seen):
@@ -566,10 +637,9 @@ def context_of(snippet, flat_text, lower_text):
     return ("..." if a else "") + flat_text[a:b] + ("..." if b < len(flat_text) else "")
 
 
-def extract(name, people, folder, sources):
-    """Pull quotes and facts from every source and keep only those found word for word."""
+def extract(name, people, folder, sources, dropped):
+    """Pull quotes and facts from the given sources; keep only those found word for word."""
     quotes, facts = [], []
-    dropped = {"not word for word": 0, "not an investment leader": 0}
     plist = people_list(people)
     for src in sources:
         text = (folder / f"{src['id']}.txt").read_text()
@@ -611,6 +681,15 @@ def extract(name, people, folder, sources):
                                   "evidence": ev.strip(), "section": sec, "source": src["id"]})
                 else:
                     dropped["not word for word"] += 1
+    return quotes, facts
+
+
+def quotes_per_person(people, quotes):
+    return {p["name"]: sum(q["speaker"] == p["name"] for q in quotes) for p in people}
+
+
+def finalize(people, quotes, facts, sources, dropped):
+    """Merge near-duplicates and number everything."""
     by_id = {s["id"]: s for s in sources}
     quotes = dedupe_quotes(quotes, by_id)
     facts = dedupe_facts(facts)
@@ -618,10 +697,10 @@ def extract(name, people, folder, sources):
         q["id"] = f"q{i}"
     for i, f in enumerate(facts, 1):
         f["id"] = f"f{i}"
-    per = {p["name"]: sum(q["speaker"] == p["name"] for q in quotes) for p in people}
     log(f"  checked: {len(quotes)} quotes and {len(facts)} facts kept; dropped "
         + ", ".join(f"{v} {k}" for k, v in dropped.items()))
-    log("  quotes per person: " + "; ".join(f"{k} {v}" for k, v in per.items()))
+    log("  quotes per person: " + "; ".join(
+        f"{k} {v}" for k, v in quotes_per_person(people, quotes).items()))
     return quotes, facts
 
 
@@ -784,6 +863,9 @@ def link_sources(brief, quotes, facts, by_id):
     for line in brief.splitlines():
         ids = ids_in(line)
         line = ID_RE.sub("", line).rstrip()
+        # A quote cut at a comma: '...years ago,".' reads as '...years ago."'
+        line = re.sub(r',(["”])([.;:])', r'\2\1', line)
+        line = re.sub(r',(["”])(\s*$)', r'.\1\2', line)
         sids = list(dict.fromkeys(src_of[i] for i in ids if i in src_of))
         if sids and not line.lstrip().startswith("#"):
             line += " (" + "; ".join(f"[{_short(by_id[s]['title'])}]({by_id[s]['url']})"
@@ -855,11 +937,25 @@ def research(name):
         people = find_people(name)
         log("  stage 1: collect")
         folder = SOURCES / slug(name)
-        sources = collect(name, people, folder)
+        sources, seen = collect(name, people, folder)
         if not sources:
             raise RuntimeError("no readable sources found")
         log(f"  stage 2: extract from {len(sources)} sources")
-        quotes, facts = extract(name, people, folder, sources)
+        dropped = {"not word for word": 0, "not an investment leader": 0}
+        quotes, facts = extract(name, people, folder, sources, dropped)
+        # Anyone still with few of their own words gets one targeted search.
+        per = quotes_per_person(people, quotes)
+        gaps = [p["name"] for p in people if per[p["name"]] < MIN_QUOTES]
+        if gaps:
+            log(f"  few quotes from {', '.join(gaps)}; searching for them by name")
+            new = search_more(name, people, folder, sources, seen,
+                              TASK_QUOTE_GAPS.format(gaps="\n".join(f"- {g}" for g in gaps)),
+                              "collect 3")
+            if new:
+                log(f"  extract from {len(new)} more sources")
+                q2, f2 = extract(name, people, folder, new, dropped)
+                quotes, facts = quotes + q2, facts + f2
+        quotes, facts = finalize(people, quotes, facts, sources, dropped)
         if not quotes and not facts:
             raise RuntimeError("nothing in the sources could be checked word for word")
         sources = [{k: v for k, v in s.items() if k != "hash"} for s in sources]
