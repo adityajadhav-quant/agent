@@ -1,121 +1,351 @@
-# Lone Pine Capital
+# Lone Pine Capital: quotes and facts
 
-## 1. Founders — background and prior firms
+## David Craver, Co-CIO & Managing Member (one of the three portfolio managers running the funds since 2019)
 
-- **Founded 1997 by Stephen (Steve) Mandel, Jr.** Firm site: *"Lone Pine is a research-driven, fundamental equity investor founded in 1997."* and timeline entry *"1997: Founded by Steve Mandel."* — https://www.lonepinecapital.com/story/
-- Corroborated: *"Lone Pine Capital was established in 1997 by its president and portfolio manager, Stephen Mandel."* — https://en.wikipedia.org/wiki/Lone_Pine_Capital
-- **Left Tiger with Robertson's backing:** *"In 1997, he left Tiger Management with backing from Robertson, and founded his own hedge fund, Lone Pine Capital."* — https://en.wikipedia.org/wiki/Stephen_Mandel_(hedge_fund_manager)
-- **Name origin:** *"The firm was named after a pine tree on the Dartmouth College campus that survived a lightning strike in 1887."* — https://en.wikipedia.org/wiki/Lone_Pine_Capital
-- **Career path (firm bio, primary):** *"Founded LPC in 1997. Senior managing director and consumer analyst at Tiger Management Corporation (1990-1997) – served on Management Committee, as director of equities, and portfolio manager. Mass-market retailing analyst at Goldman Sachs & Co. (1984-1990). Senior consultant at the strategy consulting firm Mars and Company (1982-1984)."* — https://www.lonepinecapital.com/team/steve-mandel/
-- **Education (firm bio, primary):** *"Graduated from Harvard Business School (1982), Dartmouth College (1978), and Phillips Exeter Academy (1974)."* — https://www.lonepinecapital.com/team/steve-mandel/ (The firm's own bio says Phillips Exeter Academy; some aggregator profiles instead say "Phillips Academy." The firm bio is the better-supported version.)
-- **Tiger Management link ("Tiger Cub"):** *"Mandel previously worked for Julian Robertson at the firm Tiger Management, making Lone Pine one of the 30 or more so-called 'Tiger Cubs'."* — https://en.wikipedia.org/wiki/Lone_Pine_Capital
-- **Reputation among peers:** Julian Robertson called him *"the greatest analyst of all time"*; Seth Klarman called him *"the best industry analyst I've ever met, who became the best long-short hedge fund manager of his generation."* — https://colossus.com/episode/lessons-from-steve-mandel/ (ep. dated 09/15/2025)
+**Tiger years**, [Goldman Sachs Exchanges: Great Investors – Fundamentals Still...](https://www.goldmansachs.com/pdfs/insights/goldman-sachs-exchanges/fundamentals-still-matter-lone-pines-david-craver/transcript.pdf), 2026-02
 
-## 2. Current investment leadership
+> Yeah, I am more of a growth at a reasonable price guy, okay? I grew up in the business with Steve Mandell who's my partner at Tiger Management, you know, 33 years ago, which is a little hard for me to believe. But back then we had, you know, a dozen or more category killer retailers who were in seven states and you could map out MSAs and figure out where they were going to go and how many boxes they were going to open and do unit economics and figure out that they were going to be much larger businesses, right?
 
-Current firm roster (Lone Pine team page) states verbatim:
-- **Steve Mandel — "Founder, Executive Chairman"**
-- **David Craver — "Managing Member, Co-CIO"**
-- **Rahul Anne — "Co-CIO"**
-- **Paul Eisenstein — "Director of Research"**
+**Background**, [Goldman Sachs Exchanges: Great Investors – Fundamentals Still...](https://www.goldmansachs.com/pdfs/insights/goldman-sachs-exchanges/fundamentals-still-matter-lone-pines-david-craver/transcript.pdf), 2026-02
 
-Other investment-team members listed: *"Jibran Ahmad, Gianni Hallak, Bill He, Murimi Nyamu, Charles Sadaka, Manita Singh, Raghav Srikanth, Cassie Wang, Winson Zeng."* Leadership outside investing: *"Brian Doherty - Head Trader"*, *"Kerry Tyler - COO"*, *"Molly McDonnell - CFO"*, *"Jeffrey Wechselblatt - General Counsel."* — https://www.lonepinecapital.com/team/
+> So, I sort of grew up seeing a lot of acorns turn into oak trees. And it's always sort of framed how I think about the world.
 
-**Steve Mandel — Founder, Executive Chairman** (his individual bio adds *"Member of the Management Committee"*). Stepped back from running money in January 2019: *"As of January 2019, Mandel will no longer manage investments for his Lone Pine Capital but will remain a managing director."* — https://en.wikipedia.org/wiki/Stephen_Mandel_(hedge_fund_manager) · Firm timeline: *"2019: Portfolio management fully transitioned to Co-CIOs."* — https://www.lonepinecapital.com/story/ · 2026 reporting confirms *"Mandel Jr stepped back from day-to-day portfolio management in 2019."* — https://hedgeweek.com/news/lone-pine-names-new-pm-as-senior-investors-depart-to-launch-new-funds
+**Background**, [Goldman Sachs Exchanges: Great Investors – Fundamentals Still...](https://www.goldmansachs.com/pdfs/insights/goldman-sachs-exchanges/fundamentals-still-matter-lone-pines-david-craver/transcript.pdf), 2026-02
 
-**David Craver — Managing Member, Co-CIO** (bio also: *"Member of the Management Committee"*).
-- **Joined 1998.** Firm bio: *"Joined LPC in 1998"*; prior roles *"Generalist analyst at Chilton Investment Company (1997-1998)"* and *"Gaming/lodging analyst at Tiger Management Corporation (1992-1995)"*; education *"Graduated from the Amos Tuck School at Dartmouth College (1997) and the University of North Carolina – Chapel Hill (1992)."* — https://www.lonepinecapital.com/team/david-craver/
-- **What he covers:** *"In his capacity as co-CIO, Dave is responsible for managing the public equity portfolio and sits on the Investment Committee for the firm's growth equity strategy."* — https://milkeninstitute.org/events/global-conference-2023/speakers/david-craver
-- **Boards:** *"He is a Board Member of The University of North Carolina at Chapel Hill Foundation Investment Fund, Inc. and the Lone Pine Foundation."* — https://milkeninstitute.org/events/global-conference-2023/speakers/david-craver
-- Under the new structure, *"Craver will retain final investment decision-making authority."* — https://hedgeweek.com/news/atreides-taps-lone-pine-co-cio-in-senior-leadership-hire
-- He appeared on Goldman Sachs' *Exchanges* podcast ("Fundamentals still matter," recorded January 2026) discussing valuation, duration and AI, and on a 2023 Milken panel, *"Disrupt or Be Disrupted: Venturing into Tech."* — https://milkeninstitute.org/content-hub/event-panels/disrupt-or-be-disrupted-venturing-tech
+> I read a lot. Everything. I read fiction. Non-fiction. Everything. I'm voracious in that way.
 
-**Rahul Anne — Co-CIO** (firm bio: *"Co-CIO, Managing Director and Member of the Management Committee"*).
-- **Joined 2016.** Firm bio: *"Joined LPC in 2016"*; prior roles *"Associate at Kohlberg Kravis Roberts & Co. (2012-2014)"* and *"Investment banking analyst at Goldman Sachs & Co. (2010-2012)"*; education *"Graduated from Harvard Business School (2016) and University of Texas at Austin (2010)."* — https://www.lonepinecapital.com/team/rahul-anne/
-- **Promotion to PM (first in over a decade):** *"Lone Pine Capital has promoted long-time investor Rahul Anne to portfolio manager, marking the first such appointment at the $19bn hedge fund founded by Stephen Mandel Jr in more than a decade."* and *"Anne has spent a decade at the firm and previously worked at KKR and Goldman Sachs."* — https://hedgeweek.com/news/lone-pine-names-new-pm-as-senior-investors-depart-to-launch-new-funds (Feb 12, 2026)
-- At that promotion, portfolio decisions *"will now require approval from a majority of Anne and co-chief investment officers David Craver and Kelly Granat."* He subsequently became Co-CIO alongside Craver. — https://hedgeweek.com/news/lone-pine-names-new-pm-as-senior-investors-depart-to-launch-new-funds · https://hedgeweek.com/news/atreides-taps-lone-pine-co-cio-in-senior-leadership-hire
+**How they think**, [Goldman Sachs Exchanges: Great Investors – Fundamentals Still...](https://www.goldmansachs.com/pdfs/insights/goldman-sachs-exchanges/fundamentals-still-matter-lone-pines-david-craver/transcript.pdf), 2026-02
 
-**Paul Eisenstein — Director of Research.** Title verbatim from the firm team page. — https://www.lonepinecapital.com/team/
+> I've told our partners that I used to be able to read a press release and tell you what the stock was going to do the next day. And that is no longer the case. And often, the moves around events are quite large relative to what a fundamental investor would consider.
 
-**Kelly Granat — departing co-CIO (to Atreides).** Firm team page and timeline: *"As Lone Pine communicated to investors, Kelly Granat will be departing as of February 1, 2027."* — https://www.lonepinecapital.com/story/ · https://www.lonepinecapital.com/team/
-- She was one of the co-CIOs sharing the role with Craver before Anne's elevation; Hedgeweek: *"Rahul Anne would become co-CIO alongside David Craver, who previously shared the role with Granat,"* and she *"is expected to join Atreides early next year as president and co-CIO, working alongside Baker."* Lone Pine described the transition as *"part of a long-term succession process."* — https://hedgeweek.com/news/atreides-taps-lone-pine-co-cio-in-senior-leadership-hire
-- Tenure: an industry report states *"Granat spent nearly 20 years at Lone Pine, where she rose to co‑CIO."* — https://asset-management-news.com/markets/atreides-names-kelly-granat-president-co-cio/ (aggregator)
-- She discussed the firm's approach on the Colossus episode *"Investing At Lone Pine,"* introduced as *"Kelly Granat is the co-CIO and Managing Director of Lone Pine Capital."* — https://colossus.com/episode/investing-at-lone-pine/ (full transcript login-walled)
+**How they think**, [Goldman Sachs Exchanges: Great Investors – Fundamentals Still...](https://www.goldmansachs.com/pdfs/insights/goldman-sachs-exchanges/fundamentals-still-matter-lone-pines-david-craver/transcript.pdf), 2026-02
 
-**Mala Gaonkar — former portfolio manager (founder of SurgoCap).** *"joined Lone Pine Capital as a founding partner in 1998"* and *"worked there as a portfolio manager for 23 years."* — https://en.wikipedia.org/wiki/Mala_Gaonkar · Departure context: *"The move fills a senior investment role left vacant following the 2022 departure of Mala Gaonkar"* who *"went on to launch SurgoCap Partners, now managing more than $6bn."* — https://hedgeweek.com/news/lone-pine-names-new-pm-as-senior-investors-depart-to-launch-new-funds · SurgoCap: *"In 2022, she left Lone Pine Capital and started SurgoCap Partners, a hedge fund which was launched in January 2023, managing $1.8 billion,"* described as *"the largest-ever debut of a hedge fund run by a woman."* — https://en.wikipedia.org/wiki/Mala_Gaonkar
+> So, I would argue it is better for me. There are fewer people active in the market that are taking fundamental views on valuation. The passive flows, by definition, are not taking a view on valuation. And then the rise of the multi strats are more of a relative game. It's a levered, relative game. It's not typically, you know, singularly focused on a company's value.
 
-Other recent departures: in February 2026 Hedgeweek reported *"Samuel Harland, Zachary Gleser and Kevin Salimian"* had *"left the firm with plans to establish their own investment vehicles."* — https://hedgeweek.com/news/lone-pine-names-new-pm-as-senior-investors-depart-to-launch-new-funds
+**How they think**, [Goldman Sachs Exchanges: Great Investors – Fundamentals Still...](https://www.goldmansachs.com/pdfs/insights/goldman-sachs-exchanges/fundamentals-still-matter-lone-pines-david-craver/transcript.pdf), 2026-02
 
-The current firm team page lists co-CIOs as Craver and Anne, consistent with Granat's announced February 1, 2027 departure to Atreides.
+> I don't care if a company's going to beat the numbers. There are a lot of people who are doing the knife fight and trying to figure out in the short term what's going to happen to an individual equity given a set of facts. And I'm trying to think about what the world is going to look like three and five years down the road.
 
-## 3. Investment style and philosophy (firm's / founder's own words)
+**How they think**, [Goldman Sachs Exchanges: Great Investors – Fundamentals Still...](https://www.goldmansachs.com/pdfs/insights/goldman-sachs-exchanges/fundamentals-still-matter-lone-pines-david-craver/transcript.pdf), 2026-02
 
-- **Firm, own words:** *"Lone Pine is a research-driven, fundamental equity investor founded in 1997... Our integrated investment team works collaboratively to invest in what we believe to be high-quality companies to generate attractive risk-adjusted returns for our partners."* Core values: *"Investors First," "Humility," "Innovation," "Integrity," "Collaboration."* — https://www.lonepinecapital.com/story/
-- **Strategy lineage / structure (firm timeline):** *"1998: Formed Management Committee as business governance structure. Launched our long/short strategy"*; *"2000: Initiated the multi-portfolio manager model"*; *"2005: Launched our long-only strategy"*; *"2016: Formalized and focused our private investment approach."* — https://www.lonepinecapital.com/story/
-- **Portfolio mix (Yale SOM, event March 30, 2026):** *"Lone Pine manages just under $20 billion, with approximately 75% in long-only strategies and 25% in long/short equity."* — https://som.yale.edu/story/2026/food-finance-stephen-mandel-founder-lone-pine-capital-evolving-markets-and-building
-- **Mandel, own words — investing behind change (core thesis):** *"We have invested pretty much forever behind change largely. When I say that, sometimes it can be a large technological change, sometimes it can be a managerial change, sometimes it could be a regulatory change, but something that is changing the dynamic for a multi-year period."* — from the *Invest Like the Best* podcast (EP. 235, "Investing Behind Change," July 20, 2021), reproduced at https://acquirersmultiple.com/2021/07/stephen-mandel-invest-in-companies-undergoing-significant-change/ (aggregator reproducing the primary interview)
-- **Mandel, own words — flexibility and fundamentals (2025 conversation):** *"one has to be very flexible in their approach to investing"*; *"you can't be married to a company or an industry because things change and they change rapidly"*; and fundamental analysis — *"understanding how a business makes its money, how it competes, who runs it. Those things are timeless."* — https://www.antoinebuteau.com/lessons-from-stephen-mandel/ (aggregator reproducing verbatim quotes)
-- **Firm design (Yale SOM):** Mandel *"structured Lone Pine with broadly distributed ownership, uniform office sizes, and a deliberate culture of meritocracy, in which more junior employees are given better office views."* — https://som.yale.edu/story/2026/food-finance-stephen-mandel-founder-lone-pine-capital-evolving-markets-and-building
+> And I have a catchphrase internally which I say it's not a bubble when everybody thinks it's a bubble. It's going to be a bubble when we get to the other side of this, which is probably going to be when OpenAI and Anthropic are public companies and we're seeing a bunch more of these use cases proliferate in big companies. And we're just a long way away from that right now.
 
-## 4. Stock selection process — what they look for
+**How they think**, [Goldman Sachs Exchanges: Great Investors – Fundamentals Still...](https://www.goldmansachs.com/pdfs/insights/goldman-sachs-exchanges/fundamentals-still-matter-lone-pines-david-craver/transcript.pdf), 2026-02
 
-- **Management quality is central (Yale SOM, March 30, 2026):** *"nearly every major investment mistake he has made traces back to a misjudgment of the people running a business."* His formative work included *"an early deep dive into Walmart that shaped his admiration for Sam Walton, and then into Costco's leadership team."* — https://som.yale.edu/story/2026/food-finance-stephen-mandel-founder-lone-pine-capital-evolving-markets-and-building
-- **Reward value-accretive reinvestment ("the Home Depot test"):** Mandel favors businesses that compound by reinvesting rather than those optimizing current free cash flow — *"if you can find things that can compound value by reinvesting in their business and do that for a long period of time, that is a great way to make money."* — https://www.antoinebuteau.com/lessons-from-stephen-mandel/ (aggregator reproducing the 2025 *Art of Investing / Joys of Compounding* conversation). The "Home Depot test" and the use of AI in equity research are explicit topics of a Sept 18, 2025 interview whose full text is paywalled (*"Login required to continue reading"*). — https://hedgefundalpha.com/education/steve-mandel-lone-pine-podcast/
-- **Caution on crowded trades / valuation (2025):** on AI, *"We have no idea who the winners are going to be. Let's keep a sane head in what we are paying for things."* — https://podcastnotes.org/art-of-investing-with-rick-buhrman-paul-buser/investing-lessons-from-steve-mandel-joys-of-compounding-with-rick-buhrman-and-paul-buser/ (aggregator/notes)
-- **Concentration:** the firm *"concentrates its capital in a select group of companies."* — https://www.daytrading.com/stephen-mandel
+> And then the fact that there is as much change going on in the world as there is today means that the value of fundamental research is higher than it's ever been. And as I said at the beginning, it's a really exciting time because there's so much change happening in the world, yeah.
 
-## 5. Size (Form ADV) and status
+**How they analyse a company**, [Goldman Sachs Exchanges: Great Investors – Fundamentals Still...](https://www.goldmansachs.com/pdfs/insights/goldman-sachs-exchanges/fundamentals-still-matter-lone-pines-david-craver/transcript.pdf), 2026-02
 
-- **Latest regulatory AUM (most recent Form ADV, filed March 30, 2026):** *"Regulatory AUM: '$21.6B'"* across *"Number of Accounts: '17'"*, essentially all discretionary — *"Pooled investment vehicles: '16' clients with '$21.3B'"* plus *"Pension and profit-sharing plans: '1' client with '$365M'."* — https://www.wealthmetrica.com/advisors/lone-pine-capital-llc-156602 (RIA profile reading SEC Form ADV; firm **CRD #156602**)
-- A press figure from a few months earlier is somewhat lower, on a different basis: *"As of October 2025, Lone Pine Capital reported $19 billion under management."* — https://en.wikipedia.org/wiki/Lone_Pine_Capital ; and Yale SOM (March 2026) put it at *"just under $20 billion."* — https://som.yale.edu/story/2026/food-finance-stephen-mandel-founder-lone-pine-capital-evolving-markets-and-building
-- **Status:** Active, SEC-registered investment adviser headquartered in Greenwich, Connecticut. — https://www.wealthmetrica.com/advisors/lone-pine-capital-llc-156602 ; SEC record confirms *"Firm Name: 'LONE PINE CAPITAL LLC'"*, *"Location: 'TWO GREENWICH PLAZA, SUITE 220, GREENWICH, CT 06830'"*, with an effective registration date of February 27, 2012. — https://api.adviserinfo.sec.gov/search/firm/156602
-- **Fund families (Form ADV):** *"the Cypress Funds, Cascade Funds, Mountain Pine Funds, and other vehicles"*; *"Total private funds advised: '14'"* comprising *"Hedge funds: '12'"* and *"private equity funds: '2'."* — https://www.wealthmetrica.com/advisors/lone-pine-capital-llc-156602
-- **Outflows context:** the firm *"faced a wave of client redemptions over the past 18 months,"* with *"clients pulling roughly $3bn from the firm in the 12 months ending July 2023."* — https://www.hedgeweek.com/lone-pine-bounces-back-in-2023/ (Jan 12, 2024)
+> How do I know when I'm wrong? That is the art to my business. Particularly in a world where there is enormous amounts of disruption that's happening. We constantly need to be asking ourselves the counterfactual on the businesses that we own and that we're underwriting.
 
-## 6. Publicly reported performance
+**How they analyse a company**, [Goldman Sachs Exchanges: Great Investors – Fundamentals Still...](https://www.goldmansachs.com/pdfs/insights/goldman-sachs-exchanges/fundamentals-still-matter-lone-pines-david-craver/transcript.pdf), 2026-02
 
-- **Funds:** *"Lone Pine Capital's investment vehicles include the Lone Cypress hedge fund, its flagship fund, and its long-only Lone Cascade strategy."* — https://en.wikipedia.org/wiki/Lone_Pine_Capital ; Wikipedia also notes that *"In 2025, Lone Pine launched its Lone Mountain Pine fund,"* which holds positions for five years or longer.
-- **2022:** Institutional Investor reports Lone Cypress *"declined by 36 percent for the year"* and *"Lone Cascade was down 42 percent."* — https://www.institutionalinvestor.com/article/2dxayili734jtzbb86ark/hedge-funds/lone-pine-makes-back-earlier-losses Hedgeweek put the drawdowns slightly differently, that the funds *"chalked top losses of 38% and 42%, respectively in 2022."* — https://www.hedgeweek.com/lone-pine-bounces-back-in-2023/
-- **2023:** Institutional Investor: *"Lone Cypress gained 19 percent"* and *"Lone Cascade surged 32 percent."* — https://www.institutionalinvestor.com/article/2dxayili734jtzbb86ark/hedge-funds/lone-pine-makes-back-earlier-losses Hedgeweek gives Cypress a touch higher, that *"the firm's flagship Cypress hedge fund strategy notched up a 20% return last year"* and its long-only Cascade strategy *"returned 32%."* — https://www.hedgeweek.com/lone-pine-bounces-back-in-2023/
-- **2024:** through Q3, *"Lone Pine Capital posted a 5 percent gain in its long-short fund, Lone Cypress, in the third quarter, bringing its total increase for the year to about 23 percent,"* with *"Lone Cascade... up 8 percent in the quarter and 25 percent for the year."* — https://www.institutionalinvestor.com/article/2dxayili734jtzbb86ark/hedge-funds/lone-pine-makes-back-earlier-losses Bloomberg reported a full-year 2024 gain of about 36% (see Open questions for the primary citation).
-- **2026 (strong first half, sharp Q3 reversal):** Cypress was *"up 44%"* through June and finished the third quarter *"up just 0.6%"* for the year, after it *"fell nearly 25% in July"* and was *"down roughly 30% for the quarter."* The long-only Cascade cooled from nearly 39% through June to *"6.7% by September."* The reversal came amid *"a sharp July selloff in AI and tech"* plus *"tensions involving Iran and a spike in oil prices"*; detractors included larger stakes in *"Nebius Group NV, ASML Holding NV and Home Depot Inc."* alongside *"MasTec Inc., AppLovin Corp. and Corning Inc."* — https://www.briefs.co/news/lone-pine-s-midyear-rally-nearly-erased-after-a-brutal-third/ (Oct 9, 2026)
+> We're looking for companies with moats around them that have a secular tailwind where we can own them with duration. And I tell the team to think about let's talk about the stock market closing tomorrow, okay, and reopening three years from now. Okay? What do you want to own in that scenario?
 
-## 7. Best primary sources
+**How they analyse a company**, [Goldman Sachs Exchanges: Great Investors – Fundamentals Still...](https://www.goldmansachs.com/pdfs/insights/goldman-sachs-exchanges/fundamentals-still-matter-lone-pines-david-craver/transcript.pdf), 2026-02
 
-- **Firm site** — team bios (education and career history) and the "Story" timeline/values: https://www.lonepinecapital.com/team/ · https://www.lonepinecapital.com/team/steve-mandel/ · https://www.lonepinecapital.com/story/
-- **Yale School of Management, "Food & Finance"** (Mandel in conversation, event March 30, 2026): https://som.yale.edu/story/2026/food-finance-stephen-mandel-founder-lone-pine-capital-evolving-markets-and-building
-- **Invest Like the Best / Colossus, EP. 235 "Investing Behind Change"** (Mandel, July 20, 2021): https://www.joincolossus.com/episodes/17309631/mandel-investing-behind-change (full transcript login-walled)
-- **Colossus, "Lessons from Steve Mandel"** (Joys of Compounding / Art of Investing crossover, Sept 15, 2025): https://colossus.com/episode/lessons-from-steve-mandel/ (transcript login-walled)
-- **Colossus, "Investing At Lone Pine"** (Kelly Granat): https://colossus.com/episode/investing-at-lone-pine/ (transcript login-walled)
-- **Goldman Sachs *Exchanges*, "Fundamentals still matter"** (David Craver, recorded Jan 2026): https://www.goldmansachs.com/insights/goldman-sachs-exchanges/fundamentals-still-matter-lone-pines-david-craver
-- **SEC Form ADV** via IAPD (CRD #156602): https://adviserinfo.sec.gov/firm/summary/156602
+> But the other thing that I think is going to be super interesting and exciting for Lone Pine is that I have a theme that I call revenge of the dinosaurs which is larger companies are going to adopt this technology and take cost out of their business in a huge way over the next two and three and four years.
 
-## 8. The founder's story
+**How they analyse a company**, [Goldman Sachs Exchanges: Great Investors – Fundamentals Still...](https://www.goldmansachs.com/pdfs/insights/goldman-sachs-exchanges/fundamentals-still-matter-lone-pines-david-craver/transcript.pdf), 2026-02
 
-- **Education and early path:** Phillips Exeter Academy (1974), Dartmouth College (1978), Harvard Business School (1982) — https://www.lonepinecapital.com/team/steve-mandel/ ; at Dartmouth he *"earned his Bachelor of Arts, majoring in Government, and he was also a member of the Psi Upsilon fraternity there."* — https://moneyinc.com/stephen-mandel-jr/ (aggregator)
-- **Career path and mentors:** Mars & Company (1982–1984), Goldman Sachs (1984–1990), then Tiger Management (1990–1997), where he *"served on Management Committee, as director of equities, and portfolio manager"* under Julian Robertson, before founding Lone Pine in 1997 with Robertson's backing. — https://www.lonepinecapital.com/team/steve-mandel/ · https://en.wikipedia.org/wiki/Stephen_Mandel_(hedge_fund_manager)
-- **Influence on firm design / ownership:** *"One of the things I took from Goldman and from Tiger... was the broad sharing of ownership and profits."* — https://www.antoinebuteau.com/lessons-from-stephen-mandel/ (aggregator reproducing a 2025 conversation)
-- **First institutional backer:** *"Lone Pine's earliest and most consequential fundraising call was to Yale's then-CIO David Swensen. His thesis was simple: if he could attract the most respected institutional investors, others would follow."* — https://som.yale.edu/story/2026/food-finance-stephen-mandel-founder-lone-pine-capital-evolving-markets-and-building
-- **Building to last:** *"The firm is now on its second generation of leadership, and Mandel expressed confidence in its ability to persist—a goal he considers as important as any investment return."* — https://som.yale.edu/story/2026/food-finance-stephen-mandel-founder-lone-pine-capital-evolving-markets-and-building
-- **Philanthropy and family:** Wikipedia lists his two charitable foundations as *"the Zoom Foundation and the Lone Pine Foundation"* and that he married *"Susan Joy Zadek"* (1982), with three children. — https://en.wikipedia.org/wiki/Stephen_Mandel_(hedge_fund_manager)
+> Well, the single greatest risk mitigant is knowing our companies. Okay? So, on the long side we tend to run quite a concentrated book. We get convicted around a theme or a company and we get sized in it. And then knowing that company and understanding the change that's happening around it is the single biggest risk mitigant for the portfolio.
 
-## 9. Lessons, mistakes, and advice to analysts
+**How they analyse a company**, [Goldman Sachs Exchanges: Great Investors – Fundamentals Still...](https://www.goldmansachs.com/pdfs/insights/goldman-sachs-exchanges/fundamentals-still-matter-lone-pines-david-craver/transcript.pdf), 2026-02
 
-- **Mistakes trace to people:** *"nearly every major investment mistake he has made traces back to a misjudgment of the people running a business."* — https://som.yale.edu/story/2026/food-finance-stephen-mandel-founder-lone-pine-capital-evolving-markets-and-building
-- **On developing people and spending time on people:** *"I have sat on every single person's review for 22 years. Never missed one"*; *"as one goes longer and longer in this business, spend more and more time thinking about people"*; *"the best way to develop people is working directly with them."* — https://www.antoinebuteau.com/lessons-from-stephen-mandel/ (aggregator reproducing 2020 and 2025 conversations)
-- **On incentives / the high-water mark:** *"the high water mark as traditionally structured was poisonous to both investors and employees."* — https://www.antoinebuteau.com/lessons-from-stephen-mandel/
-- **Advice:** *"try lots of things. Go outside your comfort zone"* and *"I wish I had tried more things because it just gives you an opportunity to learn..."* — https://www.antoinebuteau.com/lessons-from-stephen-mandel/
-- **On short selling getting harder:** *"The competition on the short side was much, much less than it is now"*; *"When there's incremental capital playing on the short side, that does change the supply-demand dynamic."* — https://acquirersmultiple.com/2021/07/stephen-mandel-invest-in-companies-undergoing-significant-change/ (aggregator reproducing *Invest Like the Best* EP. 235)
+> We don't do pair trading, okay? My view on pair trading is that works great if you're running quite a levered balance sheet. We don't tend to run the hedge fund that levered. And so, we're less concerned with alpha on the short side and we're more concerned with making money on the short side. And what that means is that we're often short things that are quite different than what we're long. And we're looking for industries, sectors where value is being destroyed.
 
----
+**How they analyse a company**, [Goldman Sachs Exchanges: Great Investors – Fundamentals Still...](https://www.goldmansachs.com/pdfs/insights/goldman-sachs-exchanges/fundamentals-still-matter-lone-pines-david-craver/transcript.pdf), 2026-02
 
-## Open questions
+> And today, you know, we are positioned quite bullishly for a bunch of reasons. One is this AI bet. We're also in from a macro environment a period where inflation is continuing to moderate. We get those views from companies that we speak to and a lot of people that we trust. And so, we feel like there's still room for the Fed to continue to move in an easing direction. And that tends to be conducive to risk.
 
-- **2024 full-year (+36%, ~$5bn gains).** Reported by Bloomberg ("Tiger Cubs score second year of gains," Jan 7, 2025) and surfaced through secondary coverage, but the Bloomberg original is paywalled and was not directly fetched: https://www.bloomberg.com/news/articles/2025-01-07/tiger-cubs-score-second-year-of-gains-on-soaring-tech-stocks
-- **2026 figures' primary source.** The reversal (Cypress +44% at end-June to +0.6% through September) traces to Bloomberg reporting (Oct 2026); the briefs.co and Yahoo Finance retellings attribute to Bloomberg but the Bloomberg original is paywalled: https://finance.yahoo.com/markets/stocks/articles/one-wall-streets-best-hedge-132506526.html Full-year 2025 percentages were not pinned to a primary source.
-- **David Craver's investing views verbatim.** His Goldman Sachs *Exchanges* appearance (recorded Jan 2026, published Feb 2026) discusses valuation, duration and AI; a widely quoted line — that the firm is *"leaning into what we consider to be the white space, which is thinking and acting with duration and viewing valuation through that lens"* — appeared via search of the transcript, but the Goldman Sachs page returned HTTP 403 and the quote needs confirmation against the primary transcript: https://www.goldmansachs.com/insights/goldman-sachs-exchanges/fundamentals-still-matter-lone-pines-david-craver
-- **Paul Eisenstein identity.** The team page lists a "Paul Eisenstein" as Director of Research. A Lone Pine managing director of the same name left around 2019–2020 to found Vetamer Capital (*"Long-time Lone Pine managing director Paul Eisenstein is starting his own fintech-focused investing firm"* — https://www.businessinsider.in/finance/news/long-time-lone-pine-managing-director-paul-eisenstein-is-starting-his-own-fintech-focused-investing-firm/articleshow/72356857.cms). Whether the current Director of Research is the same person is not confirmed; no primary bio beyond the title was retrievable, and that cited article page was not reachable on fetch.
-- **Kelly Granat's start year and sector coverage.** Her ~20-year tenure comes from an aggregator (https://asset-management-news.com/markets/atreides-names-kelly-granat-president-co-cio/); a primary bio was not located. Her Colossus episode transcript is login-walled.
-- **Mala Gaonkar's sector coverage.** She was a long-time portfolio manager and founding partner; a specific TMT/long-only coverage mandate appears in secondary summaries but was not confirmed on a primary page.
-- **"The Home Depot test," AI-in-research methodology, and short-selling views.** Confirmed as topics of the Sept 18, 2025 Hedge Fund Alpha interview, but the substance is behind *"Login required to continue reading."* — https://hedgefundalpha.com/education/steve-mandel-lone-pine-podcast/
-- **Recommended books / reading list.** No verbatim, firmly sourced reading list from Mandel was located.
+**How they analyse a company**, [Goldman Sachs Exchanges: Great Investors – Fundamentals Still...](https://www.goldmansachs.com/pdfs/insights/goldman-sachs-exchanges/fundamentals-still-matter-lone-pines-david-craver/transcript.pdf), 2026-02
+
+> Yeah. Well, we are private market investors. Okay? I feel like being active in that world is an imperative if you're going to be a good public market investor. It absolutely behooves the other part of my business. And I learn things through the research cycles on private companies that inform how I'm positioned in the public markets.
+
+**Mistakes and lessons**, [Goldman Sachs Exchanges: Great Investors – Fundamentals Still...](https://www.goldmansachs.com/pdfs/insights/goldman-sachs-exchanges/fundamentals-still-matter-lone-pines-david-craver/transcript.pdf), 2026-02
+
+> My greatest strength as an investor is the willingness to change my mind. Julian Robertson, who was my first boss, taught me that, you know, the rearview mirror is not the way to look at the world. Okay? And I saw him pivot when the facts changed in ways that were super surprising to me when I first got into the business. And you asked me the question earlier, how do you prosecute your views? You have to be willing to change, right?
+
+**People and books**, [Goldman Sachs Exchanges: Great Investors – Fundamentals Still...](https://www.goldmansachs.com/pdfs/insights/goldman-sachs-exchanges/fundamentals-still-matter-lone-pines-david-craver/transcript.pdf), 2026-02
+
+> Well, this answer is obvious for me. I mean, Steve has been the train that I've attached myself to now for 33 years. So, I respect his investment acumen. And even more highly I respect him as a human being. He's always been a great partner to me and he's the person that I would point to as the person that's most influenced me.
+
+**The firm**, [Goldman Sachs Exchanges: Great Investors – Fundamentals Still...](https://www.goldmansachs.com/pdfs/insights/goldman-sachs-exchanges/fundamentals-still-matter-lone-pines-david-craver/transcript.pdf), 2026-02
+
+> So, my firm is leaning into what we consider to be the white space, which is thinking and acting with duration and viewing valuation through that lens, which I think is different than a lot of people are doing today.
+
+**The firm**, [Goldman Sachs Exchanges: Great Investors – Fundamentals Still...](https://www.goldmansachs.com/pdfs/insights/goldman-sachs-exchanges/fundamentals-still-matter-lone-pines-david-craver/transcript.pdf), 2026-02
+
+> One is I have a very small research team. So, I like to say I have a small group that's focused on big questions. Right? There's more change happening in the world today than I've seen in my career. And I even put the internet bubble in that same vein.
+
+**The firm**, [Goldman Sachs Exchanges: Great Investors – Fundamentals Still...](https://www.goldmansachs.com/pdfs/insights/goldman-sachs-exchanges/fundamentals-still-matter-lone-pines-david-craver/transcript.pdf), 2026-02
+
+> So, that is the competitive advantage. The ability and willingness to act with duration. The volatility we talked about earlier is often presenting opportunity when the market overreacts to certain information flow. And the firm itself has longevity both in terms of our reputation. An enormous amount of the money that we manage is our own money. Okay? So, that by definition has duration to it.
+
+## Kelly Granat, Co-CIO (at firm since 2007; co-CIO/PM since 2019; departing Feb 1, 2027 to become president and co-CIO of Atreides Management)
+
+**Mistakes and lessons**, [Lone Pine 2.0: How the $18 billion Tiger Cub has changed since...](https://b17news.com/lone-pine-2-0-how-the-18-billion-tiger-cub-has-changed-since-stephen-mandel-jr-s-retirement/)
+
+> We had lost balance in the portfolio,
+
+**Mistakes and lessons**, [Lone Pine 2.0: How the $18 billion Tiger Cub has changed since...](https://b17news.com/lone-pine-2-0-how-the-18-billion-tiger-cub-has-changed-since-stephen-mandel-jr-s-retirement/)
+
+> a lack of accountability around valuation.
+
+**Mistakes and lessons**, [Lone Pine 2.0: How the $18 billion Tiger Cub has changed since...](https://b17news.com/lone-pine-2-0-how-the-18-billion-tiger-cub-has-changed-since-stephen-mandel-jr-s-retirement/)
+
+> There are lots of ways to make money in the market, and we just got really narrow in our purview,
+
+**The firm**, [Lone Pine 2.0: How the $18 billion Tiger Cub has changed since...](https://b17news.com/lone-pine-2-0-how-the-18-billion-tiger-cub-has-changed-since-stephen-mandel-jr-s-retirement/)
+
+> shoring up the organization for a different world
+
+**The firm**, [Lone Pine 2.0: How the $18 billion Tiger Cub has changed since...](https://b17news.com/lone-pine-2-0-how-the-18-billion-tiger-cub-has-changed-since-stephen-mandel-jr-s-retirement/)
+
+> We wouldn't do things like this five or 10 years ago,
+
+**The firm**, [Lone Pine 2.0: How the $18 billion Tiger Cub has changed since...](https://b17news.com/lone-pine-2-0-how-the-18-billion-tiger-cub-has-changed-since-stephen-mandel-jr-s-retirement/)
+
+> The onus is on us to tell our story,
+
+**The firm**, [Lone Pine 2.0: How the $18 billion Tiger Cub has changed since...](https://b17news.com/lone-pine-2-0-how-the-18-billion-tiger-cub-has-changed-since-stephen-mandel-jr-s-retirement/)
+
+> There are other things we need to be doing to continue to develop and grow our business.
+
+**The firm**, [Lone Pine 2.0: How the $18 billion Tiger Cub has changed since...](https://b17news.com/lone-pine-2-0-how-the-18-billion-tiger-cub-has-changed-since-stephen-mandel-jr-s-retirement/)
+
+> If I'm in this seat in 10 years, that's probably not the best outcome for our LPs,
+
+## Mala Gaonkar, former Portfolio Manager & founding partner (1997-2022; one of three PMs running the funds from 2019; left to found SurgoCap Partners)
+
+**Tiger years**, [Mala Gaonkar: Building SurgoCap, Identifying Great Businesses and...](https://podscripts.co/podcasts/in-good-company-with-nicolai-tangen/mala-gaonkar-building-surgocap-identifying-great-businesses-and-learning-from-mistakes), 2026-01
+
+> I think there were several. I mean, I think, and I was really lucky to work with the really group of people there, including Steve.
+
+**Background**, [Mala Gaonkar: Building SurgoCap, Identifying Great Businesses and...](https://podscripts.co/podcasts/in-good-company-with-nicolai-tangen/mala-gaonkar-building-surgocap-identifying-great-businesses-and-learning-from-mistakes), 2026-01
+
+> I really think the investment business broadly, whether you're an outsider in any way, shape, or form is a great one. It's about as meritocratic a business as I can think of. I mean, I could be a green Martian with two horns in my head, but if I produce investment returns, there'll be a line out the door, you know, wanting to get my product, right?
+
+**Background**, [HIGHLIGHTS: Mala Gaonkar — Founder of SurgoCap Partners (In Good...](https://podscripts.co/podcasts/in-good-company-with-nicolai-tangen/highlights-mala-gaonkar-founder-of-surgocap-partners), 2026-01
+
+> I would say, look, first of all, I hope that's a record that's broken very quickly. And I'm sure it will be. There's some really amazing, talented woman out there. Look, I hope I'm not just a role model for women, but, you know, the broader investment community and hopefully over time, the philanthropic community as well. That's a very important part of my work and my ethos and my identity.
+
+**How they think**, [HIGHLIGHTS: Mala Gaonkar — Founder of SurgoCap Partners (In Good...](https://podscripts.co/podcasts/in-good-company-with-nicolai-tangen/highlights-mala-gaonkar-founder-of-surgocap-partners), 2026-01
+
+> But the way I define a great business is a business with very long duration modes. And duration really is our true differentiation.
+
+**How they think**, [Mala Gaonkar: Building SurgoCap, Identifying Great Businesses and...](https://podscripts.co/podcasts/in-good-company-with-nicolai-tangen/mala-gaonkar-building-surgocap-identifying-great-businesses-and-learning-from-mistakes), 2026-01
+
+> I think the spice for us is quality. So I think we have really moted, long-duration businesses, and we have very de-biased ways of tracking the data, where it's not just based on my intuition or the team's intuition, but really based on, you know, systemic thinking and not silo thinking, that's the spice.
+
+**How they think**, [Mala Gaonkar: Building SurgoCap, Identifying Great Businesses and...](https://podscripts.co/podcasts/in-good-company-with-nicolai-tangen/mala-gaonkar-building-surgocap-identifying-great-businesses-and-learning-from-mistakes), 2026-01
+
+> stocks move as much in narrative as they move on numbers. So you have to be respectful of that context and just be appreciative of the content.
+
+**How they think**, [Mala Gaonkar: Building SurgoCap, Identifying Great Businesses and...](https://podscripts.co/podcasts/in-good-company-with-nicolai-tangen/mala-gaonkar-building-surgocap-identifying-great-businesses-and-learning-from-mistakes), 2026-01
+
+> I mean a business that has very high incremental REOCs, because ultimately the value of a business is going to be the return in incremental invested capital times the dollars you can put to work at those incremental returns, right?
+
+**How they think**, [Mala Gaonkar: Building SurgoCap, Identifying Great Businesses and...](https://podscripts.co/podcasts/in-good-company-with-nicolai-tangen/mala-gaonkar-building-surgocap-identifying-great-businesses-and-learning-from-mistakes), 2026-01
+
+> There are many businesses that have, you know, not many, but there's some great business of high incremental returns, but the capital they can put to work at those incremental returns are diminishing. The growth market isn't there.
+
+**How they think**, [Mala Gaonkar: Building SurgoCap, Identifying Great Businesses and...](https://podscripts.co/podcasts/in-good-company-with-nicolai-tangen/mala-gaonkar-building-surgocap-identifying-great-businesses-and-learning-from-mistakes), 2026-01
+
+> And I think be aware of certainty. I think that's probably another commonality across all of these. The person who's 100% sure that X or Y or Z is happening is something that always raises a red flag with me. It never is that certain.
+
+**How they think**, [HIGHLIGHTS: Mala Gaonkar — Founder of SurgoCap Partners (In Good...](https://podscripts.co/podcasts/in-good-company-with-nicolai-tangen/highlights-mala-gaonkar-founder-of-surgocap-partners), 2026-01
+
+> when, you know, we started investing career, we were buying GPUs to, you know, make our video games look a little, little more fun. And then fast forward to now, they're actually driving what's probably one of the more tectonic plate shifts in terms of, you know, social and demographic and technology shifts of our time, which is AI. So I think how old technologies are disrupt in new ways and looking for that in non-tech businesses is something we spend a lot of time on as well.
+
+**How they think**, [HIGHLIGHTS: Mala Gaonkar — Founder of SurgoCap Partners (In Good...](https://podscripts.co/podcasts/in-good-company-with-nicolai-tangen/highlights-mala-gaonkar-founder-of-surgocap-partners), 2026-01
+
+> I think another reason, to look at the private markets is because they're often the most disruptive. Change always happens at the edges, not at the core, right? And that's my fundamental view. And the edges is really the small company, the private company, the unsung founder who's just emerging. That's really where change at the margin will happen.
+
+**How they think**, [Mala Gaonkar: Building SurgoCap, Identifying Great Businesses and...](https://www.signalcast.app/episode/in-good-company-with-nicolai-tangen/mala-gaonkar-building-surgocap-identifying-great-businesses-and-learning-from-mistakes), 2026-01-21
+
+> ServoCap tries to do what many investment firms try to do. It tries to beat the market, over a three to five year cycle with less risk than the market. A risk defined as loss of capital, not volatility.
+
+**How they think**, [Mala Gaonkar: Building SurgoCap, Identifying Great Businesses and...](https://www.signalcast.app/episode/in-good-company-with-nicolai-tangen/mala-gaonkar-building-surgocap-identifying-great-businesses-and-learning-from-mistakes), 2026-01-21
+
+> And so that distillation has led to SSURGO. There are many different factors that lead to identification of a truly brilliant business. But the way I define a great business is a business with very long duration motes, and duration really is our true differentiation.
+
+**How they analyse a company**, [Mala Gaonkar: Building SurgoCap, Identifying Great Businesses and...](https://podscripts.co/podcasts/in-good-company-with-nicolai-tangen/mala-gaonkar-building-surgocap-identifying-great-businesses-and-learning-from-mistakes), 2026-01
+
+> So we decided I wanted to keep the team small. If there was consistent piece of advice I got from CEOs, many have been on this podcast with you, whether they're running huge companies or small businesses or founders, was to keep the team size small.
+
+**How they analyse a company**, [Mala Gaonkar: Building SurgoCap, Identifying Great Businesses and...](https://podscripts.co/podcasts/in-good-company-with-nicolai-tangen/mala-gaonkar-building-surgocap-identifying-great-businesses-and-learning-from-mistakes), 2026-01
+
+> Jeff Bezos has talked about sort of two pizza box teams. I think we'd like to stay at one pizza box in terms of our team size.
+
+**How they analyse a company**, [Mala Gaonkar: Building SurgoCap, Identifying Great Businesses and...](https://podscripts.co/podcasts/in-good-company-with-nicolai-tangen/mala-gaonkar-building-surgocap-identifying-great-businesses-and-learning-from-mistakes), 2026-01
+
+> I very intentionally set on these four verticals that happen to be enterprise data, tech broadly, financial services and healthcare services as well as industrial technologies, because I felt those were the areas where these themes of emerging technology disruption were most relevant.
+
+**How they analyse a company**, [Mala Gaonkar: Building SurgoCap, Identifying Great Businesses and...](https://podscripts.co/podcasts/in-good-company-with-nicolai-tangen/mala-gaonkar-building-surgocap-identifying-great-businesses-and-learning-from-mistakes), 2026-01
+
+> The next step is to, to your point, your question earlier about intuition, system one versus system two thinking is then to put it through a very fine filter of the overall investment checklist. I very much believe in a kind of a checklist-driven approach.
+
+**How they analyse a company**, [Mala Gaonkar: Building SurgoCap, Identifying Great Businesses and...](https://podscripts.co/podcasts/in-good-company-with-nicolai-tangen/mala-gaonkar-building-surgocap-identifying-great-businesses-and-learning-from-mistakes), 2026-01
+
+> For as long as possible, on the long side. obviously. Shorts are obviously different. They're more catalyst-driven and usually tend to have sort of some nine-month kind of catalyst periods.
+
+**How they analyse a company**, [HIGHLIGHTS: Mala Gaonkar — Founder of SurgoCap Partners (In Good...](https://podscripts.co/podcasts/in-good-company-with-nicolai-tangen/highlights-mala-gaonkar-founder-of-surgocap-partners), 2026-01
+
+> It's a great question because it's really the opposite muscle of the long side, as you know. It's really thinking about, so sometimes you will see clear the shorts that are the broken mirror images of the longs. X is winning, Y is losing. I find those are very rare and few and far between, and that's not enough usually.
+
+**How they analyse a company**, [Mala Gaonkar: Building SurgoCap, Identifying Great Businesses and...](https://podscripts.co/podcasts/in-good-company-with-nicolai-tangen/mala-gaonkar-building-surgocap-identifying-great-businesses-and-learning-from-mistakes), 2026-01
+
+> I do. I think valuation matters a lot. We look at free cash flow multiples. We expense stock-based comp. We do all the unfashionable things and look at things pretty conservatively. And the reason for that is what I said earlier about wanting to manage risk.
+
+**How they analyse a company**, [HIGHLIGHTS: Mala Gaonkar — Founder of SurgoCap Partners (In Good...](https://podscripts.co/podcasts/in-good-company-with-nicolai-tangen/highlights-mala-gaonkar-founder-of-surgocap-partners), 2026-01
+
+> If you want to deliver at scale and with quality, you have to be a tech business. And I think understanding the tech stack map of businesses is something we spend a lot of time on, especially in non-tech businesses.
+
+**How they analyse a company**, [HIGHLIGHTS: Mala Gaonkar — Founder of SurgoCap Partners (In Good...](https://podscripts.co/podcasts/in-good-company-with-nicolai-tangen/highlights-mala-gaonkar-founder-of-surgocap-partners), 2026-01
+
+> I very intentionally set on these four verticals that happened to be enterprise data, so tech broadly, financial services and healthcare services as well as industrial technologies, because I felt those were the areas where these themes of emerging technology disruption were most relevant and where you could see market leaders with very durable modes where incremental returns and the capital you could put to work at those incremental returns had a clearer path given all the technology trends.
+
+**How they analyse a company**, [HIGHLIGHTS: Mala Gaonkar — Founder of SurgoCap Partners (In Good...](https://podscripts.co/podcasts/in-good-company-with-nicolai-tangen/highlights-mala-gaonkar-founder-of-surgocap-partners), 2026-01
+
+> Usually, if it plays out through some combination of clear price competitive pressures, clear share competitive pressures leading to those pricing pressures, and then that combined with, you know, other factors such as just mis-execution by management, you have a pretty good short. The problem, though, is that combination of factors occurring within the time frame, you need is a tricky one.
+
+**How they analyse a company**, [Mala Gaonkar: Building SurgoCap, Identifying Great Businesses and...](https://www.signalcast.app/episode/in-good-company-with-nicolai-tangen/mala-gaonkar-building-surgocap-identifying-great-businesses-and-learning-from-mistakes), 2026-01-21
+
+> And the way we try to achieve that is by identifying this very small handful of truly great businesses that exist in the world, and we do that through a our product is really our process, a very transparent process of looking for very specific factors that really are distillation, as you pointed out earlier, of my lessons I've learned, the many mistakes and lessons I've learned, from investing over twenty three years with some of the best, people in the business, my former colleagues at at Lone Pine.
+
+**How they analyse a company**, [Mala Gaonkar: Building SurgoCap, Identifying Great Businesses and...](https://www.signalcast.app/episode/in-good-company-with-nicolai-tangen/mala-gaonkar-building-surgocap-identifying-great-businesses-and-learning-from-mistakes), 2026-01-21
+
+> As I said, a small handful. I don't think there are that many. We focus on really four verticals where I think there is a bit of an edge, from a one very specific factor is techno every business is a technology business.
+
+**How they analyse a company**, [Mala Gaonkar: Building SurgoCap, Identifying Great Businesses and...](https://www.signalcast.app/episode/in-good-company-with-nicolai-tangen/mala-gaonkar-building-surgocap-identifying-great-businesses-and-learning-from-mistakes), 2026-01-21
+
+> Right? So if you're an aerospace company or a medtech business or a financial data business, you are a technology company in your backbone. If you wanna deliver at scale and with quality, you have to be a tech business. And I think understanding the tech stack map of businesses is something we spend a lot of time on, especially in non tech businesses.
+
+**How they analyse a company**, [Mala Gaonkar: Building SurgoCap, Identifying Great Businesses and...](https://www.signalcast.app/episode/in-good-company-with-nicolai-tangen/mala-gaonkar-building-surgocap-identifying-great-businesses-and-learning-from-mistakes), 2026-01-21
+
+> The second is how old technologies can disrupt in very new ways. So if you think about something like, we've talked about this, but the auto industry, which employs far more people in the tech industry, but it's being disrupted right now by, you know, technology that was invented in 1976, you know, the, the the the lithium ion batteries. So I think that is that's always interesting to me, or, you know, in when, you know, we started investing in Korea, we were buying GPUs to, you know, make our video games look a little little little more fun.
+
+**Mistakes and lessons**, [Mala Gaonkar: Building SurgoCap, Identifying Great Businesses and...](https://podscripts.co/podcasts/in-good-company-with-nicolai-tangen/mala-gaonkar-building-surgocap-identifying-great-businesses-and-learning-from-mistakes), 2026-01
+
+> I've had plenty of failures, but my first job, you know, working in Russian, Mongolia as a junior analyst for the World Bank, you know, I came in there, this is a particularly poignant example, I came in there thinking, okay, great, we're going to take these state-owned enterprises, we're going to value them, we're going to distribute tickets through the various local bank branches, open up the stock market, boom, capitalism, liberal democracy, it's all going to be awesome, the end of history, done.
+
+**Mistakes and lessons**, [Mala Gaonkar: Building SurgoCap, Identifying Great Businesses and...](https://podscripts.co/podcasts/in-good-company-with-nicolai-tangen/mala-gaonkar-building-surgocap-identifying-great-businesses-and-learning-from-mistakes), 2026-01
+
+> One of my biggest mistakes at Lom Pine was shorting Nokia.
+
+**Mistakes and lessons**, [Mala Gaonkar: Building SurgoCap, Identifying Great Businesses and...](https://podscripts.co/podcasts/in-good-company-with-nicolai-tangen/mala-gaonkar-building-surgocap-identifying-great-businesses-and-learning-from-mistakes), 2026-01
+
+> So, you know, I thought I was absolutely right. And then obviously 2014 Microsoft comes out and buys the thing for like $7 billion. And it was a very painful day for me and for... and for my firm. And then 18 months later, Microsoft writes it off. It's gone. And so you can be right and you can be completely and utterly wrong to your earlier point in the short side.
+
+**Mistakes and lessons**, [Mala Gaonkar: Building SurgoCap, Identifying Great Businesses and...](https://podscripts.co/podcasts/in-good-company-with-nicolai-tangen/mala-gaonkar-building-surgocap-identifying-great-businesses-and-learning-from-mistakes), 2026-01
+
+> So thinking about a business not a business, not an isolation, but I'm thinking more systemically, but not in silos, is something I have to learn over and over again and something I teach my team. So systemic, not silo thinking.
+
+**Mistakes and lessons**, [Mala Gaonkar: Building SurgoCap, Identifying Great Businesses and...](https://podscripts.co/podcasts/in-good-company-with-nicolai-tangen/mala-gaonkar-building-surgocap-identifying-great-businesses-and-learning-from-mistakes), 2026-01
+
+> So I sold, which I shouldn't have, but here's the bigger, that was a mistake, but the bigger mistake was not that. The bigger mistake was then not revisiting NVIDIA later. So this some cost bias I find is a very powerful one, and this why I spend so much time now at Sergo to make sure that we keep a strong kind of survey of the available idea sets out there and make sure we continue to revise, including the names that we missed, so errors of omission as well.
+
+**Mistakes and lessons**, [Mala Gaonkar: Building SurgoCap, Identifying Great Businesses and...](https://podscripts.co/podcasts/in-good-company-with-nicolai-tangen/mala-gaonkar-building-surgocap-identifying-great-businesses-and-learning-from-mistakes), 2026-01
+
+> Yeah, but in my opinion, that's not an excuse. And I think precisely because that is so hard, it's a really important and interesting opportunity set for new ideas when you are wrong, which happens a lot.
+
+**People and books**, [Mala Gaonkar: Building SurgoCap, Identifying Great Businesses and...](https://podscripts.co/podcasts/in-good-company-with-nicolai-tangen/mala-gaonkar-building-surgocap-identifying-great-businesses-and-learning-from-mistakes), 2026-01
+
+> And I remember my father once giving me this great quote from Bertrand Russell, which is humans will do anything they can to not have to think.
+
+**People and books**, [Mala Gaonkar: Building SurgoCap, Identifying Great Businesses and...](https://podscripts.co/podcasts/in-good-company-with-nicolai-tangen/mala-gaonkar-building-surgocap-identifying-great-businesses-and-learning-from-mistakes), 2026-01
+
+> So I was very lucky to meet Paul Farmer, who was early in building partners in health at the time. He sadly passed away, but was a great mentor to me. And he always said, you know, public health is more like, you know, armed robbery than it is, you know, helping the old lady cross the road. You have to break things to build things.
+
+**The firm**, [HIGHLIGHTS: Mala Gaonkar — Founder of SurgoCap Partners (In Good...](https://podscripts.co/podcasts/in-good-company-with-nicolai-tangen/highlights-mala-gaonkar-founder-of-surgocap-partners), 2026-01
+
+> Sergo Cap tries to do what many investment firms try to do. It tries to beat the market over a three to five-year cycle with less risk than the market, a risk defined as loss of capital, not volatility. And the way we try to achieve that is by identifying this very small handful of truly great businesses that exist.
+
+## Facts
+
+- David Craver worked with Steve Mandel at Tiger Management 33 years ago. ([Goldman Sachs Exchanges: Great Investors – Fundamentals Still...](https://www.goldmansachs.com/pdfs/insights/goldman-sachs-exchanges/fundamentals-still-matter-lone-pines-david-craver/transcript.pdf), 2026-02)
+- Julian Robertson was David Craver's first boss. ([Goldman Sachs Exchanges: Great Investors – Fundamentals Still...](https://www.goldmansachs.com/pdfs/insights/goldman-sachs-exchanges/fundamentals-still-matter-lone-pines-david-craver/transcript.pdf), 2026-02)
+- David Craver has attached himself to Steve Mandel for 33 years. ([Goldman Sachs Exchanges: Great Investors – Fundamentals Still...](https://www.goldmansachs.com/pdfs/insights/goldman-sachs-exchanges/fundamentals-still-matter-lone-pines-david-craver/transcript.pdf), 2026-02)
+- She set up Lone Pine with Steve Mandel. ([Mala Gaonkar: Building SurgoCap, Identifying Great Businesses and...](https://podscripts.co/podcasts/in-good-company-with-nicolai-tangen/mala-gaonkar-building-surgocap-identifying-great-businesses-and-learning-from-mistakes), 2026-01)
+- She started at Lone Pine in 1998. ([Mala Gaonkar: Building SurgoCap, Identifying Great Businesses and...](https://podscripts.co/podcasts/in-good-company-with-nicolai-tangen/mala-gaonkar-building-surgocap-identifying-great-businesses-and-learning-from-mistakes), 2026-01)
+- Lone Pine is a Tiger Cub hedge fund. ([Lone Pine 2.0: How the $18 billion Tiger Cub has changed since...](https://b17news.com/lone-pine-2-0-how-the-18-billion-tiger-cub-has-changed-since-stephen-mandel-jr-s-retirement/))
+- It was always understood Mandel would eventually hand over the reins. ([Lone Pine 2.0: How the $18 billion Tiger Cub has changed since...](https://b17news.com/lone-pine-2-0-how-the-18-billion-tiger-cub-has-changed-since-stephen-mandel-jr-s-retirement/))
+- Lone Pine was founded by former Tiger Management portfolio manager Steve Mandel in 1997. ([Atreides taps Lone Pine co-CIO in senior leadership hire](https://www.alpha-maven.com/story/hedge-fund/atreides-taps-lone-pine-co-cio-in-senior-leadership-hire), 2026)
+- Kelly Granat is Co-Chief Investment Officer and Managing Director at Lone Pine Capital. ([Kelly Granat – Investing At Lone Pine (full transcript)](https://spoken.md/episode/kelly-granat-investing-at-lone-pine-1000698706137), 2025-03-11)
+- David Craver joined Lone Pine in 1998. ([Goldman Sachs Exchanges: Great Investors – Fundamentals Still...](https://www.goldmansachs.com/pdfs/insights/goldman-sachs-exchanges/fundamentals-still-matter-lone-pines-david-craver/transcript.pdf), 2026-02)
+- Steve Mandel has conducted David Craver's employee review for the last 25 years. ([Goldman Sachs Exchanges: Great Investors – Fundamentals Still...](https://www.goldmansachs.com/pdfs/insights/goldman-sachs-exchanges/fundamentals-still-matter-lone-pines-david-craver/transcript.pdf), 2026-02)
+- David Craver grew up in South Carolina attending public school and did not come from wealth. ([Goldman Sachs Exchanges: Great Investors – Fundamentals Still...](https://www.goldmansachs.com/pdfs/insights/goldman-sachs-exchanges/fundamentals-still-matter-lone-pines-david-craver/transcript.pdf), 2026-02)
+- She spent 23 years as a founding partner of Lone Pine Capital. ([Mala Gaonkar: Building SurgoCap, Identifying Great Businesses and...](https://podscripts.co/podcasts/in-good-company-with-nicolai-tangen/mala-gaonkar-building-surgocap-identifying-great-businesses-and-learning-from-mistakes), 2026-01)
+- Her first job was as a junior analyst for the World Bank working in Russia and Mongolia. ([Mala Gaonkar: Building SurgoCap, Identifying Great Businesses and...](https://podscripts.co/podcasts/in-good-company-with-nicolai-tangen/mala-gaonkar-building-surgocap-identifying-great-businesses-and-learning-from-mistakes), 2026-01)
+- She grew up partly in the U.S. and partly in India, in Bangalore. ([Mala Gaonkar: Building SurgoCap, Identifying Great Businesses and...](https://podscripts.co/podcasts/in-good-company-with-nicolai-tangen/mala-gaonkar-building-surgocap-identifying-great-businesses-and-learning-from-mistakes), 2026-01)
+- Her mother is a doctor and her father is an academic. ([Mala Gaonkar: Building SurgoCap, Identifying Great Businesses and...](https://podscripts.co/podcasts/in-good-company-with-nicolai-tangen/mala-gaonkar-building-surgocap-identifying-great-businesses-and-learning-from-mistakes), 2026-01)
+- She co-founded Surgo Health with a former Gates Foundation colleague over a decade ago. ([Mala Gaonkar: Building SurgoCap, Identifying Great Businesses and...](https://podscripts.co/podcasts/in-good-company-with-nicolai-tangen/mala-gaonkar-building-surgocap-identifying-great-businesses-and-learning-from-mistakes), 2026-01)
+- Mala Gaonkar and Samus Geyer set up Surgo Health over a decade ago. ([Mala Gaonkar: Building SurgoCap, Identifying Great Businesses and...](https://podscripts.co/podcasts/in-good-company-with-nicolai-tangen/mala-gaonkar-building-surgocap-identifying-great-businesses-and-learning-from-mistakes), 2026-01)
+- Stephen Mandel is Founder and President of Lone Pine Capital. ([Graham & Doddsville, Issue 2 (Summer 2007) – Stephen Mandel...](https://business.columbia.edu/sites/default/files-efs/imce-uploads/Graham%20and%20Doddsville%20-%20Issue%202_Summer%202007.pdf), 2007)
+- Mandel began his career as a consumer and retail equity research analyst at Goldman Sachs. ([Food & Finance: Stephen Mandel, Founder of Lone Pine Capital, on...](https://som.yale.edu/story/2026/food-finance-stephen-mandel-founder-lone-pine-capital-evolving-markets-and-building), 2026)
+- Mandel stepped back from day-to-day portfolio management eight years ago. ([Food & Finance: Stephen Mandel, Founder of Lone Pine Capital, on...](https://som.yale.edu/story/2026/food-finance-stephen-mandel-founder-lone-pine-capital-evolving-markets-and-building), 2026)
+- Kelly Granat will depart Lone Pine as of February 1, 2027. ([Story – Lone Pine Capital](https://www.lonepinecapital.com/story/))
+- David Craver is Managing Member and Co-CIO at Lone Pine. ([News – Lone Pine Capital](https://www.lonepinecapital.com/news/))
+- Stephen Mandel is Lone Pine's Founder and Executive Chairman. ([News – Lone Pine Capital](https://www.lonepinecapital.com/news/))
+- Before SurgoCap, Mala Gaonkar spent 23 years as a founding partner of Lone Pine Capital. ([HIGHLIGHTS: Mala Gaonkar — Founder of SurgoCap Partners (In Good...](https://podscripts.co/podcasts/in-good-company-with-nicolai-tangen/highlights-mala-gaonkar-founder-of-surgocap-partners), 2026-01)
+- She invested for over 23 years alongside her former colleagues at Lone Pine. ([HIGHLIGHTS: Mala Gaonkar — Founder of SurgoCap Partners (In Good...](https://podscripts.co/podcasts/in-good-company-with-nicolai-tangen/highlights-mala-gaonkar-founder-of-surgocap-partners), 2026-01)
+- She spent 23 years as a founding partner of Lone Pine Capital. ([Mala Gaonkar: Building SurgoCap, Identifying Great Businesses and...](https://www.signalcast.app/episode/in-good-company-with-nicolai-tangen/mala-gaonkar-building-surgocap-identifying-great-businesses-and-learning-from-mistakes), 2026-01-21)
+- Billionaire founder Stephen Mandel Jr. retired in 2019. ([Lone Pine 2.0: How the $18 billion Tiger Cub has changed since...](https://b17news.com/lone-pine-2-0-how-the-18-billion-tiger-cub-has-changed-since-stephen-mandel-jr-s-retirement/))
+- Granat is a former Harvard tennis player who joined Lone Pine in 2007. ([Lone Pine 2.0: How the $18 billion Tiger Cub has changed since...](https://b17news.com/lone-pine-2-0-how-the-18-billion-tiger-cub-has-changed-since-stephen-mandel-jr-s-retirement/))
+- Granat and Craver are both in their 50s. ([Lone Pine 2.0: How the $18 billion Tiger Cub has changed since...](https://b17news.com/lone-pine-2-0-how-the-18-billion-tiger-cub-has-changed-since-stephen-mandel-jr-s-retirement/))
+- Mala Gaonkar, one of three people Mandel left in charge of the portfolio, departed in early 2022. ([Lone Pine 2.0: How the $18 billion Tiger Cub has changed since...](https://b17news.com/lone-pine-2-0-how-the-18-billion-tiger-cub-has-changed-since-stephen-mandel-jr-s-retirement/))
+- Granat, co-CIO of Lone Pine Capital, is appointed president and co-CIO of Atreides Management effective early 2027. ([Atreides taps Lone Pine co-CIO in senior leadership hire](https://www.alpha-maven.com/story/hedge-fund/atreides-taps-lone-pine-co-cio-in-senior-leadership-hire), 2026)
+- Granat has nearly two decades of investment experience from Lone Pine and was instrumental in its long-short strategy. ([Atreides taps Lone Pine co-CIO in senior leadership hire](https://www.alpha-maven.com/story/hedge-fund/atreides-taps-lone-pine-co-cio-in-senior-leadership-hire), 2026)
+- Rahul Anne becomes co-CIO alongside David Craver, who retains final investment decision-making authority. ([Atreides taps Lone Pine co-CIO in senior leadership hire](https://www.alpha-maven.com/story/hedge-fund/atreides-taps-lone-pine-co-cio-in-senior-leadership-hire), 2026)
+- Craver previously shared the co-CIO position with Granat and retains final investment decision-making authority. ([Atreides taps Lone Pine co-CIO in senior leadership hire](https://www.alpha-maven.com/story/hedge-fund/atreides-taps-lone-pine-co-cio-in-senior-leadership-hire), 2026)
+- SurgoCap can invest in private companies. ([HIGHLIGHTS: Mala Gaonkar — Founder of SurgoCap Partners (In Good...](https://podscripts.co/podcasts/in-good-company-with-nicolai-tangen/highlights-mala-gaonkar-founder-of-surgocap-partners), 2026-01)
+- SurgoCap shorts stocks. ([HIGHLIGHTS: Mala Gaonkar — Founder of SurgoCap Partners (In Good...](https://podscripts.co/podcasts/in-good-company-with-nicolai-tangen/highlights-mala-gaonkar-founder-of-surgocap-partners), 2026-01)
+- Lone Pine did not own Nvidia last year. ([Lone Pine 2.0: How the $18 billion Tiger Cub has changed since...](https://b17news.com/lone-pine-2-0-how-the-18-billion-tiger-cub-has-changed-since-stephen-mandel-jr-s-retirement/))
+- She shorted Nokia; Microsoft bought it in 2014 for about $7 billion and wrote it off 18 months later. ([Mala Gaonkar: Building SurgoCap, Identifying Great Businesses and...](https://podscripts.co/podcasts/in-good-company-with-nicolai-tangen/mala-gaonkar-building-surgocap-identifying-great-businesses-and-learning-from-mistakes), 2026-01)
+- She describes a Nokia short that was right on fundamentals but hurt when Microsoft acquired Nokia for seven billion dollars. ([Mala Gaonkar: Building SurgoCap, Identifying Great Businesses and...](https://www.signalcast.app/episode/in-good-company-with-nicolai-tangen/mala-gaonkar-building-surgocap-identifying-great-businesses-and-learning-from-mistakes), 2026-01-21)
+- She missed NVIDIA's AI transformation after selling due to the crypto crash and China gaming delays. ([Mala Gaonkar: Building SurgoCap, Identifying Great Businesses and...](https://www.signalcast.app/episode/in-good-company-with-nicolai-tangen/mala-gaonkar-building-surgocap-identifying-great-businesses-and-learning-from-mistakes), 2026-01-21)
+- Lone Pine Capital manages over $19 billion in AUM with a focus on long-term, fundamental-based investing. ([Goldman Sachs Exchanges: Great Investors – Fundamentals Still...](https://www.goldmansachs.com/pdfs/insights/goldman-sachs-exchanges/fundamentals-still-matter-lone-pines-david-craver/transcript.pdf), 2026-02)
+- David Craver is co-chief investment officer of Lone Pine Capital. ([Goldman Sachs Exchanges: Great Investors – Fundamentals Still...](https://www.goldmansachs.com/pdfs/insights/goldman-sachs-exchanges/fundamentals-still-matter-lone-pines-david-craver/transcript.pdf), 2026-02)
+- She founded SurgoCap with $1.8 billion and it has since grown to $6 billion. ([Mala Gaonkar: Building SurgoCap, Identifying Great Businesses and...](https://podscripts.co/podcasts/in-good-company-with-nicolai-tangen/mala-gaonkar-building-surgocap-identifying-great-businesses-and-learning-from-mistakes), 2026-01)
+- SurgoCap focuses on four verticals: enterprise data, tech, financial services, healthcare services and industrial technologies. ([Mala Gaonkar: Building SurgoCap, Identifying Great Businesses and...](https://podscripts.co/podcasts/in-good-company-with-nicolai-tangen/mala-gaonkar-building-surgocap-identifying-great-businesses-and-learning-from-mistakes), 2026-01)
+- Her fund launch was the biggest hedge fund launch of any woman ever. ([Mala Gaonkar: Building SurgoCap, Identifying Great Businesses and...](https://podscripts.co/podcasts/in-good-company-with-nicolai-tangen/mala-gaonkar-building-surgocap-identifying-great-businesses-and-learning-from-mistakes), 2026-01)
+- Mandel founded Lone Pine in 1998. ([Food & Finance: Stephen Mandel, Founder of Lone Pine Capital, on...](https://som.yale.edu/story/2026/food-finance-stephen-mandel-founder-lone-pine-capital-evolving-markets-and-building), 2026)
+- Lone Pine's earliest and most consequential fundraising call was to Yale's then-CIO David Swensen, and Yale invested. ([Food & Finance: Stephen Mandel, Founder of Lone Pine Capital, on...](https://som.yale.edu/story/2026/food-finance-stephen-mandel-founder-lone-pine-capital-evolving-markets-and-building), 2026)
+- Lone Pine manages just under $20 billion, roughly 75% in long-only strategies and 25% in long/short equity. ([Food & Finance: Stephen Mandel, Founder of Lone Pine Capital, on...](https://som.yale.edu/story/2026/food-finance-stephen-mandel-founder-lone-pine-capital-evolving-markets-and-building), 2026)
+- Lone Pine is now on its second generation of leadership. ([Food & Finance: Stephen Mandel, Founder of Lone Pine Capital, on...](https://som.yale.edu/story/2026/food-finance-stephen-mandel-founder-lone-pine-capital-evolving-markets-and-building), 2026)
+- Lone Pine Capital was founded in 1997 by Steve Mandel. ([Story – Lone Pine Capital](https://www.lonepinecapital.com/story/))
+- In 1998 Lone Pine formed its Management Committee as a governance structure and launched its long/short strategy. ([Story – Lone Pine Capital](https://www.lonepinecapital.com/story/))
+- Lone Pine initiated its multi-portfolio manager model in 2000. ([Story – Lone Pine Capital](https://www.lonepinecapital.com/story/))
+- Lone Pine launched its long-only strategy in 2005. ([Story – Lone Pine Capital](https://www.lonepinecapital.com/story/))
+- Lone Pine formalized and focused its private investment approach in 2016. ([Story – Lone Pine Capital](https://www.lonepinecapital.com/story/))
+- Portfolio management fully transitioned to the Co-CIOs in 2019. ([Story – Lone Pine Capital](https://www.lonepinecapital.com/story/))
+- Mala Gaonkar founded SurgoCap Partners. ([HIGHLIGHTS: Mala Gaonkar — Founder of SurgoCap Partners (In Good...](https://podscripts.co/podcasts/in-good-company-with-nicolai-tangen/highlights-mala-gaonkar-founder-of-surgocap-partners), 2026-01)
+- SurgoCap focuses on four verticals: enterprise data/tech, financial services, healthcare services, and industrial technologies. ([HIGHLIGHTS: Mala Gaonkar — Founder of SurgoCap Partners (In Good...](https://podscripts.co/podcasts/in-good-company-with-nicolai-tangen/highlights-mala-gaonkar-founder-of-surgocap-partners), 2026-01)
+- SurgoCap's launch was the biggest hedge fund launch by any woman. ([HIGHLIGHTS: Mala Gaonkar — Founder of SurgoCap Partners (In Good...](https://podscripts.co/podcasts/in-good-company-with-nicolai-tangen/highlights-mala-gaonkar-founder-of-surgocap-partners), 2026-01)
+- She founded SurgoCap starting with $1.8 billion, now at $6 billion. ([Mala Gaonkar: Building SurgoCap, Identifying Great Businesses and...](https://www.signalcast.app/episode/in-good-company-with-nicolai-tangen/mala-gaonkar-building-surgocap-identifying-great-businesses-and-learning-from-mistakes), 2026-01-21)
+- SurgoCap holds concentrated positions across four verticals: enterprise data, financial services, healthcare, and industrial technologies. ([Mala Gaonkar: Building SurgoCap, Identifying Great Businesses and...](https://www.signalcast.app/episode/in-good-company-with-nicolai-tangen/mala-gaonkar-building-surgocap-identifying-great-businesses-and-learning-from-mistakes), 2026-01-21)
+- She is founder of SurgoCap Partners and a former founding partner at Lone Pine Capital. ([Mala Gaonkar: Building SurgoCap, Identifying Great Businesses and...](https://www.signalcast.app/episode/in-good-company-with-nicolai-tangen/mala-gaonkar-building-surgocap-identifying-great-businesses-and-learning-from-mistakes), 2026-01-21)
+- Lone Pine was founded in 1997. ([Lone Pine 2.0: How the $18 billion Tiger Cub has changed since...](https://b17news.com/lone-pine-2-0-how-the-18-billion-tiger-cub-has-changed-since-stephen-mandel-jr-s-retirement/))
+- Lone Pine manages $18 billion. ([Lone Pine 2.0: How the $18 billion Tiger Cub has changed since...](https://b17news.com/lone-pine-2-0-how-the-18-billion-tiger-cub-has-changed-since-stephen-mandel-jr-s-retirement/))
+- Lone Pine is run by co-CIOs Kelly Granat and David Craver. ([Lone Pine 2.0: How the $18 billion Tiger Cub has changed since...](https://b17news.com/lone-pine-2-0-how-the-18-billion-tiger-cub-has-changed-since-stephen-mandel-jr-s-retirement/))
+- The long-short fund made 20% in 2023 and 36% in 2024. ([Lone Pine 2.0: How the $18 billion Tiger Cub has changed since...](https://b17news.com/lone-pine-2-0-how-the-18-billion-tiger-cub-has-changed-since-stephen-mandel-jr-s-retirement/))
+- The long-short fund fell 38% in 2022. ([Lone Pine 2.0: How the $18 billion Tiger Cub has changed since...](https://b17news.com/lone-pine-2-0-how-the-18-billion-tiger-cub-has-changed-since-stephen-mandel-jr-s-retirement/))
+- Lone Pine brought on its first-ever business development leader, Pat Cronin, in 2022. ([Lone Pine 2.0: How the $18 billion Tiger Cub has changed since...](https://b17news.com/lone-pine-2-0-how-the-18-billion-tiger-cub-has-changed-since-stephen-mandel-jr-s-retirement/))
+- Lone Pine suffered about $10.9 billion in losses in 2022, a 36% decline. ([Atreides taps Lone Pine co-CIO in senior leadership hire](https://www.alpha-maven.com/story/hedge-fund/atreides-taps-lone-pine-co-cio-in-senior-leadership-hire), 2026)
+- Lone Pine's annualized return since inception through June 2026 is 14.2%. ([Atreides taps Lone Pine co-CIO in senior leadership hire](https://www.alpha-maven.com/story/hedge-fund/atreides-taps-lone-pine-co-cio-in-senior-leadership-hire), 2026)
+
+## Sources
+
+1. [Kelly Granat – Investing At Lone Pine (full transcript)](https://spoken.md/episode/kelly-granat-investing-at-lone-pine-1000698706137), transcript, 2025-03-11
+2. [Goldman Sachs Exchanges: Great Investors – Fundamentals Still...](https://www.goldmansachs.com/pdfs/insights/goldman-sachs-exchanges/fundamentals-still-matter-lone-pines-david-craver/transcript.pdf), transcript, 2026-02
+3. [Mala Gaonkar: Building SurgoCap, Identifying Great Businesses and...](https://podscripts.co/podcasts/in-good-company-with-nicolai-tangen/mala-gaonkar-building-surgocap-identifying-great-businesses-and-learning-from-mistakes), transcript, 2026-01
+4. [Graham & Doddsville, Issue 2 (Summer 2007) – Stephen Mandel...](https://business.columbia.edu/sites/default/files-efs/imce-uploads/Graham%20and%20Doddsville%20-%20Issue%202_Summer%202007.pdf), interview, 2007
+5. [Fundamentals Still Matter: Lone Pine's David Craver – Goldman...](https://www.goldmansachs.com/insights/goldman-sachs-exchanges/fundamentals-still-matter-lone-pines-david-craver), interview, 2026-02-12
+6. [Food & Finance: Stephen Mandel, Founder of Lone Pine Capital, on...](https://som.yale.edu/story/2026/food-finance-stephen-mandel-founder-lone-pine-capital-evolving-markets-and-building), talk, 2026
+7. [Story – Lone Pine Capital](https://www.lonepinecapital.com/story/), firm, unknown
+8. [News – Lone Pine Capital](https://www.lonepinecapital.com/news/), firm, unknown
+9. [HIGHLIGHTS: Mala Gaonkar — Founder of SurgoCap Partners (In Good...](https://podscripts.co/podcasts/in-good-company-with-nicolai-tangen/highlights-mala-gaonkar-founder-of-surgocap-partners), transcript, 2026-01
+10. [Mala Gaonkar: Building SurgoCap, Identifying Great Businesses and...](https://www.signalcast.app/episode/in-good-company-with-nicolai-tangen/mala-gaonkar-building-surgocap-identifying-great-businesses-and-learning-from-mistakes), transcript, 2026-01-21
+11. [Lone Pine 2.0: How the $18 billion Tiger Cub has changed since...](https://b17news.com/lone-pine-2-0-how-the-18-billion-tiger-cub-has-changed-since-stephen-mandel-jr-s-retirement/), article, unknown
+12. [Atreides taps Lone Pine co-CIO in senior leadership hire](https://www.alpha-maven.com/story/hedge-fund/atreides-taps-lone-pine-co-cio-in-senior-leadership-hire), article, 2026

@@ -1,0 +1,13 @@
+{
+  "lone-pine-capital": {
+    "attempts": 1,
+    "state": "done",
+    "finished": "2026-12-05",
+    "people": 5,
+    "sources": 12,
+    "quotes": 64,
+    "facts": 70,
+    "removed_by_check": 0,
+    "removed_by_review": 0
+  }
+}
