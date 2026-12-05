@@ -11,7 +11,13 @@ BRIEFS = ROOT / "briefs"                            # one readable write-up per 
 STATUS = ROOT / "status"
 LAST_RESEARCHED = STATUS / "last_researched.json"   # when each fund was last researched
 FAILURES = STATUS / "failures.md"                   # funds that failed and need a look
+DONE = STATUS / "done.txt"                          # present once every fund is finished
 PASS_TIMEOUT = 1800  # seconds allowed for one research or fact-check pass
+# The loop is finite. A fund counts as finished once it has been researched after this
+# time: the start of the second and final pass, 5 Dec 2026 02:00 UTC (07:30 IST). When
+# every fund is finished, the run writes status/done.txt and no further runs start.
+# To research again (e.g. after adding funds), delete done.txt and move this to now.
+FINAL_PASS_START = 1796436000
 
 RESEARCH_PROMPT = """You are a buy-side research assistant building a sourced profile of a hedge fund.
 
@@ -215,6 +221,18 @@ def write_brief(name, profile):
         log(f"  brief failed: {str(e)[:200]}")
 
 
+def unfinished(targets, state):
+    """Funds not yet researched in the final pass, stalest first."""
+    todo = [t for t in targets if state.get(slug(t), 0) < FINAL_PASS_START]
+    return sorted(todo, key=lambda t: state.get(slug(t), 0))
+
+
+def mark_done(total):
+    DONE.write_text(f"All {total} funds finished their final pass on {date.today()}.\n"
+                    "Delete this file to start researching again.\n")
+    log(f"All {total} funds are finished. Wrote status/{DONE.name}; no more runs will start.")
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--limit", type=int, default=3, help="funds per run")
@@ -225,16 +243,21 @@ def main():
     BRIEFS.mkdir(exist_ok=True)
     STATUS.mkdir(exist_ok=True)
     FAILURES.touch()
+    if DONE.exists():
+        log("Every fund has finished its final pass (status/done.txt); nothing to do.")
+        return
     state = json.loads(LAST_RESEARCHED.read_text()) if LAST_RESEARCHED.exists() else {}
 
     targets = [t.strip() for t in FUNDS.read_text().splitlines()
                if t.strip() and not t.startswith("#")]
-    # Stalest first: never-researched funds, then the oldest last run.
-    targets.sort(key=lambda t: state.get(slug(t), 0))
+    todo = unfinished(targets, state)
+    if not todo:
+        mark_done(len(targets))
+        return
 
     saved = 0
-    batch = targets[:args.limit]
-    log(f"This run: {', '.join(batch)}")
+    batch = todo[:args.limit]
+    log(f"This run: {', '.join(batch)} ({len(todo)} funds left in the final pass)")
     for i, name in enumerate(batch, 1):
         path = PROFILES / f"{slug(name)}.md"
         existing = path.read_text() if path.exists() else ""
@@ -263,6 +286,8 @@ def main():
                 break
 
     log(f"\nRun finished: {saved} of {len(batch)} profiles saved.")
+    if not unfinished(targets, state):
+        mark_done(len(targets))
     if not saved:
         sys.exit("No profiles saved this run; see the errors above.")
 

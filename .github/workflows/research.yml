@@ -1,9 +1,7 @@
 name: tiger-research
 on:
-  schedule:
-    # Backup only. GitHub has not been firing this schedule, so each run also
-    # starts the next one an hour later (the last step below).
-    - cron: "17 * * * *"
+  # No schedule: each run starts the next one an hour later (the last step below),
+  # until every fund has finished its final pass and run.py writes status/done.txt.
   workflow_dispatch:
 permissions:
   contents: write
@@ -87,6 +85,10 @@ jobs:
           GH_TOKEN: ${{ github.token }}
           REPO: ${{ github.repository }}
         run: |
+          if [ -e status/done.txt ]; then
+            echo "Every fund has finished its final pass (status/done.txt); not starting another run."
+            exit 0
+          fi
           wait=$(( 3600 - ($(date +%s) - RUN_STARTED) ))
           if [ "$wait" -gt 0 ]; then
             echo "Waiting $((wait / 60)) minutes before starting the next run."
