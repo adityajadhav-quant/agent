@@ -56,7 +56,8 @@ jobs:
           else
             python run.py --limit 3 --budget-minutes 150
           fi
-      # The full source texts and a copy of the results. Source texts are not committed.
+      # The full source texts and a copy of the results. Only the texts of a fund still in
+      # progress are committed (under status/work/), so a cut-short run resumes there.
       - name: Upload sources and results
         if: always()
         uses: actions/upload-artifact@v4

@@ -25,15 +25,19 @@ Each fund goes through these stages, and progress is saved after each one:
    used in a sense it did not have, or given to the wrong speaker. Flagged passages go.
 
 Outputs: briefs/<fund>.md (the brief) and profiles/<fund>.md (every checked quote and fact
-with its source). Source texts stay out of git; each run uploads them as an artifact.
-Checked quotes are saved to status/work/ so a run cut short by the usage limit resumes at
-the brief instead of searching again.
+with its source). Each run uploads the source texts as an artifact.
+
+Nothing paid for is lost when a run is cut short. Progress for the fund in hand is saved to
+status/work/ (and committed) after the people list, after collecting, after each source is
+read, and after the brief is written; the source texts sit beside it until the fund is
+finished. The next run resumes exactly there. A run cut short by the usage limit ends with a
+red cross, after the results are committed.
 
 The job is finite. A fund is finished once its brief is saved; a fund that errors twice is
 listed in status/failures.md and skipped. When none are left, status/complete.txt is written
 and later runs do nothing. To research again, delete status/progress.json and status/complete.txt.
 """
-import argparse, hashlib, io, json, re, subprocess, threading, time, unicodedata
+import argparse, hashlib, io, json, re, shutil, subprocess, sys, threading, time, unicodedata
 import urllib.request
 from datetime import date
 from difflib import SequenceMatcher
@@ -45,7 +49,7 @@ SOURCES = ROOT / "sources"                 # full source texts (not committed)
 PROFILES = ROOT / "profiles"               # every checked quote and fact, per fund
 BRIEFS = ROOT / "briefs"                   # one readable brief per fund
 STATUS = ROOT / "status"
-WORK = STATUS / "work"                     # checked quotes per fund, kept until its brief is saved
+WORK = STATUS / "work"                     # progress and source texts of the fund in hand
 PROGRESS = STATUS / "progress.json"        # per-fund state for this pass
 FAILURES = STATUS / "failures.md"          # funds that failed and need a look
 COMPLETE = STATUS / "complete.txt"         # present once every fund is finished
@@ -54,6 +58,7 @@ RESEARCH_MODEL = "opus"     # people, collect, extract, review
 WRITER_MODEL = "fable"      # assemble; falls back to Opus if Fable is unavailable
 PASS_TIMEOUT = 1800         # seconds allowed for one Claude call
 MAX_ATTEMPTS = 2            # errors allowed per fund before it is given up on
+CHUNK_TRIES = 2             # tries per source chunk before it is counted as failed
 MIN_SOURCE_WORDS = 300      # pages shorter than this are paywalls, stubs or errors
 THIN_SOURCES = 8            # fewer readable sources than this after round 1: search wider
 MAX_SOURCES = 40            # cap on saved sources per fund
@@ -434,6 +439,9 @@ def _ask(prompt, label, model, max_turns, tools):
         proc.wait()
 
     if result is None:
+        tail = " ".join(stray[-5:]).lower()
+        if "limit" in tail and any(w in tail for w in ("session", "usage", "resets", "rate")):
+            raise UsageLimit(" ".join(stray[-5:])[:300])
         if time.time() - start >= PASS_TIMEOUT:
             raise RuntimeError(f"{label} timed out after {PASS_TIMEOUT // 60} minutes")
         raise RuntimeError(("\n".join(stray[-5:]) or f"claude exited with {proc.returncode}")[:500])
@@ -637,11 +645,17 @@ def context_of(snippet, flat_text, lower_text):
     return ("..." if a else "") + flat_text[a:b] + ("..." if b < len(flat_text) else "")
 
 
-def extract(name, people, folder, sources, dropped):
-    """Pull quotes and facts from the given sources; keep only those found word for word."""
-    quotes, facts = [], []
+def extract(name, people, folder, work, save):
+    """Read every source not yet read; keep only quotes and facts found word for word.
+
+    Adds to work["quotes"] and work["facts"], and calls save() after each source, so a run cut
+    short resumes at the next unread source.
+    """
     plist = people_list(people)
-    for src in sources:
+    dropped, done = work["dropped"], work["read"]
+    for src in work["sources"]:
+        if src["id"] in done:
+            continue
         text = (folder / f"{src['id']}.txt").read_text()
         flat_text = flat(text)
         lower_text = flat_text.lower()
@@ -649,16 +663,21 @@ def extract(name, people, folder, sources, dropped):
             lower_text = norm(text)
             flat_text = lower_text
         for n, part in enumerate(chunks(text), 1):
-            try:
-                out = parse_json(ask_claude(
-                    EXTRACT_PROMPT.format(name=name, title=src["title"], url=src["url"],
-                                          kind=src["kind"], date=src["date"], people=plist,
-                                          text=part),
-                    f"extract {src['id']}.{n}", RESEARCH_MODEL, 3), "{")
-            except UsageLimit:
-                raise
-            except Exception as e:
-                log(f"    extract {src['id']}.{n} skipped: {str(e)[:120]}")
+            out = None
+            for attempt in range(1, CHUNK_TRIES + 1):
+                try:
+                    out = parse_json(ask_claude(
+                        EXTRACT_PROMPT.format(name=name, title=src["title"], url=src["url"],
+                                              kind=src["kind"], date=src["date"], people=plist,
+                                              text=part),
+                        f"extract {src['id']}.{n}", RESEARCH_MODEL, 3), "{")
+                    break
+                except UsageLimit:
+                    raise
+                except Exception as e:
+                    log(f"    extract {src['id']}.{n} try {attempt} failed: {str(e)[:120]}")
+            if out is None:
+                dropped["chunks that could not be read"] = dropped.get("chunks that could not be read", 0) + 1
                 continue
             for q in out.get("quotes") or []:
                 who = person_of(q.get("speaker"), people)
@@ -669,19 +688,20 @@ def extract(name, people, folder, sources, dropped):
                     dropped["not word for word"] += 1
                 else:
                     sec = q.get("section") if q.get("section") in SECTIONS else "philosophy"
-                    quotes.append({"speaker": who, "text": q["text"].strip(), "section": sec,
-                                   "topic": q.get("topic", ""), "source": src["id"],
-                                   "context": ctx})
+                    work["quotes"].append({"speaker": who, "text": q["text"].strip(), "section": sec,
+                                           "topic": q.get("topic", ""), "source": src["id"],
+                                           "context": ctx})
             for f in out.get("facts") or []:
                 ev = f.get("evidence", "")
                 if (f.get("claim") and len(core(ev).split()) >= 4
                         and context_of(ev, flat_text, lower_text) is not None):
                     sec = f.get("section") if f.get("section") in SECTIONS else "firm"
-                    facts.append({"about": f.get("about", ""), "claim": f["claim"].strip(),
-                                  "evidence": ev.strip(), "section": sec, "source": src["id"]})
+                    work["facts"].append({"about": f.get("about", ""), "claim": f["claim"].strip(),
+                                          "evidence": ev.strip(), "section": sec, "source": src["id"]})
                 else:
                     dropped["not word for word"] += 1
-    return quotes, facts
+        done.append(src["id"])
+        save()
 
 
 def quotes_per_person(people, quotes):
@@ -844,8 +864,9 @@ def review(name, brief, quotes):
     except UsageLimit:
         raise
     except Exception as e:
-        log(f"  review skipped: {str(e)[:120]}")
-        return brief, 0
+        # An unreviewed brief is not finished: fail the fund so the next run reviews it again
+        # (the brief is saved, so only the review is redone).
+        raise RuntimeError(f"review failed: {str(e)[:200]}")
     flagged = {f.get("id"): f.get("reason", "") for f in out.get("flagged") or [] if f.get("id") in by_q}
     lines = brief.splitlines()
     bad = {n for n, l in enumerate(lines) if set(ids_in(l)) & set(flagged)}
@@ -928,52 +949,90 @@ def write_profile(name, people, quotes, facts, sources):
 
 def research(name):
     work_file = WORK / f"{slug(name)}.json"
+    folder = WORK / slug(name)              # source texts, committed until the fund is finished
     work = json.loads(work_file.read_text()) if work_file.exists() else {}
-    if work.get("stage") == "extracted":
-        log("  resuming from saved checked quotes")
-        people, sources, quotes, facts = work["people"], work["sources"], work["quotes"], work["facts"]
-    else:
-        log("  stage 0: people")
-        people = find_people(name)
-        log("  stage 1: collect")
-        folder = SOURCES / slug(name)
-        sources, seen = collect(name, people, folder)
-        if not sources:
-            raise RuntimeError("no readable sources found")
-        log(f"  stage 2: extract from {len(sources)} sources")
-        dropped = {"not word for word": 0, "not an investment leader": 0}
-        quotes, facts = extract(name, people, folder, sources, dropped)
-        # Anyone still with few of their own words gets one targeted search.
-        per = quotes_per_person(people, quotes)
-        gaps = [p["name"] for p in people if per[p["name"]] < MIN_QUOTES]
-        if gaps:
-            log(f"  few quotes from {', '.join(gaps)}; searching for them by name")
-            new = search_more(name, people, folder, sources, seen,
-                              TASK_QUOTE_GAPS.format(gaps="\n".join(f"- {g}" for g in gaps)),
-                              "collect 3")
-            if new:
-                log(f"  extract from {len(new)} more sources")
-                q2, f2 = extract(name, people, folder, new, dropped)
-                quotes, facts = quotes + q2, facts + f2
-        quotes, facts = finalize(people, quotes, facts, sources, dropped)
+
+    def save(**changes):
+        work.update(changes)
+        save_json(work_file, work)
+
+    if work.get("stage") in ("collected", "reading") and not all(
+            (folder / f"{s['id']}.txt").exists() for s in work["sources"]):
+        log("  saved source texts are missing; collecting again")
+        work = {"stage": "people", "people": work["people"]}
+
+    if work.get("stage") != "extracted":
+        if not work.get("people"):
+            log("  stage 0: people")
+            save(stage="people", people=find_people(name))
+        people = work["people"]
+        if work["stage"] == "people":
+            log("  stage 1: collect")
+            shutil.rmtree(folder, ignore_errors=True)
+            sources, seen = collect(name, people, folder)
+            if not sources:
+                raise RuntimeError("no readable sources found")
+            save(stage="collected", sources=sources, seen=sorted(seen), read=[], quotes=[],
+                 facts=[], dropped={"not word for word": 0, "not an investment leader": 0},
+                 gaps_searched=False)
+        else:
+            log(f"  resuming: {len(work['read'])} of {len(work['sources'])} sources already read")
+        save(stage="reading")
+        log(f"  stage 2: extract from {len(work['sources'])} sources")
+        extract(name, people, folder, work, save)
+        if not work["gaps_searched"]:
+            # Anyone still with few of their own words gets one targeted search.
+            per = quotes_per_person(people, work["quotes"])
+            gaps = [p["name"] for p in people if per[p["name"]] < MIN_QUOTES]
+            if gaps:
+                log(f"  few quotes from {', '.join(gaps)}; searching for them by name")
+                seen = set(work["seen"])
+                new = search_more(name, people, folder, work["sources"], seen,
+                                  TASK_QUOTE_GAPS.format(gaps="\n".join(f"- {g}" for g in gaps)),
+                                  "collect 3")
+                save(seen=sorted(seen), gaps_searched=True)
+                if new:
+                    log(f"  extract from {len(new)} more sources")
+                    extract(name, people, folder, work, save)
+            else:
+                save(gaps_searched=True)
+        quotes, facts = finalize(people, work["quotes"], work["facts"], work["sources"], work["dropped"])
         if not quotes and not facts:
             raise RuntimeError("nothing in the sources could be checked word for word")
-        sources = [{k: v for k, v in s.items() if k != "hash"} for s in sources]
-        save_json(work_file, {"stage": "extracted", "people": people, "sources": sources,
-                              "quotes": quotes, "facts": facts})
+        sources = [{k: v for k, v in s.items() if k != "hash"} for s in work["sources"]]
+        failed_chunks = work["dropped"].get("chunks that could not be read", 0)
+        work = {"stage": "extracted", "people": people, "sources": sources,
+                "quotes": quotes, "facts": facts, "failed_chunks": failed_chunks}
+        save()
+        # The texts go to this run's artifact; they are no longer needed in git.
+        SOURCES.mkdir(exist_ok=True)
+        shutil.rmtree(SOURCES / slug(name), ignore_errors=True)
+        if folder.exists():
+            shutil.move(str(folder), str(SOURCES / slug(name)))
+    else:
+        log("  resuming from saved checked quotes")
+    people, sources, quotes, facts = work["people"], work["sources"], work["quotes"], work["facts"]
+
     write_profile(name, people, quotes, facts, sources)
     by_id = {s["id"]: s for s in sources}
-    log("  stage 3: assemble")
-    brief, removed = assemble(name, people, quotes, facts, by_id)
+    if "brief" in work:
+        log("  resuming from the saved brief")
+        brief, removed = work["brief"], work["removed"]
+    else:
+        log("  stage 3: assemble")
+        brief, removed = assemble(name, people, quotes, facts, by_id)
+        save(brief=brief, removed=removed)
     log("  stage 4: review")
     brief, flagged = review(name, brief, quotes)
     brief = link_sources(brief, quotes, facts, by_id)
     (BRIEFS / f"{slug(name)}.md").write_text(brief)
     work_file.unlink(missing_ok=True)
+    shutil.rmtree(folder, ignore_errors=True)
     log(f"  saved briefs/{slug(name)}.md ({len(brief.split())} words); "
         f"{removed} passages removed by the quote check, {flagged} by the review")
     return {"people": len(people), "sources": len(sources), "quotes": len(quotes),
-            "facts": len(facts), "removed_by_check": removed, "removed_by_review": flagged}
+            "facts": len(facts), "removed_by_check": removed, "removed_by_review": flagged,
+            "chunks_not_read": work.get("failed_chunks", 0)}
 
 
 def log_failure(name, msg):
@@ -1011,7 +1070,7 @@ def main():
         return finish()
     log(f"This run: {', '.join(batch)} ({len(todo())} funds left)")
 
-    started, done_now = time.time(), 0
+    started, done_now, cut_short = time.time(), 0, False
     for i, name in enumerate(batch, 1):
         if (time.time() - started) / 60 > args.budget_minutes:
             log("Time budget for this run used; the rest wait for the next run.")
@@ -1023,6 +1082,7 @@ def main():
             done_now += 1
         except UsageLimit as e:
             log(f"  usage limit reached ({str(e)[:120]}); stopping until the next run")
+            cut_short = True
             break
         except Exception as e:
             entry["attempts"] += 1
@@ -1037,6 +1097,11 @@ def main():
     log(f"\nRun finished: {done_now} of {len(batch)} funds done; {len(todo())} left.")
     if not todo() and not args.fund:
         finish()
+    if cut_short:
+        # Fail the step so the run shows a red cross; the workflow still commits the results.
+        print("::error::Stopped early: Claude usage limit reached. Progress is saved; "
+              "start the next run after the limit resets.", flush=True)
+        sys.exit(1)
 
 
 if __name__ == "__main__":
