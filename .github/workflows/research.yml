@@ -1,19 +1,24 @@
 name: tiger-research
 on:
-  # No schedule: each run starts the next one an hour later (the last step below),
-  # until every fund has finished its final pass and run.py writes status/done.txt.
+  # Manual only: nothing starts a run automatically. Start each run from the Actions tab
+  # ("Run workflow"). A run researches up to 3 funds; once every fund is finished, run.py
+  # writes status/complete.txt and further runs do nothing.
   workflow_dispatch:
+    inputs:
+      fund:
+        description: "Research only this fund now, as a test (blank: the normal pass)"
+        required: false
+        default: ""
 permissions:
   contents: write
-  actions: write   # lets the last step start the next run
 # One run at a time, so two runs never race to push results.
 concurrency:
-  group: tiger-research
+  group: tiger-research-${{ github.ref_name }}
   cancel-in-progress: false
 jobs:
   research:
     runs-on: ubuntu-latest
-    timeout-minutes: 300
+    timeout-minutes: 240
     steps:
       - name: Note the start time
         run: echo "RUN_STARTED=$(date +%s)" >> "$GITHUB_ENV"
@@ -25,6 +30,8 @@ jobs:
         with:
           python-version: "3.12"
       - run: npm install -g @anthropic-ai/claude-code
+      # Page text from HTML and PDF sources.
+      - run: pip install trafilatura pypdf
       # Fail in seconds on a missing or expired token, before any research is paid for.
       - name: Check Claude sign-in
         timeout-minutes: 5
@@ -37,21 +44,30 @@ jobs:
           fi
           claude -p "Reply with OK" --model haiku --max-turns 1
       - name: Research
-        # Stops before the job limit so the steps below still get to save the results.
-        timeout-minutes: 270
+        # run.py starts no new fund after 150 minutes; this stops a stuck run before the
+        # job limit so the steps below still save the results.
+        timeout-minutes: 220
         env:
           CLAUDE_CODE_OAUTH_TOKEN: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
-        run: python run.py --limit 3
-      # A copy of the results that survives even if the push below fails.
-      - name: Upload results
+          FUND: ${{ inputs.fund }}
+        run: |
+          if [ -n "$FUND" ]; then
+            python run.py --fund "$FUND"
+          else
+            python run.py --limit 3 --budget-minutes 150
+          fi
+      # The full source texts and a copy of the results. Source texts are not committed.
+      - name: Upload sources and results
         if: always()
         uses: actions/upload-artifact@v4
         with:
-          name: research-results-${{ github.run_id }}-${{ github.run_attempt }}
+          name: research-${{ github.run_id }}-${{ github.run_attempt }}
           path: |
+            sources/
             profiles/
             briefs/
             status/
+          retention-days: 30
           if-no-files-found: ignore
       - name: Commit results
         if: always()
@@ -74,31 +90,3 @@ jobs:
           done
           echo "::error::Could not push the results. Download them from the run's artifacts."
           exit 1
-      # Keeps the hourly cycle going without relying on GitHub's schedule:
-      # waits until an hour after this run started, then starts the next run,
-      # unless another run is already queued or going. To stop the cycle,
-      # disable the workflow on the Actions tab.
-      - name: Start the next run in an hour
-        if: always() && github.ref_name == 'main'
-        timeout-minutes: 65
-        env:
-          GH_TOKEN: ${{ github.token }}
-          REPO: ${{ github.repository }}
-        run: |
-          if [ -e status/done.txt ]; then
-            echo "Every fund has finished its final pass (status/done.txt); not starting another run."
-            exit 0
-          fi
-          wait=$(( 3600 - ($(date +%s) - RUN_STARTED) ))
-          if [ "$wait" -gt 0 ]; then
-            echo "Waiting $((wait / 60)) minutes before starting the next run."
-            sleep "$wait"
-          fi
-          others=$(gh run list -R "$REPO" -w research.yml -L 20 --json databaseId,status \
-            --jq '[.[] | select(.databaseId != ${{ github.run_id }}) | select(.status != "completed")] | length')
-          if [ "$others" -gt 0 ]; then
-            echo "Another run is already queued or going; not starting one."
-            exit 0
-          fi
-          gh workflow run research.yml -R "$REPO" --ref main
-          echo "Started the next run."
