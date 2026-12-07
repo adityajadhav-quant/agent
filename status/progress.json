@@ -33,6 +33,39 @@
     "removed_by_review": 0
   },
   "coatue-management": {
-    "attempts": 0
+    "attempts": 0,
+    "state": "done",
+    "finished": "2026-12-07",
+    "people": 9,
+    "sources": 23,
+    "quotes": 221,
+    "facts": 196,
+    "removed_by_check": 4,
+    "removed_by_review": 1,
+    "chunks_not_read": 0
+  },
+  "tiger-global-management": {
+    "attempts": 0,
+    "state": "done",
+    "finished": "2026-12-07",
+    "people": 8,
+    "sources": 25,
+    "quotes": 25,
+    "facts": 305,
+    "removed_by_check": 0,
+    "removed_by_review": 2,
+    "chunks_not_read": 0
+  },
+  "steadfast-capital-management": {
+    "attempts": 0,
+    "state": "done",
+    "finished": "2026-12-07",
+    "people": 2,
+    "sources": 22,
+    "quotes": 0,
+    "facts": 64,
+    "removed_by_check": 0,
+    "removed_by_review": 0,
+    "chunks_not_read": 0
   }
 }
