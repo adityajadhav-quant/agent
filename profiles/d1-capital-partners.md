@@ -1,87 +1,240 @@
-# D1 Capital Partners
+# D1 Capital Partners: quotes and facts
 
-D1 Capital Partners L.P. is a global equity investment firm that invests across public and private markets. It was founded in July 2018 by Daniel (Dan) Sundheim, who serves as its Chief Investment Officer. The firm's name derives from Jeff Bezos's "Day One" idea: Wikipedia notes "The name 'D1' stands for 'Day One,' referencing a concept from Amazon founder Jeff Bezos's 1997 Letter to Shareholders" (https://en.wikipedia.org/wiki/D1_Capital_Partners), and Sundheim invokes the same idea himself — "Jeff Bezos once said when people congratulated him on the quarter, he said, 'Yeah, but that quarter was cemented three years ago when I made this decision to do X, Y, Z.' It's kind of the same thing with us" (https://cheekypint.substack.com/p/dan-sundheim-of-d1-capital-on-the).
+## Dan Sundheim, Founder and Chief Investment Officer (CIO), 2018–present
 
-## Founder and firm lineage
+**Tiger years**, [D1's Dan Sundheim On Inspiration From Bezos, Risk Management,...](https://hedgefundalpha.com/profiles/dan-sundheim-d1-capital-interview/), 2025-07
 
-Daniel Sundheim is "Founder & Chief Investment Officer of D1 Capital Partners" (https://www.sohnconference.org/dansundheim). He seeded the firm heavily with his own capital: Wikipedia reports he "put in more than $500 million of his own money to start the firm" (https://en.wikipedia.org/wiki/D1_Capital_Partners).
+> I started out as an analyst covering banks. And over time, I picked up every other sector and became co-CEO and then CIO
 
-Before D1, Sundheim spent about fifteen years at Viking Global Investors, finishing as its chief investment officer. The Sohn bio states: "Prior to forming D1, Dan spent 15 years at Viking Global Investors where he most recently served as the CIO responsible for managing a team of analysts and a diversified portfolio" (https://www.sohnconference.org/dansundheim). Institutional Investor dates and specifies that tenure: he "previously worked at Viking Global Investors from 2002 to 2017," serving "the last two years as sole chief investment officer" (https://www.institutionalinvestor.com/article/2dw7rnwdclm7wl4q9tr7k/hedge-funds/d1-capitals-dan-sundheim-makes-changes-after-two-consecutive-knockdowns). In his own account of that climb: "I started out as an analyst covering banks. And over time, I picked up every other sector and became co-CEO and then CIO" (https://hedgefundalpha.com/profiles/dan-sundheim-d1-capital-interview/).
+**Tiger years**, [Dan Sundheim Net Worth 2026](https://www.netfigo.com/investors/dan-sundheim/)
 
-D1 is part of the "Tiger Cub" lineage through Viking. Wikipedia explains the grouping: "D1 Capital Partners is usually grouped with other Tiger Cub funds due to the firm being spun out from one" (https://en.wikipedia.org/wiki/D1_Capital_Partners), and Institutional Investor calls D1 "The tech-oriented Tiger Grandcub" (https://www.institutionalinvestor.com/article/b1nctd47qs4hhn/Sundheim-s-D1-Is-on-a-Tear). The chain runs through Viking's co-founder Ole Andreas Halvorsen, who came out of Julian Robertson's Tiger Management: "In 1999, Halvorsen left Tiger to co-found Viking Global Investors," and he, along with others, is "part of the group known as 'Tiger Cubs,' former employees of Julian Robertson's Tiger Management Corporation now working as hedge fund managers on their own" (https://en.wikipedia.org/wiki/Ole_Andreas_Halvorsen).
+> I learned more in my first year at Viking than most people learn in a decade. Andreas Halvorsen is the best in the business.
 
-## Founder's story: early life, education and career
+**Background**, [Even Wall Street Pros Have a Tough Time Getting Into This Club...](https://www.shareholderforum.com/ACCESS/Library/20180824_Barrons.htm), 2018-08-24
 
-Sundheim earned a "Bachelor of Science in Economics from the Wharton School at the University of Pennsylvania" (https://www.sohnconference.org/dansundheim), which Equilar dates to 1999: "Daniel graduated from the Wharton School of the University of Pennsylvania in 1999 with a B.S. in Economics" (https://people.equilar.com/bio/person/daniel-sundheim-d-capital-partners/18091993). His first job was in private equity: "He began his career in the Merchant Banking Group at Bear Stearns researching and executing private equity investments" (https://www.sohnconference.org/dansundheim).
+> It was a springboard for my career
 
-Outside investing, he holds several board roles; the Sohn bio notes he "serves on the Board of Trustees at the Museum of Modern Art (MoMA), NYU Langone Medical Center, and Columbia Grammar and Preparatory School" (https://www.sohnconference.org/dansundheim).
+**How they think**, [Dan Sundheim: Shorting Against Aggressive Retail Gamblers](https://acquirersmultiple.com/2021/05/dan-sundheim-shorting-against-aggressive-retail-gamblers/), 2021-05
 
-## Mentors, influences and reading
+> Because if I’m playing football and you’re playing basketball I can play my game, you play your game but your game should give me opportunities. If people are gambling on stocks and not paying attention to long-term fundamentals that should be good.
 
-Sundheim cites Warren Buffett as a stylistic influence for distilling complexity: "I liked reading Buffett's books because he has some faults obviously, but he has a way of distilling down the complicated into very simple ideas" (https://cheekypint.substack.com/p/dan-sundheim-of-d1-capital-on-the). He names specific favorites — "The Essays of Warren Buffett: Lessons for Corporate America by Lawrence A. Cunningham" and "The Buffett Partnership Letters (1957-1970)," saying of the Cunningham collection, "That's my favorite book" (https://cheekypint.substack.com/p/dan-sundheim-of-d1-capital-on-the). Jeff Bezos's long-lead-decision thinking is a recurring mental model for him, reflected in the firm's name and the "Day One" quote above.
+**How they think**, [Dan Sundheim on Private v. Public Market Investing in 2026](https://podcastnotes.org/investors-field-guide/dan-sundheim-on-private-v-public-market-investing-in-2026-invest-like-the-best-with-patrick-oshaughnessy/), 2026-02
 
-## Investment style and philosophy
+> In the private market, there’s fewer people competing, but they’re all doing the same thing. Whereas in the public markets, there’s tons of people competing, but they’re all playing a different sport.
 
-In its regulatory filing the firm describes itself: "We implement a global equity long-short strategy and also invest in private companies, with flexibility to invest in opportunities that are perceived by us to offer the highest risk-adjusted returns" (Form ADV Part 2A, republished at https://www.9at.com/Adviser/801-113517). It concentrates its research: "We focus our research primarily on the technology, media and telecom ('TMT'), industrials, healthcare, consumer, real estate and financial services sectors," and "Geographically, our investments primarily will be in North America, Western Europe and Japan" (https://www.9at.com/Adviser/801-113517). The same filing frames the risk plainly: "The investment strategies we pursue are speculative and entail substantial risks" (https://www.9at.com/Adviser/801-113517).
+**How they think**, [Dan Sundheim on Private v. Public Market Investing in 2026](https://podcastnotes.org/investors-field-guide/dan-sundheim-on-private-v-public-market-investing-in-2026-invest-like-the-best-with-patrick-oshaughnessy/), 2026-02
 
-In Sundheim's own words the approach is deep fundamental research across both markets: "We invest in public and private companies. We do fundamental analysis, and so deep research, trying to understand business models, trying to understand company prospects, choosing the right management team" (https://cheekypint.substack.com/p/dan-sundheim-of-d1-capital-on-the). He treats the craft as judgment rather than formula — "It's an art, not a science" — and anchors it to value: "over the long term, stocks will go to intrinsic value" (https://cheekypint.substack.com/p/dan-sundheim-of-d1-capital-on-the). He largely avoids macro, which he views as "more of like a binary bet" (https://cheekypint.substack.com/p/dan-sundheim-of-d1-capital-on-the).
+> There are tons of people investing in things that are just based on stories, like because of social media and because of Robinhood. And there’s just endless amounts of shorts if you have duration and if you take a fundamental view.
 
-He also distinguishes the competitive dynamics of the two markets he plays in: "In the private market, there's fewer people competing, but they're all doing the same thing. Whereas in the public markets, there's tons of people competing, but they're all playing a different sport" (https://podcastnotes.org/investors-field-guide/dan-sundheim-on-private-v-public-market-investing-in-2026-invest-like-the-best-with-patrick-oshaughnessy/).
+**How they think**, [Dan Sundheim on Private v. Public Market Investing in 2026](https://podcastnotes.org/investors-field-guide/dan-sundheim-on-private-v-public-market-investing-in-2026-invest-like-the-best-with-patrick-oshaughnessy/), 2026-02
 
-## Stock selection and process
+> Businesses are just people. And if you have amazing people, they make great decisions and bring great people.
 
-Sundheim describes stock-picking as "pattern recognition, right? Part of it is just understanding business models, understanding what kind of valuations companies should be trading at" (https://cheekypint.substack.com/p/dan-sundheim-of-d1-capital-on-the). He weighs the people behind a business heavily: "Businesses are just people. And if you have amazing people, they make great decisions and bring great people" (https://podcastnotes.org/investors-field-guide/dan-sundheim-on-private-v-public-market-investing-in-2026-invest-like-the-best-with-patrick-oshaughnessy/).
+**How they think**, [Dan Sundheim on Public v. Private Markets, GameStop, and Taiwan |...](https://finance.biggo.com/podcast/5d33c2cf7ef2efb9)
 
-The same horizon and diligence apply across public and private holdings: "Whether it's public or private, we're investing with a horizon of three to five years. And we apply the same due diligence process to both public and private" (https://cheekypint.substack.com/p/dan-sundheim-of-d1-capital-on-the). On portfolio construction he looks for asymmetry rather than a book of symmetric bets: "You have to compare those two ideas which are inherently very, very different, and construct a portfolio which has... You don't want all names where you could make a 100% but lose 40" (https://cheekypint.substack.com/p/dan-sundheim-of-d1-capital-on-the). Price action can outrun process: "If you have a good idea, you could take a month and a half to write a memo but by that time, the price may have moved" (https://cheekypint.substack.com/p/dan-sundheim-of-d1-capital-on-the).
+> I think the real debate is these are extremely capital intensive businesses, capital intensive to a degree that we've never seen before in the history of business.
 
-Sundheim is an active short-seller — "I like shorting stocks. It's masochistic, but I love doing it" — and locates the opportunity in price overreaction: "Most of the short-term price moves you see dramatically exaggerate the actual change in intrinsic value. That is the opportunity" (https://cheekypint.substack.com/p/dan-sundheim-of-d1-capital-on-the). He says the short book was broadened from a handful of large positions to many smaller ones because "there's so many more mispriced stocks that you can have 40 of them instead of having eight of them" (https://cheekypint.substack.com/p/dan-sundheim-of-d1-capital-on-the). Risk control is built in at the sizing stage: "Risk management has to happen before the fact, meaning you size these positions so that when it goes up, you don't have to cover" (https://cheekypint.substack.com/p/dan-sundheim-of-d1-capital-on-the).
+**How they think**, [Dan Sundheim on Public v. Private Markets, GameStop, and Taiwan |...](https://finance.biggo.com/podcast/5d33c2cf7ef2efb9)
 
-## Public and private books
+> I am more confident in the thesis that the hyperscalers are a worse business model going forward. Now it's interesting because usually when you say something is a worse business model, you're implying that growth is going to slow, margins are going to contract. I actually think you're going to see the opposite.
 
-D1 runs sizeable public and private portfolios side by side, with the private side now the larger. Hedgeweek reports "Private investments already make up about 60% of D1's assets" (https://www.hedgeweek.com/hedge-fund-d1-capital-seeks-1bn-for-first-dedicated-private-equity-fund/), and in a later piece describes "approximately two-thirds allocated to private investments and the remainder invested in public equities" (https://www.hedgeweek.com/d1-capital-up-39-on-spacex-valuation-surge/). The firm has moved to formalize the private side: "D1 Capital Partners, the $24.5bn hedge fund firm founded by Dan Sundheim, is looking to raise more than $1bn for its first dedicated private equity fund" (https://www.hedgeweek.com/hedge-fund-d1-capital-seeks-1bn-for-first-dedicated-private-equity-fund/). Its best-known private holdings include SpaceX and Anthropic.
+**How they think**, [Dan Sundheim on Public v. Private Markets, GameStop, and Taiwan |...](https://finance.biggo.com/podcast/5d33c2cf7ef2efb9)
 
-## Size and status
+> Building CPU clusters is different than building GPU clusters. Running inference on GPUs is very different than workloads on CPUs. And I think the LLMs are actually better at inference than the hyperscalers.
 
-D1 Capital Partners L.P. is registered with the SEC (SEC #801-113517, CRD #297298); its most recent Form ADV was filed on 03/31/2026 (official record: https://api.adviserinfo.sec.gov/search/firm/297298, which shows the legal name "D1 CAPITAL PARTNERS L.P." and filing date "03/31/2026"). Regulatory assets under management from that filing are about $40.2 billion: an ADV-derived aggregator records "40.16 B (2026-03-31)" across 45 discretionary accounts (https://aum13f.com/firm/d1-capital-partners-lp). For comparison, the prior cited ADV (filed 2021-05-10) listed discretionary RAUM of roughly $34.0 billion ("33985006075.0") over 23 accounts (https://whalewisdom.com/form_adv/view/650670). More recent press puts the firm larger still: a Reuters report carried by an aggregator in December 2026 says D1 "manages about $50 billion" (https://piqmarkets.com/story/d1-capital-s-stockpicking-book-gained-26-3-year-to-date-sources-say).
+**How they think**, [Dan Sundheim on Public v. Private Markets, GameStop, and Taiwan |...](https://finance.biggo.com/podcast/5d33c2cf7ef2efb9)
 
-The firm is an active manager of outside investor capital, not a family office; it "invests in public and private markets globally" (https://en.wikipedia.org/wiki/D1_Capital_Partners), and the 2026 ADV's 45 pooled-vehicle accounts reflect external capital under management (https://aum13f.com/firm/d1-capital-partners-lp).
+> Over the next 10 years, I think these hyperscalers, AWS, Azure will grow fast. I think the margins, my guess is will be challenged both because the businesses are getting a lot more capital intensive because AI is capital intensive, more capital intensive than traditional workloads. And also the customer base is getting more concentrated.
 
-D1 launched with roughly $3 billion, not the $20 billion it later reached: "The firm originally managed $3 billion of capital, which rose to $20 billion by the end of 2020 with annualized returns of nearly 30%" (https://en.wikipedia.org/wiki/D1_Capital_Partners).
+**How they think**, [From Gundlach to Sundheim: Sohn Conference's 2019 Trade Ideas](https://www.wealthmanagement.com/equities/from-gundlach-to-sundheim-sohn-conference-s-2019-trade-ideas), 2019-05
 
-## Reported performance
+> We think the business models are challenged and valuations are absurd,
 
-- **2019** (first full year): a "22.4 percent gain last year in its most popular share class," with the "public portfolio … up 36.34 percent for the year" while "private investments were down 12.47 percent" (https://www.institutionalinvestor.com/article/2bswwyjojfwemxl4ul2ww/premium/sundheims-d1-posts-strong-gains). Assets were about "$9 billion" at that point (same source).
-- **2020**: a very strong year — Institutional Investor notes D1 "was up 36.8 percent and 60.7 percent (in 2019 and 2020, respectively)" (https://www.institutionalinvestor.com/article/2dw7rnwdclm7wl4q9tr7k/hedge-funds/d1-capitals-dan-sundheim-makes-changes-after-two-consecutive-knockdowns), and Wikipedia states "D1 returned 60% in 2020" (https://en.wikipedia.org/wiki/D1_Capital_Partners).
-- **January 2021**: the GameStop short squeeze drove a sharp loss. Bloomberg's headline read "Dan Sundheim's $20 Billion D1 Capital Loses About 20% This Month" (https://www.bloomberg.com/news/articles/2021-01-28/dan-sundheim-s-20-billion-d1-capital-loses-about-20-this-month); Wikipedia puts the dollar figure at "In January 2021, the firm lost $4 billion (20% of its capital) due to the GameStop short squeeze" and notes "As of April 2021, D1 recouped about 90% of its loss in January" (https://en.wikipedia.org/wiki/D1_Capital_Partners). Institutional Investor's account of the depth is larger: "By the end of that January, D1 was down 31 percent."
-- **2021** full year: "the public portfolio wound up flat for the year" (https://www.institutionalinvestor.com/article/2dw7rnwdclm7wl4q9tr7k/hedge-funds/d1-capitals-dan-sundheim-makes-changes-after-two-consecutive-knockdowns).
-- **2022**: a large loss. Institutional Investor reports "D1 lost 34 percent in 2022, with most or all of the losses incurred in the first five months," and that it "marked down the portfolio by 15.7 percent in 2022" on the private side (same source); Hedgeweek describes a "30.5% loss in 2022 on the back of a rout in tech stocks and plunging VC valuations" (https://www.hedgeweek.com/d1-troubled-by-vc-and-pe-bets-for-second-year/).
-- **2023**: the stock book rebounded while private markdowns held the overall result near flat. Institutional Investor cites the public book "gaining 19 percent in 2023" against private markdowns of "10.2 percent in 2023"; Hedgeweek reports "the hedge fund ended the year up just 0.8%" (https://www.hedgeweek.com/d1-troubled-by-vc-and-pe-bets-for-second-year/).
-- **2024**: a strong public book — "D1's public portfolio is up more than 34 percent this year through September," by which point "the public portfolio has risen 85 percent" since the mid-2022 changes (https://www.institutionalinvestor.com/article/2dw7rnwdclm7wl4q9tr7k/hedge-funds/d1-capitals-dan-sundheim-makes-changes-after-two-consecutive-knockdowns).
-- **2026** (year to date, per a Reuters report via aggregator): "D1's long-short stockpicking book rose 6.4% in November and 26.3% year-to-date, while its private venture capital book gained 6.4% in November and 50% year-to-date" (https://piqmarkets.com/story/d1-capital-s-stockpicking-book-gained-26-3-year-to-date-sources-say).
+**How they think**, [10 Best Stocks to Buy According to D1 Capital's Daniel Sundheim](https://www.insidermonkey.com/blog/10-best-stocks-to-buy-according-to-d1-capitals-daniel-sundheim-1514616/)
 
-## Lessons, mistakes and advice
+> We believe there is currently an extremely attractive opportunity to buy great businesses that trade on non-U.S. exchanges.
 
-The January 2021 GameStop episode is the one Sundheim returns to most. He calls it "the toughest period I've ever had. And it was really stressful to the point of—it was almost like I felt like it was an emotional shock," and admits the forced timing of covering: "we covered everything at the worst time, and I knew it was the worst time" (https://cheekypint.substack.com/p/dan-sundheim-of-d1-capital-on-the). He has described it elsewhere as "the worst two weeks of your career" (https://hedgefundalpha.com/profiles/dan-sundheim-d1-capital-interview/). The lesson he draws is structural: risk management "has to happen before the fact" through position sizing (https://cheekypint.substack.com/p/dan-sundheim-of-d1-capital-on-the).
+**How they think**, [Dan Sundheim Net Worth 2026](https://www.netfigo.com/investors/dan-sundheim/)
 
-On the long side, his most-cited error is selling compounders too soon: "The biggest mistakes are selling the Costcos too early because the IRR is totally dependent upon what you assume the exit multiple is," and on Netflix, "ultimately the thesis was correct and I didn't hold it long enough" (https://cheekypint.substack.com/p/dan-sundheim-of-d1-capital-on-the).
+> The best investments are where fundamentals are improving but sentiment is terrible. That gap is where all the money is made.
 
-On rebuilding after a bad run, he stresses patience: "you cannot fix the narrative in the short term. If you perform great for three months, people just say you are volatile. It takes years" (https://podcastnotes.org/investors-field-guide/dan-sundheim-on-private-v-public-market-investing-in-2026-invest-like-the-best-with-patrick-oshaughnessy/).
+**How they think**, [Dan Sundheim Net Worth 2026](https://www.netfigo.com/investors/dan-sundheim/)
 
-His advice to analysts is to immerse themselves in the craft — "just read stock pitches over and over and over again" — and he is blunt about the demands of the job: "You have to love the job. You have to wake up in the morning—in the shower, be thinking about your stocks" (https://cheekypint.substack.com/p/dan-sundheim-of-d1-capital-on-the). On building the team, he notes "Every firm has a different approach to investing and getting people to change their habits to align more with how we invest is incredibly difficult," and that "it takes about three years for them to really be contributing to D1" (https://cheekypint.substack.com/p/dan-sundheim-of-d1-capital-on-the).
+> Investing in both public and private markets gives you an information edge that pure public investors don't have.
 
-## Best primary sources
+**How they analyse a company**, [Dan Sundheim: Shorting Against Aggressive Retail Gamblers](https://acquirersmultiple.com/2021/05/dan-sundheim-shorting-against-aggressive-retail-gamblers/), 2021-05
 
-- Invest Like the Best, Ep. 460, "The Art of Public and Private Market Investing" with Dan Sundheim (2025): https://colossus.com/episode/the-art-of-public-private-market-investing/
-- Cheeky Pint (Stripe) interview transcript, "Dan Sundheim of D1 Capital on the art of public market investing": https://cheekypint.substack.com/p/dan-sundheim-of-d1-capital-on-the
-- Bloomberg Wealth with David Rubenstein — Dan Sundheim (July 2025): https://www.bloomberg.com/news/videos/2025-07-16/bloomberg-wealth-dan-sundheim-video
-- Sohn Conference speaker biography: https://www.sohnconference.org/dansundheim
-- SEC Form ADV Part 2A brochure language (republished): https://www.9at.com/Adviser/801-113517
-- SEC adviser record (CRD #297298 / SEC #801-113517): https://api.adviserinfo.sec.gov/search/firm/297298
+> From a risk management standpoint I think that anybody who’s transacting in the market with a completely different strategy that I’m doing should be good for me right.
 
-## Open questions
+**How they analyse a company**, [Dan Sundheim: Shorting Against Aggressive Retail Gamblers](https://acquirersmultiple.com/2021/05/dan-sundheim-shorting-against-aggressive-retail-gamblers/), 2021-05
 
-- Named investment leadership below Sundheim is reported only by data-provider aggregators rather than primary filings or the firm's own site. Jeremy Katz is listed as "President & COO @ D1 Capital Partners" (https://www.crunchbase.com/person/jeremy-katz); Tracxn describes "a team of 39 people, including 8 partners" (https://tracxn.com/d/private-equity/d1-capital-partners/). Partner names surfaced only through data brokers (Crunchbase, Tracxn, data-lead) and are not confirmed against D1's Form ADV Schedule A.
-- The specific Viking Global promotion dates sometimes cited (co-CIO in 2010, sole CIO in 2014) appear in secondary summaries; the firmly sourced version is simply 2002–2017 at Viking, sole CIO for the final roughly two years.
-- Details of Sundheim's upbringing (born outside Philadelphia, physician father, occupational-therapist mother) rest on a secondary site's paraphrase (https://hedgefundalpha.com/profiles/dan-sundheim-d1-capital-interview/) rather than his own words.
-- The exact regulatory AUM text could not be pulled verbatim off adviserinfo.sec.gov (the ADV PDF returned as binary); the ~$40.2 billion figure is ADV-derived via aggregator (https://aum13f.com/firm/d1-capital-partners-lp). The official PDF is at https://reports.adviserinfo.sec.gov/reports/ADV/297298/PDF/297298.pdf.
-- The late-2026 return and ~$50 billion AUM figures come from an aggregator reproducing a Reuters report (https://piqmarkets.com/story/d1-capital-s-stockpicking-book-gained-26-3-year-to-date-sources-say) rather than from Reuters directly.
+> But the gambling creates really excess volatility you just have to be aware of and be careful of, especially on the short side.
+
+**How they analyse a company**, [Dan Sundheim: Shorting Against Aggressive Retail Gamblers](https://acquirersmultiple.com/2021/05/dan-sundheim-shorting-against-aggressive-retail-gamblers/), 2021-05
+
+> Yeah, I don’t have anything against retail investors betting or whatever. I can’t imagine on average it’s gonna be an amazing return if you’re day trading or buying options on you know things one week out. You’re eventually probably going to lose but for my business in particular it just means we have to size shorts a little bit differently and just be aware that there are players in the market who are quite aggressive and playing a different game.
+
+**How they analyse a company**, [Dan Sundheim on Public v. Private Markets, GameStop, and Taiwan |...](https://finance.biggo.com/podcast/5d33c2cf7ef2efb9)
+
+> I place a lot of weight rightly or wrongly on clarity of thought and the ability to communicate as a CEO like what you want to achieve and how you're going to achieve it and especially in written form because taking this time to write something down, you actually really have to go through everything you plan to do and express it in a way that makes sense to everybody else.
+
+**How they analyse a company**, [Dan Sundheim Net Worth 2026](https://www.netfigo.com/investors/dan-sundheim/)
+
+> Carvana at $4 was the most obvious opportunity I've seen in years. The business was improving. The market was pricing in bankruptcy.
+
+**Mistakes and lessons**, [The D1 Capital Empire: How Daniel Sundheim Built a Capital...](https://www.ababnews.com/depth/d1-capitaldaniel-sundheimai)
+
+> worst two weeks of your career
+
+**Mistakes and lessons**, [Sundheims' record gift to support new humanities building](https://www.ransomeverglades.org/news-detail?pk=1378222), 2022
+
+> In any career, or the vast majority, you can have great ideas and do great things, but the ability to express yourself thoughtfully and concisely is a skillset you cannot do without. It's essential.
+
+**Mistakes and lessons**, [Dan Sundheim Net Worth 2026](https://www.netfigo.com/investors/dan-sundheim/)
+
+> 2022 humbled me. We lost 30%. But the positions that hurt us the most are the ones that will make the most money over time.
+
+**People and books**, [Even Wall Street Pros Have a Tough Time Getting Into This Club...](https://www.shareholderforum.com/ACCESS/Library/20180824_Barrons.htm), 2018-08-24
+
+> Reading the write-ups taught me how to invest as much as any text book, class, or mentor at Wharton
+
+## Facts
+
+- He then joined Viking Global Investors, a Tiger Cub firm, where he spent 15 years. ([D1's Dan Sundheim On Inspiration From Bezos, Risk Management,...](https://hedgefundalpha.com/profiles/dan-sundheim-d1-capital-interview/), 2025-07)
+- D1 is grouped with Tiger Cub funds because it was spun out from one. ([D1 Capital Partners — Wikipedia](https://en.wikipedia.org/wiki/D1_Capital_Partners))
+- Sundheim is a Viking Global Investors veteran. ([D1 Capital's European turnaround bets drive comeback after tech losses](https://www.hedgeweek.com/d1-capitals-european-turnaround-bets-drive-comeback-after-tech-losses/))
+- He was the former chief investment officer of Viking Global Investors, where he helped oversee $32 billion in assets. ([Brett and Daniel S. Sundheim - ARTnews Top 200 Collector](https://www.artnews.com/art-collectors/top-200-profiles/brett-and-daniel-s-sundheim/))
+- He started at Viking in 2002 as an analyst, became a portfolio manager, then served as CIO for seven years. ([Brett and Daniel S. Sundheim - ARTnews Top 200 Collector](https://www.artnews.com/art-collectors/top-200-profiles/brett-and-daniel-s-sundheim/))
+- In 2002 he joined Viking Global Investors and stayed there for a full 15 years. ([The D1 Capital Empire: How Daniel Sundheim Built a Capital...](https://www.ababnews.com/depth/d1-capitaldaniel-sundheimai))
+- He began managing a portfolio independently in 2005, became sole CIO in 2014, and was a core investment lead at Viking before leaving in 2017. ([The D1 Capital Empire: How Daniel Sundheim Built a Capital...](https://www.ababnews.com/depth/d1-capitaldaniel-sundheimai))
+- After graduating he joined Andreas Halvorsen's Viking Global Investors, a Tiger Cub fund. ([Dan Sundheim Net Worth 2026](https://www.netfigo.com/investors/dan-sundheim/))
+- He went straight to Viking Global after graduation. ([Dan Sundheim Net Worth 2026](https://www.netfigo.com/investors/dan-sundheim/))
+- He became co-Chief Investment Officer at Viking and drove a significant portion of returns. ([Dan Sundheim Net Worth 2026](https://www.netfigo.com/investors/dan-sundheim/))
+- During his time at Viking the fund generated roughly $7 billion in profits. ([Dan Sundheim Net Worth 2026](https://www.netfigo.com/investors/dan-sundheim/))
+- Before D1 he was co-CIO at Viking Global Investors. ([Dan Sundheim Net Worth 2026](https://www.netfigo.com/investors/dan-sundheim/))
+- His career in investing began after he graduated from Wharton. ([D1's Dan Sundheim On Inspiration From Bezos, Risk Management,...](https://hedgefundalpha.com/profiles/dan-sundheim-d1-capital-interview/), 2025-07)
+- He was born outside Philadelphia and grew up around stocks through his father's interest in investing. ([D1's Dan Sundheim On Inspiration From Bezos, Risk Management,...](https://hedgefundalpha.com/profiles/dan-sundheim-d1-capital-interview/), 2025-07)
+- His father was a doctor and his mother an occupational therapist. ([D1's Dan Sundheim On Inspiration From Bezos, Risk Management,...](https://hedgefundalpha.com/profiles/dan-sundheim-d1-capital-interview/), 2025-07)
+- He started his career in investment banking at Bear Stearns for three years, moving into private equity within the firm. ([D1's Dan Sundheim On Inspiration From Bezos, Risk Management,...](https://hedgefundalpha.com/profiles/dan-sundheim-d1-capital-interview/), 2025-07)
+- Sundheim built a reputation as a stockpicker at Viking Global Investors, where he helped oversee $32 billion in assets. ([Even Wall Street Pros Have a Tough Time Getting Into This Club...](https://www.shareholderforum.com/ACCESS/Library/20180824_Barrons.htm), 2018-08-24)
+- Sundheim was 41 years old at the time of the article. ([Even Wall Street Pros Have a Tough Time Getting Into This Club...](https://www.shareholderforum.com/ACCESS/Library/20180824_Barrons.htm), 2018-08-24)
+- Sundheim was a little-known analyst at Bear Stearns and brought the write-up on job interviews to show his work. ([Even Wall Street Pros Have a Tough Time Getting Into This Club...](https://www.shareholderforum.com/ACCESS/Library/20180824_Barrons.htm), 2018-08-24)
+- Viking offered Sundheim a job as an analyst after seeing his write-up. ([Even Wall Street Pros Have a Tough Time Getting Into This Club...](https://www.shareholderforum.com/ACCESS/Library/20180824_Barrons.htm), 2018-08-24)
+- Sundheim was previously Chief Investment Officer of Viking Global Investors. ([D1 Capital Partners — Wikipedia](https://en.wikipedia.org/wiki/D1_Capital_Partners))
+- Sundheim put in more than $500 million of his own money to start the firm. ([D1 Capital Partners — Wikipedia](https://en.wikipedia.org/wiki/D1_Capital_Partners))
+- Dan Sundheim is the founder and CIO of D1 Capital Partners. ([Dan Sundheim on Private v. Public Market Investing in 2026](https://podcastnotes.org/investors-field-guide/dan-sundheim-on-private-v-public-market-investing-in-2026-invest-like-the-best-with-patrick-oshaughnessy/), 2026-02)
+- Sundheim is the founder of D1 Capital Partners. ([From Gundlach to Sundheim: Sohn Conference's 2019 Trade Ideas](https://www.wealthmanagement.com/equities/from-gundlach-to-sundheim-sohn-conference-s-2019-trade-ideas), 2019-05)
+- He is an alumnus of UPenn's Wharton business school. ([Brett and Daniel S. Sundheim - ARTnews Top 200 Collector](https://www.artnews.com/art-collectors/top-200-profiles/brett-and-daniel-s-sundheim/))
+- Forbes's 2026 list shows him at age 49, implying a birth year around 1976 to 1977. ([The D1 Capital Empire: How Daniel Sundheim Built a Capital...](https://www.ababnews.com/depth/d1-capitaldaniel-sundheimai))
+- His career started at Bear Stearns' Merchant Banking Group researching and executing private equity investments. ([The D1 Capital Empire: How Daniel Sundheim Built a Capital...](https://www.ababnews.com/depth/d1-capitaldaniel-sundheimai))
+- He founded D1 in 2018. ([New gift will support international undergraduate students at the...](https://penntoday.upenn.edu/news/new-gift-will-support-international-undergraduate-students-university-pennsylvania))
+- Before D1, he was CIO at Viking Global Investors, where he worked for 16 years. ([New gift will support international undergraduate students at the...](https://penntoday.upenn.edu/news/new-gift-will-support-international-undergraduate-students-university-pennsylvania))
+- He started his career at Bear Stearns in 1999 after graduating from Wharton. ([New gift will support international undergraduate students at the...](https://penntoday.upenn.edu/news/new-gift-will-support-international-undergraduate-students-university-pennsylvania))
+- Before founding D1 in 2018, Sundheim was CIO at Viking Global Investors, where he worked for 16 years. ([$10 Million Gift from Daniel and Brett Sundheim to Support...](https://almanac.upenn.edu/articles/10-million-gift-from-daniel-and-brett-sundheim-to-support-international-undergraduate-students-in-sas))
+- Sundheim started his career at Bear Stearns in 1999 after graduating from the Wharton School. ([$10 Million Gift from Daniel and Brett Sundheim to Support...](https://almanac.upenn.edu/articles/10-million-gift-from-daniel-and-brett-sundheim-to-support-international-undergraduate-students-in-sas))
+- He went to Wall Street after college, spent more than a decade overseeing billions in assets, then started his own global investment firm. ([Sundheims' record gift to support new humanities building](https://www.ransomeverglades.org/news-detail?pk=1378222), 2022)
+- He majored in economics at the Wharton School at the University of Pennsylvania. ([Sundheims' record gift to support new humanities building](https://www.ransomeverglades.org/news-detail?pk=1378222), 2022)
+- The source says he serves as the company's Chief Financial Officer. ([10 Things You Didn't Know about Dan Sundheim](https://moneyinc.com/dan-sundheim/))
+- He has more than 15 years of experience in high finance before his current position. ([10 Things You Didn't Know about Dan Sundheim](https://moneyinc.com/dan-sundheim/))
+- He has worked in his field for more than 20 years. ([10 Things You Didn't Know about Dan Sundheim](https://moneyinc.com/dan-sundheim/))
+- He attended the Wharton School at the University of Pennsylvania. ([Dan Sundheim Net Worth 2026](https://www.netfigo.com/investors/dan-sundheim/))
+- Sundheim is founder and CIO of D1 Capital Partners. ([10 Best Stocks to Buy According to D1 Capital's Daniel Sundheim](https://www.insidermonkey.com/blog/10-best-stocks-to-buy-according-to-d1-capitals-daniel-sundheim-1514616/))
+- D1's strategy was inspired by Amazon's 'Day One' philosophy of continuous reinvention. ([D1 Capital's European turnaround bets drive comeback after tech losses](https://www.hedgeweek.com/d1-capitals-european-turnaround-bets-drive-comeback-after-tech-losses/))
+- He is a fundamental, long-biased stock picker who seeks underappreciated improving fundamentals. ([Dan Sundheim Net Worth 2026](https://www.netfigo.com/investors/dan-sundheim/))
+- D1 relies on an aggressive strategy based on fundamental research. ([10 Best Stocks to Buy According to D1 Capital's Daniel Sundheim](https://www.insidermonkey.com/blog/10-best-stocks-to-buy-according-to-d1-capitals-daniel-sundheim-1514616/))
+- In 2002 Sundheim anonymously posted a 3,700-word takedown of Orthodontic Centers of America on Value Investors Club. ([Even Wall Street Pros Have a Tough Time Getting Into This Club...](https://www.shareholderforum.com/ACCESS/Library/20180824_Barrons.htm), 2018-08-24)
+- D1 gained 34% in 2024 through September after gaining 19% in 2023, having reduced its risk profile and increased diversification. ([D1 Capital Partners — Wikipedia](https://en.wikipedia.org/wiki/D1_Capital_Partners))
+- As of Q1 2025, D1's largest U.S.-listed long position was Maplebear Inc. ([D1 Capital Partners — Wikipedia](https://en.wikipedia.org/wiki/D1_Capital_Partners))
+- D1 focuses on consumer, business services, financial services, healthcare, industrials, real estate, and technology, media and telecommunication sectors. ([D1 Capital Partners — Wikipedia](https://en.wikipedia.org/wiki/D1_Capital_Partners))
+- Between June 2022 and April 2024 D1's public portfolio grew by 85% following shifts in risk management and increased stock diversification. ([D1 Capital Partners — Wikipedia](https://en.wikipedia.org/wiki/D1_Capital_Partners))
+- D1 employs a global long/short equity strategy focused on medium- to long-term returns. ([D1 Capital Partners — Wikipedia](https://en.wikipedia.org/wiki/D1_Capital_Partners))
+- In private markets D1 primarily takes later-stage non-controlling stakes in growth companies to support their expansion. ([D1 Capital Partners — Wikipedia](https://en.wikipedia.org/wiki/D1_Capital_Partners))
+- D1's 2024 public gains came from Siemens Energy, Rolls-Royce, and UniCredit. ([D1 Capital's European turnaround bets drive comeback after tech losses](https://www.hedgeweek.com/d1-capitals-european-turnaround-bets-drive-comeback-after-tech-losses/))
+- SpaceX is one of D1's biggest bets, accounting for nearly a third of its private portfolio. ([D1 Capital's European turnaround bets drive comeback after tech losses](https://www.hedgeweek.com/d1-capitals-european-turnaround-bets-drive-comeback-after-tech-losses/))
+- D1 is described as fundamental, research-intensive and oriented to medium- to long-term returns. ([The D1 Capital Empire: How Daniel Sundheim Built a Capital...](https://www.ababnews.com/depth/d1-capitaldaniel-sundheimai))
+- In January 2021 the firm lost $4 billion (20% of its capital) due to the GameStop short squeeze. ([D1 Capital Partners — Wikipedia](https://en.wikipedia.org/wiki/D1_Capital_Partners))
+- The GameStop short squeeze took D1 from the top to appearing to be going out of business. ([Dan Sundheim on Private v. Public Market Investing in 2026](https://podcastnotes.org/investors-field-guide/dan-sundheim-on-private-v-public-market-investing-in-2026-invest-like-the-best-with-patrick-oshaughnessy/), 2026-02)
+- GameStop was the worst drawdown of Dan's career after about 20 years of no severe adversity. ([Dan Sundheim on Private v. Public Market Investing in 2026](https://podcastnotes.org/investors-field-guide/dan-sundheim-on-private-v-public-market-investing-in-2026-invest-like-the-best-with-patrick-oshaughnessy/), 2026-02)
+- D1 had semi-annual LP dinners scheduled for early June 2022, at the trough of the drawdown. ([Dan Sundheim on Private v. Public Market Investing in 2026](https://podcastnotes.org/investors-field-guide/dan-sundheim-on-private-v-public-market-investing-in-2026-invest-like-the-best-with-patrick-oshaughnessy/), 2026-02)
+- In the January 2021 meme-stock turmoil, WSJ said D1 fell about 20% that month while Institutional Investor put the loss at 31%. ([The D1 Capital Empire: How Daniel Sundheim Built a Capital...](https://www.ababnews.com/depth/d1-capitaldaniel-sundheimai))
+- In 2023 its stock portfolio rose 21% but private markdowns of about 10% left the overall fund up just 0.8% pre-tax. ([The D1 Capital Empire: How Daniel Sundheim Built a Capital...](https://www.ababnews.com/depth/d1-capitaldaniel-sundheimai))
+- He is the founder and CIO of D1 Capital Partners. ([D1's Dan Sundheim On Inspiration From Bezos, Risk Management,...](https://hedgefundalpha.com/profiles/dan-sundheim-d1-capital-interview/), 2025-07)
+- Viking, like D1, was primarily focused on fundamental research in equities. ([D1's Dan Sundheim On Inspiration From Bezos, Risk Management,...](https://hedgefundalpha.com/profiles/dan-sundheim-d1-capital-interview/), 2025-07)
+- He founded D1 Capital Partners in 2018. ([D1's Dan Sundheim On Inspiration From Bezos, Risk Management,...](https://hedgefundalpha.com/profiles/dan-sundheim-d1-capital-interview/), 2025-07)
+- D1's name was inspired by Jeff Bezos's 'Day One' philosophy for Amazon, to maintain entrepreneurial energy and avoid becoming bureaucratic. ([D1's Dan Sundheim On Inspiration From Bezos, Risk Management,...](https://hedgefundalpha.com/profiles/dan-sundheim-d1-capital-interview/), 2025-07)
+- Dan Sundheim is of D1 Capital and spoke at Sohn 2021 about the difficulty of shorting amid aggressive retail investors. ([Dan Sundheim: Shorting Against Aggressive Retail Gamblers](https://acquirersmultiple.com/2021/05/dan-sundheim-shorting-against-aggressive-retail-gamblers/), 2021-05)
+- Sundheim raised more than $4 billion in seed money when he launched his own fund in July. ([Even Wall Street Pros Have a Tough Time Getting Into This Club...](https://www.shareholderforum.com/ACCESS/Library/20180824_Barrons.htm), 2018-08-24)
+- D1 Capital Partners was founded in July 2018 by Daniel Sundheim. ([D1 Capital Partners — Wikipedia](https://en.wikipedia.org/wiki/D1_Capital_Partners))
+- "D1" stands for "Day One," a concept from Jeff Bezos's Amazon 1997 shareholder letter. ([D1 Capital Partners — Wikipedia](https://en.wikipedia.org/wiki/D1_Capital_Partners))
+- The firm originally managed $3 billion, which rose to $20 billion by the end of 2020 with annualized returns of nearly 30%. ([D1 Capital Partners — Wikipedia](https://en.wikipedia.org/wiki/D1_Capital_Partners))
+- D1 returned 60% in 2020. ([D1 Capital Partners — Wikipedia](https://en.wikipedia.org/wiki/D1_Capital_Partners))
+- As of April 2021 D1 recouped about 90% of its January loss. ([D1 Capital Partners — Wikipedia](https://en.wikipedia.org/wiki/D1_Capital_Partners))
+- In May 2022 it was reported the fund lost 23% of its value since the start of the year, with its public equities strategy losing 44%. ([D1 Capital Partners — Wikipedia](https://en.wikipedia.org/wiki/D1_Capital_Partners))
+- D1 had US$24 billion in AUM in 2022. ([D1 Capital Partners — Wikipedia](https://en.wikipedia.org/wiki/D1_Capital_Partners))
+- D1 first invested in OpenAI at its $125 billion round. ([Dan Sundheim on Private v. Public Market Investing in 2026](https://podcastnotes.org/investors-field-guide/dan-sundheim-on-private-v-public-market-investing-in-2026-invest-like-the-best-with-patrick-oshaughnessy/), 2026-02)
+- D1 invested in Anthropic, the second player in LLMs. ([Dan Sundheim on Private v. Public Market Investing in 2026](https://podcastnotes.org/investors-field-guide/dan-sundheim-on-private-v-public-market-investing-in-2026-invest-like-the-best-with-patrick-oshaughnessy/), 2026-02)
+- Dan made similarly sized bets on both Rivian and SpaceX around the same time, with divergent outcomes. ([Dan Sundheim on Private v. Public Market Investing in 2026](https://podcastnotes.org/investors-field-guide/dan-sundheim-on-private-v-public-market-investing-in-2026-invest-like-the-best-with-patrick-oshaughnessy/), 2026-02)
+- D1 Capital was among the largest hedge fund launches of 2018. ([From Gundlach to Sundheim: Sohn Conference's 2019 Trade Ideas](https://www.wealthmanagement.com/equities/from-gundlach-to-sundheim-sohn-conference-s-2019-trade-ideas), 2019-05)
+- D1 Capital Partners is a $21bn hedge fund led by Daniel Sundheim. ([D1 Capital's European turnaround bets drive comeback after tech losses](https://www.hedgeweek.com/d1-capitals-european-turnaround-bets-drive-comeback-after-tech-losses/))
+- D1 posted a 44% return on its public portfolio in 2024. ([D1 Capital's European turnaround bets drive comeback after tech losses](https://www.hedgeweek.com/d1-capitals-european-turnaround-bets-drive-comeback-after-tech-losses/))
+- D1 gained 7.7% in January 2025. ([D1 Capital's European turnaround bets drive comeback after tech losses](https://www.hedgeweek.com/d1-capitals-european-turnaround-bets-drive-comeback-after-tech-losses/))
+- D1 is based in New York. ([D1 Capital's European turnaround bets drive comeback after tech losses](https://www.hedgeweek.com/d1-capitals-european-turnaround-bets-drive-comeback-after-tech-losses/))
+- D1 was among high-profile hedge funds that suffered in early 2022 from big private-market tech bets. ([D1 Capital's European turnaround bets drive comeback after tech losses](https://www.hedgeweek.com/d1-capitals-european-turnaround-bets-drive-comeback-after-tech-losses/))
+- D1's private investments returned just 3.7% in 2024. ([D1 Capital's European turnaround bets drive comeback after tech losses](https://www.hedgeweek.com/d1-capitals-european-turnaround-bets-drive-comeback-after-tech-losses/))
+- D1's portfolio consists of $8bn in public investments and $12bn in private holdings. ([D1 Capital's European turnaround bets drive comeback after tech losses](https://www.hedgeweek.com/d1-capitals-european-turnaround-bets-drive-comeback-after-tech-losses/))
+- D1's 2022 losses were concentrated primarily in the private segment. ([D1 Capital's European turnaround bets drive comeback after tech losses](https://www.hedgeweek.com/d1-capitals-european-turnaround-bets-drive-comeback-after-tech-losses/))
+- D1 has long invested in Silicon Valley giants such as SpaceX, Groq, Stripe, and Ramp. ([D1 Capital's European turnaround bets drive comeback after tech losses](https://www.hedgeweek.com/d1-capitals-european-turnaround-bets-drive-comeback-after-tech-losses/))
+- He raised $4 billion in seed capital to establish his own New York-based fund, D1 Capital Partners. ([Brett and Daniel S. Sundheim - ARTnews Top 200 Collector](https://www.artnews.com/art-collectors/top-200-profiles/brett-and-daniel-s-sundheim/))
+- D1 Capital Partners' private investments have included Instacart and Juul. ([Brett and Daniel S. Sundheim - ARTnews Top 200 Collector](https://www.artnews.com/art-collectors/top-200-profiles/brett-and-daniel-s-sundheim/))
+- D1 Capital Partners placed a short bet worth about $243 million against Adidas. ([Brett and Daniel S. Sundheim - ARTnews Top 200 Collector](https://www.artnews.com/art-collectors/top-200-profiles/brett-and-daniel-s-sundheim/))
+- He is founder and chief investment officer of D1 Capital Partners. ([The D1 Capital Empire: How Daniel Sundheim Built a Capital...](https://www.ababnews.com/depth/d1-capitaldaniel-sundheimai))
+- D1 is a global investment firm covering both public and private markets, founded in 2018. ([The D1 Capital Empire: How Daniel Sundheim Built a Capital...](https://www.ababnews.com/depth/d1-capitaldaniel-sundheimai))
+- D1's SEC regulatory AUM was about $40.161 billion as of March 2026, all discretionary. ([The D1 Capital Empire: How Daniel Sundheim Built a Capital...](https://www.ababnews.com/depth/d1-capitaldaniel-sundheimai))
+- D1's SEC filing showed 51 private funds with gross asset value about $39.363 billion. ([The D1 Capital Empire: How Daniel Sundheim Built a Capital...](https://www.ababnews.com/depth/d1-capitaldaniel-sundheimai))
+- He left Viking in 2017 and founded D1 in 2018. ([The D1 Capital Empire: How Daniel Sundheim Built a Capital...](https://www.ababnews.com/depth/d1-capitaldaniel-sundheimai))
+- D1 started with over $5 billion, of which over $500 million came from Sundheim's own capital. ([The D1 Capital Empire: How Daniel Sundheim Built a Capital...](https://www.ababnews.com/depth/d1-capitaldaniel-sundheimai))
+- The name D1 refers to Jeff Bezos's 'Day One' concept. ([The D1 Capital Empire: How Daniel Sundheim Built a Capital...](https://www.ababnews.com/depth/d1-capitaldaniel-sundheimai))
+- D1 rose 36.8% and 60.7% in its first two full years, and its private/venture portion rose 57.5% in 2020 and 70.6% in 2021. ([The D1 Capital Empire: How Daniel Sundheim Built a Capital...](https://www.ababnews.com/depth/d1-capitaldaniel-sundheimai))
+- He has served as an Instacart director since 2020. ([The D1 Capital Empire: How Daniel Sundheim Built a Capital...](https://www.ababnews.com/depth/d1-capitaldaniel-sundheimai))
+- Dan Sundheim is the founder and CIO of D1 Capital, a global investment firm operating across public and private markets. ([New gift will support international undergraduate students at the...](https://penntoday.upenn.edu/news/new-gift-will-support-international-undergraduate-students-university-pennsylvania))
+- Dan Sundheim is the founder and chief investment officer of D1 Capital. ([$10 Million Gift from Daniel and Brett Sundheim to Support...](https://almanac.upenn.edu/articles/10-million-gift-from-daniel-and-brett-sundheim-to-support-international-undergraduate-students-in-sas))
+- He is the founder of D1 Capital Partners. ([Sundheims' record gift to support new humanities building](https://www.ransomeverglades.org/news-detail?pk=1378222), 2022)
+- D1 Capital Partners is a global investment firm Dan Sundheim is associated with. ([10 Things You Didn't Know about Dan Sundheim](https://moneyinc.com/dan-sundheim/))
+- His company was handling roughly $21 billion in assets. ([10 Things You Didn't Know about Dan Sundheim](https://moneyinc.com/dan-sundheim/))
+- He left Viking in 2018 to start D1 Capital Partners. ([Dan Sundheim Net Worth 2026](https://www.netfigo.com/investors/dan-sundheim/))
+- D1 launched with over $5 billion in assets, one of the largest hedge fund launches ever. ([Dan Sundheim Net Worth 2026](https://www.netfigo.com/investors/dan-sundheim/))
+- D1 invests in both public equities and private companies, a novel hybrid approach at the time. ([Dan Sundheim Net Worth 2026](https://www.netfigo.com/investors/dan-sundheim/))
+- In 2020 and 2021 D1 was top-performing, returning above 60% in 2020. ([Dan Sundheim Net Worth 2026](https://www.netfigo.com/investors/dan-sundheim/))
+- The fund grew to over $20 billion in assets under management. ([Dan Sundheim Net Worth 2026](https://www.netfigo.com/investors/dan-sundheim/))
+- D1 lost approximately 30% in 2022 as public and private tech positions fell. ([Dan Sundheim Net Worth 2026](https://www.netfigo.com/investors/dan-sundheim/))
+- D1 manages over $15 billion across public equities and private investments. ([Dan Sundheim Net Worth 2026](https://www.netfigo.com/investors/dan-sundheim/))
+- Key positions have included Amazon, Microsoft, Carvana, SpaceX, and Stripe. ([Dan Sundheim Net Worth 2026](https://www.netfigo.com/investors/dan-sundheim/))
+- D1 Capital Partners was established in 2018. ([10 Best Stocks to Buy According to D1 Capital's Daniel Sundheim](https://www.insidermonkey.com/blog/10-best-stocks-to-buy-according-to-d1-capitals-daniel-sundheim-1514616/))
+- D1 manages $8 billion in public investments and $12 billion in private holdings. ([10 Best Stocks to Buy According to D1 Capital's Daniel Sundheim](https://www.insidermonkey.com/blog/10-best-stocks-to-buy-according-to-d1-capitals-daniel-sundheim-1514616/))
+- SpaceX accounts for about a third of D1's private portfolio. ([10 Best Stocks to Buy According to D1 Capital's Daniel Sundheim](https://www.insidermonkey.com/blog/10-best-stocks-to-buy-according-to-d1-capitals-daniel-sundheim-1514616/))
+- In 2022 D1 declined 30.5% while the S&P 500 fell 19.4%. ([10 Best Stocks to Buy According to D1 Capital's Daniel Sundheim](https://www.insidermonkey.com/blog/10-best-stocks-to-buy-according-to-d1-capitals-daniel-sundheim-1514616/))
+- D1 rebounded in 2023, rising more than 19% after reducing some private investments. ([10 Best Stocks to Buy According to D1 Capital's Daniel Sundheim](https://www.insidermonkey.com/blog/10-best-stocks-to-buy-according-to-d1-capitals-daniel-sundheim-1514616/))
+- D1's public portfolio returned 44% in 2024, driven by European stocks. ([10 Best Stocks to Buy According to D1 Capital's Daniel Sundheim](https://www.insidermonkey.com/blog/10-best-stocks-to-buy-according-to-d1-capitals-daniel-sundheim-1514616/))
+- The fund gained 7.7% in January 2025. ([10 Best Stocks to Buy According to D1 Capital's Daniel Sundheim](https://www.insidermonkey.com/blog/10-best-stocks-to-buy-according-to-d1-capitals-daniel-sundheim-1514616/))
+
+## Sources
+
+1. [Dan Sundheim of D1 Capital on the art of public market investing...](https://cheekypint.substack.com/p/dan-sundheim-of-d1-capital-on-the), transcript, 2025
+2. [D1's Dan Sundheim On Inspiration From Bezos, Risk Management,...](https://hedgefundalpha.com/profiles/dan-sundheim-d1-capital-interview/), interview, 2025-07
+3. [Dan Sundheim: Shorting Against Aggressive Retail Gamblers](https://acquirersmultiple.com/2021/05/dan-sundheim-shorting-against-aggressive-retail-gamblers/), interview, 2021-05
+4. [Even Wall Street Pros Have a Tough Time Getting Into This Club...](https://www.shareholderforum.com/ACCESS/Library/20180824_Barrons.htm), article, 2018-08-24
+5. [D1 Capital Partners — Wikipedia](https://en.wikipedia.org/wiki/D1_Capital_Partners), article, unknown
+6. [Viking Global Investors — Wikipedia (Tiger cub context)](https://en.wikipedia.org/wiki/Viking_Global_Investors), article, unknown
+7. [Dan Sundheim on Private v. Public Market Investing in 2026](https://podcastnotes.org/investors-field-guide/dan-sundheim-on-private-v-public-market-investing-in-2026-invest-like-the-best-with-patrick-oshaughnessy/), transcript, 2026-02
+8. [Dan Sundheim on Public v. Private Markets, GameStop, and Taiwan |...](https://finance.biggo.com/podcast/5d33c2cf7ef2efb9), transcript, unknown
+9. [From Gundlach to Sundheim: Sohn Conference's 2019 Trade Ideas](https://www.wealthmanagement.com/equities/from-gundlach-to-sundheim-sohn-conference-s-2019-trade-ideas), article, 2019-05
+10. [The Top Stock Pitches From the 2017 Sohn Investment Conference](https://www.fool.com/investing/2017/05/11/the-top-stock-pitches-from-the-2017-sohn-investmen.aspx), article, 2017-05-11
+11. [D1 Capital's European turnaround bets drive comeback after tech losses](https://www.hedgeweek.com/d1-capitals-european-turnaround-bets-drive-comeback-after-tech-losses/), article, unknown
+12. [Brett and Daniel S. Sundheim - ARTnews Top 200 Collector](https://www.artnews.com/art-collectors/top-200-profiles/brett-and-daniel-s-sundheim/), interview, unknown
+13. [The D1 Capital Empire: How Daniel Sundheim Built a Capital...](https://www.ababnews.com/depth/d1-capitaldaniel-sundheimai), article, unknown
+14. [New gift will support international undergraduate students at the...](https://penntoday.upenn.edu/news/new-gift-will-support-international-undergraduate-students-university-pennsylvania), article, unknown
+15. [$10 Million Gift from Daniel and Brett Sundheim to Support...](https://almanac.upenn.edu/articles/10-million-gift-from-daniel-and-brett-sundheim-to-support-international-undergraduate-students-in-sas), article, unknown
+16. [Sundheims' record gift to support new humanities building](https://www.ransomeverglades.org/news-detail?pk=1378222), article, 2022
+17. [10 Things You Didn't Know about Dan Sundheim](https://moneyinc.com/dan-sundheim/), article, unknown
+18. [Dan Sundheim Net Worth 2026](https://www.netfigo.com/investors/dan-sundheim/), article, unknown
+19. [10 Best Stocks to Buy According to D1 Capital's Daniel Sundheim](https://www.insidermonkey.com/blog/10-best-stocks-to-buy-according-to-d1-capitals-daniel-sundheim-1514616/), article, unknown

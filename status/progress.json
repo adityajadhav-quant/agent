@@ -103,5 +103,41 @@
     "removed_by_check": 1,
     "removed_by_review": 0,
     "chunks_not_read": 0
+  },
+  "light-street-capital": {
+    "attempts": 0,
+    "state": "done",
+    "finished": "2026-12-09",
+    "people": 6,
+    "sources": 14,
+    "quotes": 25,
+    "facts": 53,
+    "removed_by_check": 0,
+    "removed_by_review": 0,
+    "chunks_not_read": 0
+  },
+  "pantera-capital": {
+    "attempts": 0,
+    "state": "done",
+    "finished": "2026-12-09",
+    "people": 8,
+    "sources": 30,
+    "quotes": 329,
+    "facts": 264,
+    "removed_by_check": 3,
+    "removed_by_review": 1,
+    "chunks_not_read": 0
+  },
+  "d1-capital-partners": {
+    "attempts": 0,
+    "state": "done",
+    "finished": "2026-12-09",
+    "people": 1,
+    "sources": 19,
+    "quotes": 24,
+    "facts": 116,
+    "removed_by_check": 0,
+    "removed_by_review": 0,
+    "chunks_not_read": 0
   }
 }

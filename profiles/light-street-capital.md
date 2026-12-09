@@ -1,83 +1,180 @@
-# Light Street Capital
+# Light Street Capital: quotes and facts
 
-## Overview and status
+## Glen Kacher, Founder & Chief Investment Officer (since 2010)
 
-Light Street Capital Management is a technology-focused investment firm based in Palo Alto, California, founded by Glen Kacher. Its website states its purpose in a single line, "Investing in disruptive technology businesses globally," and lists its office at "505 Hamilton Avenue, Suite 110, Palo Alto, CA 94301" ([lightstreet.com](https://www.lightstreet.com/)). The firm was "founded Light Street Capital Management LLC in 2010," and "The long/short fund focused on technology is in the heart of Palo Alto, Silicon Valley" ([disruptionbanking.com](https://www.disruptionbanking.com/2025/05/15/how-light-street-capital-makes-such-good-returns/)). It is active and runs several strategies: "Light Street manages $2 billion in global technology assets across a long/short fund, long-only fund and private growth equity investments" ([cnbcevents.com](https://www.cnbcevents.com/speakers/glen-kacher/)). In its Form ADV brochure the firm names "Its Chief Investment Officer, founder, and controlling owner is Glen T. Kacher. Mr. Kacher's ownership is through family trusts for which he serves as trustee" ([9at.com, mirroring SEC Form ADV 801-77663](https://9at.com/Adviser/801-77663)). It is one of the "Tiger cubs," and its most recent years rank it among the best of them: "his performance over the last three years has been the best of the so-called 'Tiger Cubs'" ([fool.com](https://www.fool.com/investing/2026/05/30/this-under-the-radar-top-tech-investor-has-40-of-h/)).
+**How they analyse a company**, [What Happened With Light Street's Glen Kacher's Best Idea at 2018...](https://finance.yahoo.com/news/happened-light-street-glen-kacher-051107869.html), 2018
 
-## Founder and the Tiger Management link
+> traditional enterprise on-premise setups, to hybrid cloud and enterprise computing networks where data travels over a lot of different clients and a lot of different kinds of networks
 
-Light Street was founded by Glen T. Kacher, who trained under Julian Robertson at Tiger Management before a long stint in Silicon Valley venture-and-public crossover investing. His career bio reads: "Glen worked at Tiger Management from 1993 to 1996 as a full-time research analyst and from 1996 to 1997 as a part-time consultant," and "Glen was a Managing Director of Integral Capital Partners, a crossover fund where he worked from 1998 to 2010" ([cnbcevents.com](https://www.cnbcevents.com/speakers/glen-kacher/)). Insider Monkey records the sequence plainly: "Prior to starting Light Street Capital in 2010, Kacher worked as managing director at the hedge fund Integral Capital Partners under industry titan Roger McNamee," and "Before he joined Integral, Kacher worked for the hedge fund Tiger Management under Julian Robertson" ([insidermonkey.com](https://www.insidermonkey.com/blog/light-street-capital-returned-46-in-2023-top-15-picks-1248894/)).
+## Shef Osborn, Partner, investment team (since 2022)
 
-His bond with Robertson was personal, not just professional. Kacher describes it this way: "Julian would occasionally wake me up with a 6 a.m. Phone call when I was in business school" ([daily.scuttlebutt.co](https://daily.scuttlebutt.co/p/light-street-cio-on-ai-agents-users)). He joined Tiger young and was immediately exposed to the top of the industry: "Two or three months into the job, I ended up sitting two chairs away from Bill Gates at an analyst meeting" ([daily.scuttlebutt.co](https://daily.scuttlebutt.co/p/light-street-cio-on-ai-agents-users)).
+**How they analyse a company**, [Ayar Labs raises $155m Series D led by Advent Global Opportunities...](https://www.semiconductor-today.com/news_items/2024/dec/ayar-labs-121224.shtml), 2024-12-12
 
-## Current investment leadership and team
+> With this significant capital infusion, Ayar Labs is well positioned to support its growing customer base and meet the explosive demand for optical I/O solutions,
 
-Light Street is built around a single chief investment officer rather than a co-CIO structure. The firm's SEC filings and its own letters identify Glen Kacher as the sole investment principal and control person: its Form ADV brochure names him "Chief Investment Officer, founder, and controlling owner" ([9at.com / SEC Form ADV](https://9at.com/Adviser/801-77663)), and its letters are signed "Glen T. Kacher / Founder and CIO" ([lightstreet.com ZEN letter](http://www.lightstreet.com/ZEN/Light_Street_Letter_to_ZEN_BoD.pdf)). On the firm's SEC Form D, Kacher is listed as "Manager of Light Street Capital Management, LLC, General Partner" ([sec.gov Form D](https://www.sec.gov/Archives/edgar/data/2009519/000093583625000659/xslFormDX01/primary_doc.xml)).
+**How they analyse a company**, [Ayar Labs raises $155m Series D led by Advent Global Opportunities...](https://www.semiconductor-today.com/news_items/2024/dec/ayar-labs-121224.shtml), 2024-12-12
 
-**Glen T. Kacher** — Founder and Chief Investment Officer. "Glen Kacher is CIO and founder of Light Street Capital, a technology investment firm headquartered in Silicon Valley" ([cnbcevents.com](https://www.cnbcevents.com/speakers/glen-kacher/)). He holds "an MBA from Stanford University's Graduate School of Business, 1998, and a B.S. in Commerce with Distinction from the University of Virginia's McIntire School of Commerce, 1993" ([cnbcevents.com](https://www.cnbcevents.com/speakers/glen-kacher/)).
+> This funding demonstrates to its customers that Ayar Labs has the resources necessary to support their AI infrastructure needs.
 
-**Shef Osborn** — Partner, active in the firm's private growth and technology-infrastructure investing. Announcing a 2026 financing that Light Street co-led, the company release quotes "'Light Street is excited to co-lead this Series B,' said Shef Osborn, partner at Light Street Capital" ([ipronics.com](https://ipronics.com/ipronics-raises-125-million-to-scale-programmable-optical-networking-for-ai-data-centers/)).
+**How they analyse a company**, [iPronics raises USD $125 million for AI optical switching](https://datacenter.news/story/ipronics-raises-usd-125-million-for-ai-optical-switching), 2026-09
 
-The firm's business leadership, as listed in its SEC Form D filing, comprises: **George Lynch**, "Chief Operating Officer of Light Street Capital Management, LLC, General Partner"; **Theo J. Robins**, "General Counsel of Light Street Capital Management, LLC, General Partner"; and **Robert M. Wenzell**, "Chief Financial Officer of Light Street Capital Management, LLC, General Partner" ([sec.gov Form D](https://www.sec.gov/Archives/edgar/data/2009519/000093583625000659/xslFormDX01/primary_doc.xml)).
+> We believe iPronics offers the most scalable and cost-effective approach to solid-state optical switching at the interconnect layer, a critical requirement for meeting AI compute demand over the next decade
 
-## Investment style and philosophy
+**The firm**, [iPronics raises USD $125 million for AI optical switching](https://datacenter.news/story/ipronics-raises-usd-125-million-for-ai-optical-switching), 2026-09
 
-Light Street invests across public and private technology, with a thesis-driven, concentrated, long/short approach. Kacher describes the firm in its own letter as "a global investment firm focused on investing in technology businesses across public and private markets," comprised of "seasoned private equity and public markets investors with a deep network of technology executives built over two decades in Silicon Valley" ([lightstreet.com ZEN letter](http://www.lightstreet.com/ZEN/Light_Street_Letter_to_ZEN_BoD.pdf)). Its guiding idea is captured in the website tagline, "Investing in disruptive technology businesses globally" ([lightstreet.com](https://www.lightstreet.com/)).
+> Light Street is excited to co-lead this Series B
 
-The central discipline is to concentrate where technological change is fastest: "So you have to focus in when you're investing and say, where is the change really happening most quickly? Where is it most dramatic?" ([daily.scuttlebutt.co](https://daily.scuttlebutt.co/p/light-street-cio-on-ai-agents-users)). Kacher reasons from winner-take-most market structure in technology: "The number one player is going to get two-thirds of the market. Number two player might get 20%, 25% tops" ([daily.scuttlebutt.co](https://daily.scuttlebutt.co/p/light-street-cio-on-ai-agents-users)). He views the location itself as an edge, explaining that "What I learned at business school was that Silicon Valley was the center of the creation of the internet industry… It seemed crazy to go back to New York" ([finance.yahoo.com](https://finance.yahoo.com/news/light-street-capital-returned-46-212909470.html)). The founding insight was the simultaneous arrival of several platform shifts: "So there was a real emergence of these four powerful things, mobile, social, cloud, and e-commerce" ([daily.scuttlebutt.co](https://daily.scuttlebutt.co/p/light-street-cio-on-ai-agents-users)).
+## Jay Kahn, Partner / senior PM running internet, media & consumer globally (2011–2020); first partner outside the founder; left to found Flight Deck Capital
 
-He remains structurally constructive on technology and, currently, on AI, which he frames as "a multi-decade opportunity" ([finance.yahoo.com](https://finance.yahoo.com/news/light-street-capital-returned-46-212909470.html)). On the software side the firm leans on "a core tenet behind software investing – the structural profitability of high gross margin, recurring software businesses at scale" ([lightstreet.com ZEN letter](http://www.lightstreet.com/ZEN/Light_Street_Letter_to_ZEN_BoD.pdf)).
+**Background**, [2025 Sohn Hong Kong Conference: Tiger Grandcub Jay Kahn On His...](https://hedgefundalpha.com/conferences/2025-sohn-hong-kong-conference-jay-kahn/), 2025-06
 
-## Stock selection process
+> I think the West, just in general, is very entrepreneurial and encourages innovation,
 
-Kacher looks for businesses that are both hard to attack and quick to innovate. Disruption Banking summarises his criteria as companies "that make products that are difficult to compete with or regulate [and] faster to innovate than their competitors" ([disruptionbanking.com](https://www.disruptionbanking.com/2025/05/15/how-light-street-capital-makes-such-good-returns/)). From his Tiger training he carries a hard management-integrity screen: "We looked for people that we thought were of high integrity and if there was any question about the integrity of those CEOs and CFOs, we were out" ([daily.scuttlebutt.co](https://daily.scuttlebutt.co/p/light-street-cio-on-ai-agents-users)).
+**Background**, [2025 Sohn Hong Kong Conference: Tiger Grandcub Jay Kahn On His...](https://hedgefundalpha.com/conferences/2025-sohn-hong-kong-conference-jay-kahn/), 2025-06
 
-Market-share dominance is a core selection metric, especially in semiconductors and AI infrastructure. He points to "NVIDIA's got 80-plus percent market share in the network GPU market," and to manufacturing choke points, noting that "TSMC makes the chips for all three of those companies" and, on why he wants to own the manufacturer, "Those are the hardest chips to make in the world" ([daily.scuttlebutt.co](https://daily.scuttlebutt.co/p/light-street-cio-on-ai-agents-users); [disruptionbanking.com](https://www.disruptionbanking.com/2025/05/15/how-light-street-capital-makes-such-good-returns/)). He tracks demand drivers directly: a key metric in his current AI work is token consumption, where agentic use "leads to users consuming 5X the tokens that you would consume just directing AI as you would a search engine," and he gauges the supply-demand balance bluntly — "today, demand is still running way ahead of supply" ([daily.scuttlebutt.co](https://daily.scuttlebutt.co/p/light-street-cio-on-ai-agents-users)).
+> I always gravitated towards the next new thing in technology, I think, growing up there.
 
-Publicly disclosed theses show the process in action. At the 2018 Sohn Conference he pitched Palo Alto Networks on the shift to recurring revenue — "A key part of the story here is a shift to subscription services" — and framed the urgency as "100 days for criminals to be in your computer network is 100 days too many" ([theglobeandmail.com](https://www.theglobeandmail.com/investing/investment-ideas/article-stock-picks-from-some-top-money-managers-at-the-sohn-conference/); [finance.yahoo.com](https://finance.yahoo.com/news/happened-light-street-glen-kacher-051107869.html)). A 2017 San Francisco Sohn pitch on food delivery turned on pricing power: "These companies as they gain market power and have a high percentage of market share, they're able to raise the commission rates" ([cnbc.com](https://www.cnbc.com/2017/10/04/light-streets-kacher-is-betting-on-food-delivery-service.html)). In 2024 he presented Autodesk at Sohn San Francisco ([hedgefundalpha.com](https://hedgefundalpha.com/sohn-san-francisco-2024-light-street-capital/)).
+**Background**, [2025 Sohn Hong Kong Conference: Tiger Grandcub Jay Kahn On His...](https://hedgefundalpha.com/conferences/2025-sohn-hong-kong-conference-jay-kahn/), 2025-06
 
-## Size
+> We were fortunate to have an Apple II GS at home when I was in grade school,
 
-The most recent Form ADV reports "1,571,270,789" in regulatory assets under management, all discretionary, with an "as of" date of "03/27/2026" ([9at.com, mirroring SEC Form ADV 801-77663](https://9at.com/Adviser/801-77663); SEC firm record [CRD #155215](https://adviserinfo.sec.gov/firm/summary/155215)). An earlier Form ADV filed 27 March 2024 reported the firm "managing discretionary assets totaling $821,203,422" ([insidermonkey.com](https://www.insidermonkey.com/hedge-fund/light+street+capital/552/)). Separately, a firm-provided bio puts total technology assets higher, because it spans the long-only and private vehicles as well as the hedge fund: "Light Street manages $2 billion in global technology assets across a long/short fund, long-only fund and private growth equity investments" ([cnbcevents.com](https://www.cnbcevents.com/speakers/glen-kacher/)). The regulatory figure filed with the SEC is the one to anchor on; the $2 billion press figure is a broader, strategy-wide number.
+**Background**, [2025 Sohn Hong Kong Conference: Tiger Grandcub Jay Kahn On His...](https://hedgefundalpha.com/conferences/2025-sohn-hong-kong-conference-jay-kahn/), 2025-06
 
-## Publicly reported performance
+> Suddenly they started popping up at school too, and students and faculty were captivated by what it could do. I was very young at that point in time but recognized the magic of the product.
 
-Light Street's long/short fund has posted one of the more dramatic arcs among the Tiger funds: a strong early record, a 2020 surge, a severe 2021–2022 drawdown in the tech sell-off, and a sharp AI-driven recovery.
+**Background**, [2025 Sohn Hong Kong Conference: Tiger Grandcub Jay Kahn On His...](https://hedgefundalpha.com/conferences/2025-sohn-hong-kong-conference-jay-kahn/), 2025-06
 
-- Early record: "From 2010 through 2017, Light Street's annualized net returns stood at 19.8%," and "In 2017, the fund delivered returns of 38.6%" ([insidermonkey.com](https://www.insidermonkey.com/blog/light-street-capital-returned-46-in-2023-top-15-picks-1248894/)).
-- 2018: "In 2018, its returns improved to 53% in the first 10 months of the year" ([insidermonkey.com](https://www.insidermonkey.com/blog/light-street-capital-returned-46-in-2023-top-15-picks-1248894/)).
-- 2019: the long-only fund "was up 22.6 percent in 2019" ([institutionalinvestor.com](https://www.institutionalinvestor.com/article/2bsx1tjazzpcl85hejnk0/premium/light-streets-reversal-of-fortune)).
-- 2020: the flagship gained 61.7 percent ([institutionalinvestor.com](https://www.institutionalinvestor.com/article/2bsx7wbw1b8593v2hvdog/premium/light-street-is-up-40-this-year)).
-- 2021–2022: "His hedge fund lost 26% in 2021 and things only got worse in 2022 when the fund lost 54%" ([insidermonkey.com](https://www.insidermonkey.com/blog/light-street-capital-returned-46-in-2023-top-15-picks-1248894/)).
-- 2023: "the fund made a strong comeback in 2023, returning 46%" ([insidermonkey.com](https://www.insidermonkey.com/blog/light-street-capital-returned-46-in-2023-top-15-picks-1248894/)).
-- 2024: "Light Street Capital ended 2024 up 59.4 percent" ([disruptionbanking.com](https://www.disruptionbanking.com/2025/05/15/how-light-street-capital-makes-such-good-returns/)); through the year the long/short fund "surged 54.6 percent in the first half," then "lost about 9 percent during a volatile third quarter" before recovering ([institutionalinvestor.com](https://www.institutionalinvestor.com/article/2dzhsbmykl0roqzpzwphc/hedge-funds/the-tiger-grandcub-headed-by-glen-kacher-maintains-its-status-as-a-top-performer-this-year)).
+> I've had the bug for a long time,
 
-## The founder's story
+**Background**, [2025 Sohn Hong Kong Conference: Tiger Grandcub Jay Kahn On His...](https://hedgefundalpha.com/conferences/2025-sohn-hong-kong-conference-jay-kahn/), 2025-06
 
-Glen Kacher earned a "B.S. in Commerce with Distinction from the University of Virginia's McIntire School of Commerce, 1993" and then "an MBA from Stanford University's Graduate School of Business, 1998" ([cnbcevents.com](https://www.cnbcevents.com/speakers/glen-kacher/)). What drew him to the business was the hunt itself: reading Peter Lynch, "I was just caught by this idea of the search for great companies, great ideas," describing it as "a journey of a detective trying to figure out what would matter in the future" ([daily.scuttlebutt.co](https://daily.scuttlebutt.co/p/light-street-cio-on-ai-agents-users)).
+> I started my professional career investing in this sector in 2006, when I was at Elevation Partners, which was a late-stage growth equity fund. And while I was there, Elevation made investments in companies like Facebook and Yelp, some of the early internet winners.
 
-He went to Tiger Management straight out of college — he "went to work for the billionaire legendary hedge fund manager Robertson's fund after he graduated college with a bachelor's degree in commerce in 1993 and remained there until 1997" — and Julian Robertson became a close mentor, calling him early in the morning during business school ([insidermonkey.com](https://www.insidermonkey.com/blog/light-street-capital-returned-46-in-2023-top-15-picks-1248894/); [daily.scuttlebutt.co](https://daily.scuttlebutt.co/p/light-street-cio-on-ai-agents-users)). After Stanford he spent 1998–2010 as a managing director at Integral Capital Partners, a public-private crossover fund run by Roger McNamee, which steeped him in Silicon Valley's technology ecosystem before he launched Light Street in 2010 ([cnbcevents.com](https://www.cnbcevents.com/speakers/glen-kacher/); [insidermonkey.com](https://www.insidermonkey.com/blog/light-street-capital-returned-46-in-2023-top-15-picks-1248894/)).
+**How they think**, [2025 Sohn Hong Kong Conference: Tiger Grandcub Jay Kahn On His...](https://hedgefundalpha.com/conferences/2025-sohn-hong-kong-conference-jay-kahn/), 2025-06
 
-## Lessons, mistakes and advice to analysts
+> We could see a tripling of e-commerce penetration alone in Japan over the next decade as they start to move through the same trends that we saw here in the United States and China over the last 15, 20 years,
 
-The clearest rule Kacher carries from Tiger is to walk away when management integrity is in doubt: "if there was any question about the integrity of those CEOs and CFOs, we were out" ([daily.scuttlebutt.co](https://daily.scuttlebutt.co/p/light-street-cio-on-ai-agents-users)). From his crossover years he draws a lesson about timing conviction in new technology — being right on direction is not enough if the entry is premature: "It's great to be early, but not too early, right?" ([daily.scuttlebutt.co](https://daily.scuttlebutt.co/p/light-street-cio-on-ai-agents-users)).
+**How they think**, [Sohn Hearts and Minds: The Australian Fund Manager Coverage](https://www.heartsandmindsinvestments.com.au/insights/sohn-hearts-and-minds-australian-fund-manager-coverage)
 
-He is wary of letting consensus narratives override demand data; on the 2025 AI debate he argued the bearish case was wrong on the facts, saying "this doomerism that has grown up around AI, in my mind, is misplaced" because supply still trails demand ([daily.scuttlebutt.co](https://daily.scuttlebutt.co/p/light-street-cio-on-ai-agents-users)). He treats macro and policy as an implementation risk to underwrite rather than ignore; on 2025 trade policy he said "The administration's efforts come from a rational place. The problem is that it's the implementation that has been so off" ([disruptionbanking.com](https://www.disruptionbanking.com/2025/05/15/how-light-street-capital-makes-such-good-returns/)). His encouragement to the next generation of investors is that the barriers to doing real work have fallen: "You have all the tools today to make an impact" ([daily.scuttlebutt.co](https://daily.scuttlebutt.co/p/light-street-cio-on-ai-agents-users)).
+> In terms of software, Japan only has four companies worth more than $5bn in the SAAS space traded on the Nikkei. We think that’s nonsensical and not sustainable. And over the next 10 years, we think there will be multiple multibillion-dollar software companies created in Japan.
 
-## Best primary sources
+**How they think**, [Sohn Hearts and Minds: The Australian Fund Manager Coverage](https://www.heartsandmindsinvestments.com.au/insights/sohn-hearts-and-minds-australian-fund-manager-coverage)
 
-- "MiB: Glen Kacher, CIO of Light Street Capital," Masters in Business (Barry Ritholtz / Bloomberg), September 2026 — the fullest long-form interview on his background and philosophy ([audio](https://ritholtz.com/2026/09/mib-glen-kacher/); [transcript](https://ritholtz.com/2026/09/transcript-glen-kacher/)); a quote-rich summary is at [daily.scuttlebutt.co](https://daily.scuttlebutt.co/p/light-street-cio-on-ai-agents-users).
-- Shomik's Podcast #24, "Glen Kacher (Chief Investment Officer, Light Street Capital) – AI's Potential Impact on Public Software Companies, How to Conduct Rigorous Research, Lessons learned from Julian Robertson" ([shomik.substack.com](https://shomik.substack.com/p/24-glen-kacher-chief-investment-officer)).
-- CNBC full interviews: Dec 28 2023 ([cnbc.com](https://www.cnbc.com/video/2023/12/28/watch-cnbcs-full-interview-with-light-street-capitals-glen-kacher.html)); Mar 13 2023 on SVB and the Fed ([cnbc.com](https://www.cnbc.com/video/2023/03/13/pro-watch-cnbcs-full-interview-with-glen-kacher-founder-and-cio-of-light-street-capital.html)); "Nvidia looks really tasty," May 22 2024 ([cnbc.com](https://www.cnbc.com/video/2024/05/22/light-streets-glen-kacher-nvidia-looks-really-tasty.html)); "AI trade is absolutely still intact," Nov 10 2025 ([cnbc.com](https://www.cnbc.com/video/2025/11/10/ai-trade-is-absolutely-still-intact-says-light-streets-glen-kacher.html)); Apr 29 2019 ([cnbc.com](https://www.cnbc.com/video/2019/04/29/watch-cnbcs-full-interview-with-light-streets-glen-kacher.html)).
-- Bloomberg Markets, "'Tiger Cub' Kacher Talks Retail, Tech Investing," Apr 18 2017 ([bloomberg.com](https://www.bloomberg.com/news/videos/2017-04-18/-tiger-cub-kacher-talks-retail-tech-investing-video)).
-- Sohn conference write-ups: Sohn San Francisco 2024, Autodesk ([hedgefundalpha.com](https://hedgefundalpha.com/sohn-san-francisco-2024-light-street-capital/)); 2018 Sohn, Palo Alto Networks ([cnbc.com](https://www.cnbc.com/video/2018/04/23/light-streets-glen-kacher-on-his-best-idea-at-sohn.html)).
-- Firm letter to the ZEN board, on Light Street's software-investing thesis ([lightstreet.com](http://www.lightstreet.com/ZEN/Light_Street_Letter_to_ZEN_BoD.pdf)).
-- SEC Form ADV / IAPD firm record, CRD #155215 ([adviserinfo.sec.gov](https://adviserinfo.sec.gov/firm/summary/155215); [ADV PDF](https://reports.adviserinfo.sec.gov/reports/ADV/155215/PDF/155215.pdf)).
+> This company Bengo4 is attacking this market aggressively and is a breakaway leader. The document signature market is not one where 10 to 15 players end up succeeding, it is winner take most.
 
-## Open questions
+**How they analyse a company**, [2025 Sohn Hong Kong Conference: Tiger Grandcub Jay Kahn On His...](https://hedgefundalpha.com/conferences/2025-sohn-hong-kong-conference-jay-kahn/), 2025-06
 
-- A "Jay Kahn, Partner" and the Slack thesis attributed to him ("Slack is one of the few enterprise tools we have seen in the past 10 years that crosses the chasm between enterprise software and social networking") were cited to a Yahoo Finance article that is about Kacher's Palo Alto Networks pitch and does not mention Jay Kahn or Slack; neither the partner designation nor the quote could be confirmed and both were removed.
-- The firm launched "Light Street Photon," described by Institutional Investor as "the Tiger Cub's first fund dedicated to long-short investing in public companies in the technology hardware sector — semiconductors and electric vehicles, among others," reflecting an "arms dealers of technology hardware" AI-infrastructure thesis; the article body is paywalled and the quotes could not be confirmed against the full page ([institutionalinvestor.com](https://www.institutionalinvestor.com/article/2ct9kn7t2dxg3r1ctfthc/premium/light-street-launches-new-fund-in-bet-on-ai-infrastructure)).
-- Kacher's birth year and place (reported as 1971, northern Virginia) could not be confirmed against a primary source.
-- Named investment analysts below partner level are reported in commercial databases but could not be confirmed from the firm's own materials or SEC filings, and lightstreet.com publishes no team page.
-- The Masters in Business audio and transcript pages return access errors to automated fetching; the interview content here is drawn from a secondary summary that reproduces the quotes verbatim.
+> We were really early to China,
+
+**How they analyse a company**, [2025 Sohn Hong Kong Conference: Tiger Grandcub Jay Kahn On His...](https://hedgefundalpha.com/conferences/2025-sohn-hong-kong-conference-jay-kahn/), 2025-06
+
+> We set up an office in Beijing in 2011, and then I pushed us into Japan and South Korea, Southeast Asia and eventually Latin America. I invested both on the public and private side. There on the private side, I led growth investments into companies like Uber, Spotify, Pinterest, Slack, Toast, Unity [and] SmartHR in Japan.
+
+**How they analyse a company**, [2025 Sohn Hong Kong Conference: Tiger Grandcub Jay Kahn On His...](https://hedgefundalpha.com/conferences/2025-sohn-hong-kong-conference-jay-kahn/), 2025-06
+
+> It's not an accident that so we've done eight privates roughly since launch, and it's not an accident that about half of those are in the roads-less-traveled regions we're focused on in Japan and Latin America,
+
+**How they analyse a company**, [Sohn Hearts and Minds: The Australian Fund Manager Coverage](https://www.heartsandmindsinvestments.com.au/insights/sohn-hearts-and-minds-australian-fund-manager-coverage)
+
+> Bengo4 operates in a market where over the last decade it was illegal to use electronic signatures to certify a legal document, a mortgage document or bank document.
+
+**How they analyse a company**, [Sohn Hearts and Minds: The Australian Fund Manager Coverage](https://www.heartsandmindsinvestments.com.au/insights/sohn-hearts-and-minds-australian-fund-manager-coverage)
+
+> When COVID hit over the last year and a half, the Hanko stamp (traditionally used) was tremendously inefficient and a bottleneck to getting business done in Japan.
+
+**How they analyse a company**, [Sohn Hearts and Minds: The Australian Fund Manager Coverage](https://www.heartsandmindsinvestments.com.au/insights/sohn-hearts-and-minds-australian-fund-manager-coverage)
+
+> We are very much in the early stages of the J curve penetration in terms of the rapid adoption of the new signature in Japan over time.
+
+**How they analyse a company**, [Sohn Hearts and Minds: The Australian Fund Manager Coverage](https://www.heartsandmindsinvestments.com.au/insights/sohn-hearts-and-minds-australian-fund-manager-coverage)
+
+> As a result, we think that Bengo4 has the potential to be a multi bagger from here.
+
+**People and books**, [2025 Sohn Hong Kong Conference: Tiger Grandcub Jay Kahn On His...](https://hedgefundalpha.com/conferences/2025-sohn-hong-kong-conference-jay-kahn/), 2025-06
+
+> He used to come home at night, and he didn't want to talk about what he was doing to people's hearts in the operating room,
+
+**People and books**, [2025 Sohn Hong Kong Conference: Tiger Grandcub Jay Kahn On His...](https://hedgefundalpha.com/conferences/2025-sohn-hong-kong-conference-jay-kahn/), 2025-06
+
+> He wanted to talk about the medical devices, the biopharmaceuticals, etc., that he was seeing emerge in the ER and the OR and how he was investing around those. And so he taught me very much from an early age to identify big product cycles and product trends and focus on companies that are solving real and big problems. And ultimately, if they're delighting the consumer, delighting the enterprise, they'll make a lot of money over time.
+
+**The firm**, [2025 Sohn Hong Kong Conference: Tiger Grandcub Jay Kahn On His...](https://hedgefundalpha.com/conferences/2025-sohn-hong-kong-conference-jay-kahn/), 2025-06
+
+> I think one of the things that's pretty differentiated about us versus other Tiger funds is about half of our exposure is overseas, and this exposure is concentrated in Japan and Latin America, along with China,
+
+**The firm**, [2025 Sohn Hong Kong Conference: Tiger Grandcub Jay Kahn On His...](https://hedgefundalpha.com/conferences/2025-sohn-hong-kong-conference-jay-kahn/), 2025-06
+
+> And about 20% or 25% is in Japan. 15% is in Latin America, and 20 to 25% is in China [and] Hong Kong.
+
+## Facts
+
+- Light Street Capital is a Tiger cub. ([2025 Sohn Hong Kong Conference: Tiger Grandcub Jay Kahn On His...](https://hedgefundalpha.com/conferences/2025-sohn-hong-kong-conference-jay-kahn/), 2025-06)
+- Flight Deck Capital is a Tiger grandcub. ([2025 Sohn Hong Kong Conference: Tiger Grandcub Jay Kahn On His...](https://hedgefundalpha.com/conferences/2025-sohn-hong-kong-conference-jay-kahn/), 2025-06)
+- Kacher previously worked at Tiger Management as a consultant. ([What Happened With Light Street's Glen Kacher's Best Idea at 2018...](https://finance.yahoo.com/news/happened-light-street-glen-kacher-051107869.html), 2018)
+- Glen Kacher is a Tiger Cub, a former Tiger Management employee who founded his own hedge fund. ([List of Tiger Cubs (finance) — Light Street Capital / Glen Kacher...](https://en.wikipedia.org/wiki/List_of_Tiger_Cubs_(finance)))
+- Gaurav Gupta is a Partner at Light Street Capital. ([Light Street Capital's Gaurav Gupta On Why He's Bullish On...](https://coralcap.co/2021/11/light-street-capitals-gaurav-gupta-on-why-hes-bullish-on-startups-in-japan/?lang=en), 2021-11)
+- Kahn was the first partner at Light Street outside of founder Glen Kacher. ([2025 Sohn Hong Kong Conference: Tiger Grandcub Jay Kahn On His...](https://hedgefundalpha.com/conferences/2025-sohn-hong-kong-conference-jay-kahn/), 2025-06)
+- Kacher participated in the Sohn conferences every year and supported the organization. ([2025 Sohn Hong Kong Conference: Tiger Grandcub Jay Kahn On His...](https://hedgefundalpha.com/conferences/2025-sohn-hong-kong-conference-jay-kahn/), 2025-06)
+- Kahn was a partner at Light Street Capital before founding Flight Deck. ([2025 Sohn Hong Kong Conference: Tiger Grandcub Jay Kahn On His...](https://hedgefundalpha.com/conferences/2025-sohn-hong-kong-conference-jay-kahn/), 2025-06)
+- At Light Street, Kahn ran internet, media and consumer strategies globally. ([2025 Sohn Hong Kong Conference: Tiger Grandcub Jay Kahn On His...](https://hedgefundalpha.com/conferences/2025-sohn-hong-kong-conference-jay-kahn/), 2025-06)
+- Kahn founded Flight Deck and started investing there in May 2021. ([2025 Sohn Hong Kong Conference: Tiger Grandcub Jay Kahn On His...](https://hedgefundalpha.com/conferences/2025-sohn-hong-kong-conference-jay-kahn/), 2025-06)
+- Kahn grew up in Scottsdale, Arizona. ([2025 Sohn Hong Kong Conference: Tiger Grandcub Jay Kahn On His...](https://hedgefundalpha.com/conferences/2025-sohn-hong-kong-conference-jay-kahn/), 2025-06)
+- Kahn has invested in technology since age 11 and ran his own portfolio by 15. ([2025 Sohn Hong Kong Conference: Tiger Grandcub Jay Kahn On His...](https://hedgefundalpha.com/conferences/2025-sohn-hong-kong-conference-jay-kahn/), 2025-06)
+- One of the earliest stocks Kahn bought was Apple, in the 1990s. ([2025 Sohn Hong Kong Conference: Tiger Grandcub Jay Kahn On His...](https://hedgefundalpha.com/conferences/2025-sohn-hong-kong-conference-jay-kahn/), 2025-06)
+- Kahn returned to business school at Wharton between 2008 and 2010. ([2025 Sohn Hong Kong Conference: Tiger Grandcub Jay Kahn On His...](https://hedgefundalpha.com/conferences/2025-sohn-hong-kong-conference-jay-kahn/), 2025-06)
+- Kahn decided to break off and start his own firm after about 10 years. ([2025 Sohn Hong Kong Conference: Tiger Grandcub Jay Kahn On His...](https://hedgefundalpha.com/conferences/2025-sohn-hong-kong-conference-jay-kahn/), 2025-06)
+- Glen T. Kacher is Founder and CIO of Light Street. ([Light Street Capital Letter to the Zendesk Board of Directors...](http://www.lightstreet.com/ZEN/Light_Street_Letter_to_ZEN_BoD.pdf), 2022-08-28)
+- Glen Kacher is associated with Light Street Capital. ([Notes From Sohn San Francisco Investment Conference 2017: Kacher...](https://www.marketfolly.com/2017/10/sohn-san-francisco-investment.html), 2017-10)
+- Before Tiger, Kacher was a managing director at Integral Capital Partners managing technology-sector investments. ([What Happened With Light Street's Glen Kacher's Best Idea at 2018...](https://finance.yahoo.com/news/happened-light-street-glen-kacher-051107869.html), 2018)
+- Kacher earned a B.S. in Commerce with Distinction from the University of Virginia's McIntire School of Commerce. ([What Happened With Light Street's Glen Kacher's Best Idea at 2018...](https://finance.yahoo.com/news/happened-light-street-glen-kacher-051107869.html), 2018)
+- Kacher earned an M.B.A. from Stanford University's Graduate School of Business. ([What Happened With Light Street's Glen Kacher's Best Idea at 2018...](https://finance.yahoo.com/news/happened-light-street-glen-kacher-051107869.html), 2018)
+- Shef Osborn is a partner at Light Street Capital. ([Ayar Labs raises $155m Series D led by Advent Global Opportunities...](https://www.semiconductor-today.com/news_items/2024/dec/ayar-labs-121224.shtml), 2024-12-12)
+- Kevin Sullivan is a Partner at Light Street Capital. ([Lumin Digital Secures $160 Million in Growth Funding (Light Street...](https://www.prnewswire.com/news-releases/lumin-digital-secures-160-million-in-growth-funding-302319146.html), 2024-12)
+- Gaurav Gupta founded Floating Capital, a Light Street Capital spin-off, active since 2022. ([List of Tiger Cubs (finance) — Light Street Capital / Glen Kacher...](https://en.wikipedia.org/wiki/List_of_Tiger_Cubs_(finance)))
+- Jay Kahn is Managing Partner of Flight Deck Capital. ([2025 Sohn Hong Kong Conference 100 Page PDF Report](https://hedgefundalpha.com/conferences/2025-sohn-hong-kong-pitches-summary/), 2025-06)
+- Jay Kahn launched Flight Deck Capital in May. ([Sohn Hearts and Minds: The Australian Fund Manager Coverage](https://www.heartsandmindsinvestments.com.au/insights/sohn-hearts-and-minds-australian-fund-manager-coverage))
+- Shef Osborn is a Partner at Light Street Capital. ([iPronics raises USD $125 million for AI optical switching](https://datacenter.news/story/ipronics-raises-usd-125-million-for-ai-optical-switching), 2026-09)
+- Kevin Sullivan is a partner at Light Street Capital. ([Lumin Secures $160MM in Growth Funding from Light Street, NewView...](https://www.abfjournal.com/lumin-secures-160mm-in-growth-funding-from-light-street-newview-and-partners-group/), 2024-12)
+- Kahn's father is an avid investor and a doctor. ([2025 Sohn Hong Kong Conference: Tiger Grandcub Jay Kahn On His...](https://hedgefundalpha.com/conferences/2025-sohn-hong-kong-conference-jay-kahn/), 2025-06)
+- Light Street Capital has been investing in Japanese tech companies since 2011. ([Light Street Capital's Gaurav Gupta On Why He's Bullish On...](https://coralcap.co/2021/11/light-street-capitals-gaurav-gupta-on-why-hes-bullish-on-startups-in-japan/?lang=en), 2021-11)
+- Light Street's track record includes public investments in Start Today (ZOZO), MonotaRO, BASE, and Freee, and a private investment in SmartHR's Series D. ([Light Street Capital's Gaurav Gupta On Why He's Bullish On...](https://coralcap.co/2021/11/light-street-capitals-gaurav-gupta-on-why-hes-bullish-on-startups-in-japan/?lang=en), 2021-11)
+- Light Street was the first Tiger cub on the West Coast focused on technology, media and telecommunications. ([2025 Sohn Hong Kong Conference: Tiger Grandcub Jay Kahn On His...](https://hedgefundalpha.com/conferences/2025-sohn-hong-kong-conference-jay-kahn/), 2025-06)
+- Glen Kacher is the founder of Light Street. ([2025 Sohn Hong Kong Conference: Tiger Grandcub Jay Kahn On His...](https://hedgefundalpha.com/conferences/2025-sohn-hong-kong-conference-jay-kahn/), 2025-06)
+- Kacher started Light Street in San Francisco in 2010. ([2025 Sohn Hong Kong Conference: Tiger Grandcub Jay Kahn On His...](https://hedgefundalpha.com/conferences/2025-sohn-hong-kong-conference-jay-kahn/), 2025-06)
+- Light Street is a global technology-focused investment firm active in public and private markets. ([Light Street Capital Letter to the Zendesk Board of Directors...](http://www.lightstreet.com/ZEN/Light_Street_Letter_to_ZEN_BoD.pdf), 2022-08-28)
+- The firm's investors have built a technology-executive network over two decades in Silicon Valley. ([Light Street Capital Letter to the Zendesk Board of Directors...](http://www.lightstreet.com/ZEN/Light_Street_Letter_to_ZEN_BoD.pdf), 2022-08-28)
+- Light Street owned more than 2% of Zendesk, among its ten largest shareholders. ([Light Street Capital Letter to the Zendesk Board of Directors...](http://www.lightstreet.com/ZEN/Light_Street_Letter_to_ZEN_BoD.pdf), 2022-08-28)
+- Light Street Capital Management is based in Palo Alto, California. ([What Happened With Light Street's Glen Kacher's Best Idea at 2018...](https://finance.yahoo.com/news/happened-light-street-glen-kacher-051107869.html), 2018)
+- Glen Kacher launched the firm nine years ago. ([What Happened With Light Street's Glen Kacher's Best Idea at 2018...](https://finance.yahoo.com/news/happened-light-street-glen-kacher-051107869.html), 2018)
+- Light Street mainly focuses on tech and media public companies. ([What Happened With Light Street's Glen Kacher's Best Idea at 2018...](https://finance.yahoo.com/news/happened-light-street-glen-kacher-051107869.html), 2018)
+- From its 2010 inception through December 2017, Light Street posted annualized net returns of 19.8%. ([What Happened With Light Street's Glen Kacher's Best Idea at 2018...](https://finance.yahoo.com/news/happened-light-street-glen-kacher-051107869.html), 2018)
+- In 2017 the fund gained 38.6%, mostly from short picks. ([What Happened With Light Street's Glen Kacher's Best Idea at 2018...](https://finance.yahoo.com/news/happened-light-street-glen-kacher-051107869.html), 2018)
+- In 2018 through October the fund gained 53%. ([What Happened With Light Street's Glen Kacher's Best Idea at 2018...](https://finance.yahoo.com/news/happened-light-street-glen-kacher-051107869.html), 2018)
+- The Light Street Mercury Master fund lost 9.2% in October 2018. ([What Happened With Light Street's Glen Kacher's Best Idea at 2018...](https://finance.yahoo.com/news/happened-light-street-glen-kacher-051107869.html), 2018)
+- Light Street managed around $1.1 billion in assets in October 2017. ([What Happened With Light Street's Glen Kacher's Best Idea at 2018...](https://finance.yahoo.com/news/happened-light-street-glen-kacher-051107869.html), 2018)
+- Light Street Capital led Lumin Digital's over $160M growth equity financing. ([Lumin Digital Secures $160 Million in Growth Funding (Light Street...](https://www.prnewswire.com/news-releases/lumin-digital-secures-160-million-in-growth-funding-302319146.html), 2024-12)
+- Light Street Capital is a global investment firm focused on identifying and investing in disruptive technology businesses across public and private markets. ([Lumin Digital Secures $160 Million in Growth Funding (Light Street...](https://www.prnewswire.com/news-releases/lumin-digital-secures-160-million-in-growth-funding-302319146.html), 2024-12)
+- Light Street Capital is headquartered in Palo Alto. ([Lumin Digital Secures $160 Million in Growth Funding (Light Street...](https://www.prnewswire.com/news-releases/lumin-digital-secures-160-million-in-growth-funding-302319146.html), 2024-12)
+- Light Street manages capital across several public fund strategies in addition to a concentrated dedicated private growth investing business. ([Lumin Digital Secures $160 Million in Growth Funding (Light Street...](https://www.prnewswire.com/news-releases/lumin-digital-secures-160-million-in-growth-funding-302319146.html), 2024-12)
+- Light Street's private investments include Chime, Gitlab, Pinterest, Scale AI, Slack, SmartHR, Toast, Uber and Unity. ([Lumin Digital Secures $160 Million in Growth Funding (Light Street...](https://www.prnewswire.com/news-releases/lumin-digital-secures-160-million-in-growth-funding-302319146.html), 2024-12)
+- Light Street Capital was founded by Glen Kacher and has been active since 2010. ([List of Tiger Cubs (finance) — Light Street Capital / Glen Kacher...](https://en.wikipedia.org/wiki/List_of_Tiger_Cubs_(finance)))
+- Light Street Capital co-led iPronics' USD $125 million Series B funding round. ([iPronics raises USD $125 million for AI optical switching](https://datacenter.news/story/ipronics-raises-usd-125-million-for-ai-optical-switching), 2026-09)
+- Light Street Capital is adding board representation at iPronics through Geoffrey Tate, an adviser to the firm. ([iPronics raises USD $125 million for AI optical switching](https://datacenter.news/story/ipronics-raises-usd-125-million-for-ai-optical-switching), 2026-09)
+- Light Street Capital co-led a growth equity round of over $160 million in Lumin Digital. ([Lumin Secures $160MM in Growth Funding from Light Street, NewView...](https://www.abfjournal.com/lumin-secures-160mm-in-growth-funding-from-light-street-newview-and-partners-group/), 2024-12)
+
+## Sources
+
+1. [Light Street Capital's Gaurav Gupta On Why He's Bullish On...](https://coralcap.co/2021/11/light-street-capitals-gaurav-gupta-on-why-hes-bullish-on-startups-in-japan/?lang=en), interview, 2021-11
+2. [2025 Sohn Hong Kong Conference: Tiger Grandcub Jay Kahn On His...](https://hedgefundalpha.com/conferences/2025-sohn-hong-kong-conference-jay-kahn/), interview, 2025-06
+3. [Light Street Capital Letter to the Zendesk Board of Directors...](http://www.lightstreet.com/ZEN/Light_Street_Letter_to_ZEN_BoD.pdf), letter, 2022-08-28
+4. [Sohn San Francisco Notes 2019: Kacher, Yusko, Kawaja & More](https://www.marketfolly.com/2019/10/sohn-san-francisco-notes-2019-kacher.html), article, 2019-10
+5. [Notes From Sohn San Francisco Investment Conference 2017: Kacher...](https://www.marketfolly.com/2017/10/sohn-san-francisco-investment.html), article, 2017-10
+6. [What Happened With Light Street's Glen Kacher's Best Idea at 2018...](https://finance.yahoo.com/news/happened-light-street-glen-kacher-051107869.html), article, 2018
+7. [Ayar Labs raises $155m Series D led by Advent Global Opportunities...](https://www.semiconductor-today.com/news_items/2024/dec/ayar-labs-121224.shtml), article, 2024-12-12
+8. [Lumin Digital Secures $160 Million in Growth Funding (Light Street...](https://www.prnewswire.com/news-releases/lumin-digital-secures-160-million-in-growth-funding-302319146.html), article, 2024-12
+9. [List of Tiger Cubs (finance) — Light Street Capital / Glen Kacher...](https://en.wikipedia.org/wiki/List_of_Tiger_Cubs_(finance)), article, unknown
+10. [Tiger Management — Julian Robertson and the Tiger Cub network](https://en.wikipedia.org/wiki/Tiger_Management), article, unknown
+11. [2025 Sohn Hong Kong Conference 100 Page PDF Report](https://hedgefundalpha.com/conferences/2025-sohn-hong-kong-pitches-summary/), talk, 2025-06
+12. [Sohn Hearts and Minds: The Australian Fund Manager Coverage](https://www.heartsandmindsinvestments.com.au/insights/sohn-hearts-and-minds-australian-fund-manager-coverage), article, unknown
+13. [iPronics raises USD $125 million for AI optical switching](https://datacenter.news/story/ipronics-raises-usd-125-million-for-ai-optical-switching), article, 2026-09
+14. [Lumin Secures $160MM in Growth Funding from Light Street, NewView...](https://www.abfjournal.com/lumin-secures-160mm-in-growth-funding-from-light-street-newview-and-partners-group/), article, 2024-12
