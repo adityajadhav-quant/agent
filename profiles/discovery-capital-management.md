@@ -1,115 +1,314 @@
-# Discovery Capital Management
+# Discovery Capital Management: quotes and facts
 
-Discovery Capital Management, LLC is a global macro and long/short hedge fund founded in 1999 by Robert ("Rob") Citrone, a protégé of Julian Robertson's Tiger Management. It is based at 20 Marshall Street, Suite 310, South Norwalk, Connecticut, and specializes in cross-asset investing with a long-standing emerging-markets focus. The firm's own site describes it as "a $3.5 billion global macro hedge fund founded in 1999 by Rob Citrone, specializing in emerging markets, currencies, fixed income, and global macro investment strategies" and uses the tagline "Turning global macro shifts into investment opportunity, since 1999" (https://discoverycapitalmanagement.com/). Its stated specialty is "cross-asset class investing, long and short, in global financial markets, including emerging markets" (https://milkeninstitute.org/events/global-investors-symposium-mexico-city-2024/speakers/rob-citrone).
+## Robert Citrone, Founder, CEO, Chief Investment Officer and Portfolio Manager (since 1999)
 
-## Founders and prior firms
+**Tiger years**, [A World of Opportunity: Rob Citrone's Best Ideas — Goldman Sachs...](https://www.goldmansachs.com/pdfs/insights/goldman-sachs-exchanges/a-world-of-opportunity-rob-citrones-best-ideas/transcript.pdf), 2025-05
 
-Discovery was co-founded by Robert Citrone and Harry F. Krensky in 1999. Citrone started the firm with a small base of capital: "before co-founding his firm with $4 million of his own money and just $1 million of outside money" (https://www.institutionalinvestor.com/article/2drq6xm0vga6hahnkju9s/hedge-funds/discoverys-robert-citrone-turns-25-as-one-of-the-top-hedge-funds). Wikipedia records the same year: "In 1999, Citrone co-founded Discovery Capital Management" (https://en.wikipedia.org/wiki/Robert_Citrone).
+> I think it's critically important, and, you know, I think it's a lost art. Not many funds are doing it anymore. You know, I learned it from some of the best, from Julian and from George. Particularly Julian and what we did with neutral stocks and when I was at Tiger for over five years.
 
-The firm sits squarely in the Tiger lineage. Institutional Investor notes that "Discovery is now one of the older hedge fund firms — and Tiger Cubs — dating back to 1999," adding that "After a stint at Fidelity Investments, Citrone spent four years at Tiger Management before co-founding his firm" (https://www.institutionalinvestor.com/article/2drq6xm0vga6hahnkju9s/hedge-funds/discoverys-robert-citrone-turns-25-as-one-of-the-top-hedge-funds).
+**Background**, [A World of Opportunity: Rob Citrone's Best Ideas — Goldman Sachs...](https://www.goldmansachs.com/pdfs/insights/goldman-sachs-exchanges/a-world-of-opportunity-rob-citrones-best-ideas/transcript.pdf), 2025-05
 
-Citrone's career path ran through First Boston, Fidelity, and Tiger before Discovery. Per Wikipedia: "After a short stint in the fixed income trading group at First Boston, Citrone enrolled in the MBA program"; "In 1990, Citrone was hired as a corporate-bond analyst at Fidelity Investments," where he "ran the Emerging Market Fixed Income and Currency Group, which he grew to over $7 billion in assets under management"; and "He resigned from Fidelity in 1995 and joined Tiger Management," where "Citrone worked as a managing director and led global emerging market investments" (https://en.wikipedia.org/wiki/Robert_Citrone). His firm-provided Milken bio confirms he "joined Tiger Management in 1995 as a managing director to head global emerging market investments" (https://milkeninstitute.org/events/global-investors-symposium-mexico-city-2024/speakers/rob-citrone).
+> You know, I think number one is you've got to love it. And I love it. And I feel like I have a front row seat to the world. I got to work with some great organizations from Fidelity and Tiger and what we've done at Discovery. And so I'm really involved in the investments we do.
 
-Co-founder Harry F. Krensky is described as "Co-Founder and Principal of Discovery Capital Management LLC" and "Co-manager of the Discovery Global Opportunity Fund, an emerging markets hedge fund" (https://www.twst.com/interview/harry-f-krensky-discovery-capital-management). He has since built his own firm, Discovery Americas, where he is "a Managing Partner and Founder of Discovery Americas" and "a Founder and Managing Partner of emerging market hedge fund managers Discovery Capital Management and Atlas Capital Management" (https://www.discoveryamericas.com/people).
+**Background**, [Rob Citrone — Discovery: Macro Stock-Picker Giant (The Hedge Fund...](https://thehedgefundjournal.com/50-giants/rob-citrone-discovery-macro-stock-picker-giant/)
 
-## Investment leadership
+> My grandfather got black lung coal mining when I was two, but eked out a living baking Italian bread. I was the oldest of six and slept in a drawer because my family could not afford a crib,
 
-### Robert Citrone — Founder, Principal, and Portfolio Manager
-Citrone is the firm's identified investment lead. The firm titles him "Founder, Principal and Portfolio Manager, Discovery Capital Management" (https://discoverycapitalmanagement.com/) and the Milken bio lists "Founder and Portfolio Manager, Discovery Capital Management, LLC" (https://milkeninstitute.org/events/global-investors-symposium-mexico-city-2024/speakers/rob-citrone). He is also "the largest investor in his fund" (https://discoverycapitalmanagement.com/). His career and investing views are detailed in the sections below.
+**How they think**, [A World of Opportunity: Rob Citrone's Best Ideas — Goldman Sachs...](https://www.goldmansachs.com/pdfs/insights/goldman-sachs-exchanges/a-world-of-opportunity-rob-citrones-best-ideas/transcript.pdf), 2025-05
 
-Citrone is the sole publicly identified portfolio-level decision-maker at the firm. The firm does not publish a team roster or name any co-CIO, deputy, or portfolio manager alongside him; its site refers only to "30+ Team Members" (https://discoverycapitalmanagement.com/), and the working structure is described as "Rob and his team look at volatility, efficiency of the markets, and diversification as it relates to regional asset classes" (https://www.vidrio.com/blog/thematic-investors-a-front-row-macro-investing-seat-with-rob-citrone).
+> I think it's been a huge advantage for us. I don't think many people do it. Certainly not many people do it very well. We've been doing it for 26 years at Discovery. But I really learned a lot from Julian Robertson and George Soros and having worked closely with each of those gentlemen who, you know, are some of the best, legendary investors we've ever seen.
 
-### Operations leadership
-- President: Stephanie N. Ercegovic — "Stephanie N. Ercegovic is President at Discovery Capital Management Ll and has been affiliated with Discovery Capital Management Ll since January-2013" (http://www.symmetric.io/hedge-fund-employee/STEPHANIE-(-ERCEGOVIC-36F0).
-- Chief Operating Officer: Michael A. Gismondi — "Chief Operating Officer at Discovery Capital Management Ll," "affiliated with Discovery Capital Management Ll since January-2013" (https://www.symmetric.io/hedge-fund-employee/MICHAEL-A-GISMONDI-36F0).
-- General Counsel: Adam N. Schreck — "Adam Schreck | General Counsel | Discovery Capital Management"; "When Schreck started at Discovery in 2011, he built both the legal and compliance functions from scratch," and "it helped that Rob Citrone, who founded Discovery in 1999, was also heavily involved in the project" (https://www.vanguardlawmag.com/case-studies/adam-schreck-discovery-capital-management/).
+**How they think**, [A World of Opportunity: Rob Citrone's Best Ideas — Goldman Sachs...](https://www.goldmansachs.com/pdfs/insights/goldman-sachs-exchanges/a-world-of-opportunity-rob-citrones-best-ideas/transcript.pdf), 2025-05
 
-### Discovery alumni who launched their own funds
-Wikipedia's Tiger Cubs list attributes three second-generation funds to Discovery: "Monolit Capital Management | Vadim Kovshov | Active | 2015–Present | Discovery"; "Sanoor Capital Management | Jasjit Rekhi | Active | 2015–Present | Discovery"; and "Scoperta Capital Management | Gail Gonul Bicici | Active | 2014–Present | Discovery" (https://en.wikipedia.org/wiki/List_of_Tiger_Cubs_(finance)).
+> Yeah. Well, I actually think markets in the last five or ten years are getting less efficient.
 
-## Investment style and philosophy
+**How they think**, [A World of Opportunity: Rob Citrone's Best Ideas — Goldman Sachs...](https://www.goldmansachs.com/pdfs/insights/goldman-sachs-exchanges/a-world-of-opportunity-rob-citrones-best-ideas/transcript.pdf), 2025-05
 
-Citrone pairs a top-down macro read with bottom-up security work. In a Goldman Sachs Exchanges conversation (reproduced at https://www.itiger.com/news/2537138494), he describes a "top down, bottom up approach" examining macro conditions alongside individual asset drivers and remarks, "Not many people do that very well." He also argues the opportunity set has widened because "I actually think that markets in the last 5 or 10 years are getting less efficient" and "They just don't discount things ahead of time as much as they used to."
+> A lot less efficient. And they just don't discount things ahead of time as much as they used to in the past. And that actually makes timing difficult. But what we're seeing is, with more retail money involved and more just what I would call machine money, they don't anticipate much. They react to headlines. They react to news. And so we see much bigger reactions to news, and the discounting isn't as early.
 
-His research philosophy is explicitly human- and network-driven rather than model-driven. In Institutional Investor's 25th-anniversary profile he says: "Only so much can come from data analysis, and I've rarely seen the critical differentiators of trades or identifying new themes come from a spreadsheet"; "Experience, intuition, and common sense will always trump the models when volatility inevitably strikes"; "first-person diligence is critical and becoming even rarer in today's investment world"; and "I know my contacts and trust their judgment and expertise; they are a critical source of 'good' information in my research process" (https://www.institutionalinvestor.com/article/2drq6xm0vga6hahnkju9s/hedge-funds/discoverys-robert-citrone-turns-25-as-one-of-the-top-hedge-funds).
+**How they think**, [A World of Opportunity: Rob Citrone's Best Ideas — Goldman Sachs...](https://www.goldmansachs.com/pdfs/insights/goldman-sachs-exchanges/a-world-of-opportunity-rob-citrones-best-ideas/transcript.pdf), 2025-05
 
-The firm frames itself as "a pure, old-school macro investor whose singular objective is generating exceptional returns, uncorrelated to the broader markets," investing "across equities, fixed income, currencies, and rates with a focus on emerging markets," and it stresses "the importance of short positions in risk management" (https://discoverycapitalmanagement.com/). Shorting is central to how Citrone thinks about returns; he calls going short "a lost art and not many funds are doing it anymore" (https://www.itiger.com/news/2537138494), a discipline he traces to Robertson (see Lessons section).
+> And I would say we've been investing the last few years with confidence and not scared. And I see a lot of investors investing scared because they don't know what's going to happen.
 
-A podcast write-up summarizes his process as blending "political analysis, policy insight, and fundamental research across equities, currencies, rates, and credit," and in emerging markets he weighs "whether leaders in those markets can actually implement the policies underpinning your investment thesis," noting that "favorable economics won't always save the day if the politics turn south" (https://www.vidrio.com/blog/thematic-investors-a-front-row-macro-investing-seat-with-rob-citrone).
+**How they think**, [A World of Opportunity: Rob Citrone's Best Ideas — Goldman Sachs...](https://www.goldmansachs.com/pdfs/insights/goldman-sachs-exchanges/a-world-of-opportunity-rob-citrones-best-ideas/transcript.pdf), 2025-05
 
-## Stock and trade selection
+> I think the greatest strength is I'm able to connect so many dots around the world and put them together into what actually will happen out of that. And have done this and can do it quickly and decisive. You got to be decisive in this business. I'm decisive.
 
-Citrone leans heavily on first-person, on-the-ground diligence and a proprietary contact network over sell-side or purely quantitative inputs. He has said, "The input I get from traveling to a country, having a meal with local contacts, or walking the streets [has] never once been replicated by an electronic device" (https://www.institutionalinvestor.com/article/2drq6xm0vga6hahnkju9s/hedge-funds/discoverys-robert-citrone-turns-25-as-one-of-the-top-hedge-funds). On valuation discipline in equities he is blunt: "Technology is still a fantastic area to invest in going forward, but I still think that the multiples are too high for most companies. Anytime a company's still being priced to sales, or they're talking about the TAM, I want nothing to do with that company" (https://www.insidermonkey.com/blog/rob-citrone-podcast-and-stock-picks-1166405/).
+**How they think**, [Rob Citrone — Discovery: Macro Stock-Picker Giant (The Hedge Fund...](https://thehedgefundjournal.com/50-giants/rob-citrone-discovery-macro-stock-picker-giant/)
 
-An independent analyst's reconstruction of Discovery's 13F behavior (not Citrone's own stated rules) suggests a disciplined portfolio-construction approach: a maximum single position of "8–10% at entry (can grow to 15%+ via appreciation)," "Pairwise correlation < 0.4 for major positions," and "Sum of positions in single theme < 30%," with the top 10 positions making up 50.57% of disclosed 13F holdings in Q2 2025 (https://www.navnoorbawaresearch.com/p/longshort-equity-dissecting-robert).
+> We connect the dots and make sense of markets in ways others can’t, and our network of information sources is impossible to replicate.
 
-### Notable trades and theses
-- Argentina and Latin America (his signature current thesis): "the next decade will be the decade of Latin America" and "Argentina will lead that process"; he framed it as a generational setup — "every 10 years or so, these monster opportunities come across that the market doesn't really understand. And Argentina is that one, I think, for the next decade" — adding "Latin America, I think globally, is our largest long exposure in the world" and "Argentina is the largest exposure in Latin America for us, it probably represents about 60% of our Latin American exposure" (https://www.bloomberglinea.com/2024/10/18/exclusive-rob-citrone-says-argentina-will-lead-golden-decade-for-latin-america/). In January 2025 he added, "President Milei has a real plan, and if he were to be re-elected and deepen reforms even more significantly, there's a good probability that Argentina will reach investment grade by the end of 2031," judged that "Argentina boasts the best management, without doubt in Latin America, and maybe in the world," projected "growth in Argentina to exceed 6% next year and we believe inflation will fall below 19%," and called "Galicia is our largest position in the world, with potential for 40% appreciation in 2025" (https://www.bloomberglinea.com/2025/01/20/argentina-could-reach-investment-grade-under-milei-says-top-performing-macro-fund-of-2024/).
-- América Móvil at Sohn (May 2025): at the Sohn Investment Conference in New York he named the Mexican telecom his top stock idea — "Discovery Capital's founder Rob Citrone said on Wednesday his favorite stock at this moment is Mexico's America Movil (NYSE:AMX) due to its exposure to many different countries in Latin America" (https://www.investing.com/news/stock-market-news/discoverys-citrone-says-america-movil-is-his-top-stock-name-4046582).
-- Short US / long global (2025–2026): "I am short the US, and I'm long global markets," with the US ranked "20th out of 20" markets he tracks and trading at a premium he called "excessive"; he favors Mexico, whose firms have "big moats," being "monopolies or oligopolies" (https://finance.yahoo.com/news/hedge-funder-rob-citrone-explains-104002780.html). In February 2026, CNBC quoted him saying "The U.S. trades at over a 40% premium to the rest of the world. It should be at a premium, but 40% is a bit excessive," and reported he was shorting digital-asset treasury companies, including Michael Saylor's Strategy — "These treasury crypto companies were trading at big premiums, which didn't make any sense to me" — calling it "still a better way to short than to short the actual bitcoin"; on AI he cautioned, "We don't know who the winners are going to be. I don't think everybody's going to be a winner and that's one of the problems" (https://www.cnbc.com/2026/02/17/hedge-fund-manager-rob-citrone-is-short-us-stocks-heres-why.html).
-- US equities net-short, EM longs, and AI caution (early 2025): on reducing risk he said, "In anticipation of volatility once Trump took office, and concerns on sticky inflation and valuations, I am following my road map, which was to reduce our U.S. equity exposure"; he noted "emerging markets remain Discovery's largest long exposure, particularly in Latin America, Nigeria, and Turkey"; and on DeepSeek he wrote, "I view Deep Seek as a significant threat that will meaningfully impact capex and multiples in the space, creating compelling opportunities both long and short," adding separately that "This model reportedly developed at a fraction of the cost and energy consumption of other AI systems, [raising] questions about AI valuations... We believe this signals the early stages of AI's commoditization" (https://www.institutionalinvestor.com/article/2eiy032xx6pxu55enz4e8/hedge-funds/tiger-cub-robert-citrone-has-been-bearish-this-year-and-now-discovery-is-net-short-u-s-stocks and https://www.institutionalinvestor.com/article/2eex7rg07x3uqozkvajgg/hedge-funds/tiger-cub-robert-citrone-gears-up-for-a-stock-market-correction).
-- Compass (ahead of its 2021 IPO): Discovery was a major pre-IPO holder of the real-estate brokerage — "Citrone's Discovery Capital Management is Compass' second-largest shareholder, with a 9.2 percent stake, according to Compass' S-1" (https://globalpropertyinc.com/2021/03/05/this-tiger-cub-hedge-funder-owns-nearly-10-of-compass/; original at https://therealdeal.com/national/2021/03/05/this-tiger-cub-hedge-funder-owns-nearly-10-of-compass/).
-- 2016 correction call: he told investors the market would see "the largest correction since the 2008 crisis," describing it as "a healthy adjustment from overvalued market levels, which are primarily a result of exceptionally easy monetary policies" (https://www.investmentnews.com/equities/top-hedge-fund-forecasts-biggest-market-correction-since-2008/69261).
+**How they think**, [Rob Citrone — Discovery: Macro Stock-Picker Giant (The Hedge Fund...](https://thehedgefundjournal.com/50-giants/rob-citrone-discovery-macro-stock-picker-giant/)
 
-## Size and status
+> I like X (formerly Twitter) because it is unfiltered—if I’ve read about something in the newspapers it probably means I got there too late. Chat GPT can be a useful tool, but AI is not making the decisions,
 
-Discovery is an active hedge fund managing outside investor capital, not a family office. Citrone remains "the largest investor in his fund" (https://discoverycapitalmanagement.com/), and the firm is described in a 2022 podcast as "a $2 billion global hedge fund investing across equities, fixed income, currencies, and rates with a focus on emerging markets" (https://www.capitalallocators.com/podcast/emerging-markets-hedge-funds-and-staying-in-the-game/).
+**How they think**, [Rob Citrone — Discovery: Macro Stock-Picker Giant (The Hedge Fund...](https://thehedgefundjournal.com/50-giants/rob-citrone-discovery-macro-stock-picker-giant/)
 
-On size, the most authoritative figure is the firm's Form ADV. Regulatory assets under management were about $6.7 billion as of the Form ADV filed March 31, 2026 — "6,748.6 M as of 2026-03-31" (https://aum13f.com/firm/discovery-capital-management-llc), corroborated at "$6.7B as of the latest Form ADV filing dated March 31, 2026" (https://www.rialytix.com/crd/161263/discovery-capital-management-llc). (Regulatory AUM reflects gross, leveraged exposure.) The firm's own net figure is smaller: it still describes itself as a "$3.5 billion global macro hedge fund" (https://discoverycapitalmanagement.com/), and its long US equity positions reported on Form 13F totaled "2194871569" (about $2.19 billion) across "104" positions as of September 30, 2026 (https://www.sec.gov/Archives/edgar/data/1389507/000091957426008047/primary_doc.xml). The firm is registered as Discovery Capital Management, LLC, CRD #161263 (https://adviserinfo.sec.gov/firm/summary/161263).
+> Now politics in some countries is shifting to the right, a real repricing of risk is happening,
 
-Assets have swung widely over the firm's life. Discovery peaked around $15 billion before a multi-year decline; Institutional Investor reported about "$5.7 billion" at the end of 2017 and a projected "$2.2 billion" at the end of 2019, versus roughly "$15 billion" five years earlier (https://www.institutionalinvestor.com/article/b1jdj9fhklgkqv/Robert-Citrone-s-Discovery-Posts-Double-Digit-Monthly-Loss). Capital Allocators notes "the firm grew to a peak of $15 billion in assets" (https://www.capitalallocators.com/podcast/emerging-markets-hedge-funds-and-staying-in-the-game/), and after the recovery years the firm "manages about US$3 billion" (https://www.hedgeweek.com/discovery-capital-surges-33-ytd/).
+**How they think**, [Rob Citrone — Discovery: Macro Stock-Picker Giant (The Hedge Fund...](https://thehedgefundjournal.com/50-giants/rob-citrone-discovery-macro-stock-picker-giant/)
 
-## Performance
+> Japan has always had misunderstood companies,
 
-The flagship Discovery Global Opportunity fund has compounded strongly over its life — "Discovery Capital's annualized returns since 1999 is around 17%" (https://www.insidermonkey.com/hedge-fund/discovery+capital+management/80/) — with a volatile year-by-year path:
+**How they think**, [Rob Citrone — Discovery: Macro Stock-Picker Giant (The Hedge Fund...](https://thehedgefundjournal.com/50-giants/rob-citrone-discovery-macro-stock-picker-giant/)
 
-- 2008: down 33%, the worst year — "Robert Citrone's worst performance was in 2008 when he lost 33%" (https://www.insidermonkey.com/hedge-fund/discovery+capital+management/80/).
-- 2013: up 27.5% — "Robert Citrone's flagship Discover Global Opportunity Partners fund returned 27.5% in 2013" (https://www.insidermonkey.com/hedge-fund/discovery+capital+management/80/).
-- 2017: down about 8% — "the fund... lost about 8 percent last year" (https://www.hedgeco.net/news/06/2018/citrones-discovery-strikes-a-comeback-with-italian-short-wager.html).
-- 2018: a sharp mid-year rebound — "His main fund surged 10.6 percent in May, paring losses this year to about 2 percent" (https://www.hedgeco.net/news/06/2018/citrones-discovery-strikes-a-comeback-with-italian-short-wager.html).
-- 2019: down roughly 25% heading into December, with a near-19% November loss; it "lost nearly 19 percent in November" and was "down 25 percent for the year heading into the final month," a stretch driven heavily by its 5G bet on Intelsat (https://www.institutionalinvestor.com/article/b1jdj9fhklgkqv/Robert-Citrone-s-Discovery-Posts-Double-Digit-Monthly-Loss).
-- 2020: up 55.5% — "The fund surged 55.5 percent gain last year" after "losing money in five out of six years" (https://institutionalinvestor.com/article/b1q0v961ykq7pw/discovery-capital-posts-best-gains-in-years).
-- 2022: down 29% — "posted a loss of 29% in 2022" (https://www.fa-mag.com/news/rob-citrone-s-discovery-macro-hedge-fund-soared-48--last-year-75942.html).
-- 2023: up 48% — "48 percent gain in 2023" (https://www.institutionalinvestor.com/article/2drq6xm0vga6hahnkju9s/hedge-funds/discoverys-robert-citrone-turns-25-as-one-of-the-top-hedge-funds), also reported as "surged 48% last year" (https://www.fa-mag.com/news/rob-citrone-s-discovery-macro-hedge-fund-soared-48--last-year-75942.html).
-- 2024: up 52% ("52% in 2024," https://www.hedgeweek.com/discovery-capital-surges-33-ytd/), with Citrone's pay estimated at ~$730 million — "earning an estimated $730 million in 2024" (https://www.theglobeandmail.com/investing/markets/stocks/SPY-A/pressreleases/31017636/high-risk-high-reward-citrone-outperforms-peers-with-730m-earnings/).
-- 2025: up more than 33% year-to-date through October — "returns exceeding 33% year-to-date following a strong 6.6% gain in October" (https://www.hedgeweek.com/discovery-capital-surges-33-ytd/) — and finished the year up close to 40%, which Institutional Investor called the firm's "slowest" year of the prior three: "Discovery gains almost 40 percent in 2025 — its 'slowest' year of the past three" (https://www.institutionalinvestor.com/article/premium/robert-citrones-discovery-capital-scores-three-year-run-outsized-returns).
+> It’s an incredibly dynamic process—pulling together intelligence from many different sources—but the goal is always the same: to be right more often than we’re wrong.
 
-Institutional Investor summarizes the difficult middle stretch as losses "in five of six years from 2014 to 2019" before the recovery (https://www.institutionalinvestor.com/article/2drq6xm0vga6hahnkju9s/hedge-funds/discoverys-robert-citrone-turns-25-as-one-of-the-top-hedge-funds).
+**How they think**, [Rob Citrone — Discovery: Macro Stock-Picker Giant (The Hedge Fund...](https://thehedgefundjournal.com/50-giants/rob-citrone-discovery-macro-stock-picker-giant/)
 
-## The founder's story
+> Currencies remain one of our favorite asset classes for liquidity and trends, whereas liquidity has worsened in emerging market credit and equities as banks and other counterparties hold less inventory,
 
-Citrone was "born November 8, 1964" and "was born in Latrobe, Pennsylvania, and grew up in Pittsburgh" (https://en.wikipedia.org/wiki/Robert_Citrone). He has described himself as coming from "modest roots" (https://www.insidermonkey.com/blog/rob-citrone-podcast-and-stock-picks-1166405/). He earned a "B.S. in Honors Math and Economics from Hampden-Sydney College" and an "M.B.A. from the Darden School at the University of Virginia where he graduated as a Shermet Scholar" (https://milkeninstitute.org/events/global-investors-symposium-mexico-city-2024/speakers/rob-citrone); Wikipedia dates the undergraduate degree to 1987 and the MBA to 1990 (https://en.wikipedia.org/wiki/Robert_Citrone).
+**How they think**, [Rob Citrone — Discovery: Macro Stock-Picker Giant (The Hedge Fund...](https://thehedgefundjournal.com/50-giants/rob-citrone-discovery-macro-stock-picker-giant/)
 
-His formative mentors were Julian Robertson and George Soros. Of Robertson he says, "Julian taught us all about balancing the deep fundamental diligence with the macro environment, how to cross-reference the internal and external views of one's thesis, and how vital shorts, and specifically single-company shorts, are to generating great risk-adjusted returns" (https://www.institutionalinvestor.com/article/2drq6xm0vga6hahnkju9s/hedge-funds/discoverys-robert-citrone-turns-25-as-one-of-the-top-hedge-funds). Soros became an early investor in Discovery and an even deeper influence: "After the first year, George Soros became an important investor; for a while, Citrone even managed a portion of Soros's Quantum Fund"; "For about five years, Citrone spoke to Soros several times a week"; and Citrone says, "I've been fortunate to have had a lot of great investors, but none as influential as George Soros." He describes the key lesson from Soros as decisiveness: "He could take huge bets when he had firm conviction and change those views with a decisive reaction when things shifted," and adds that "One of the most exciting things about working with George was the flexibility of his perspective" (same source). He rates the two mentors in the same article by calling "Soros 'probably the best trader of my lifetime'" and Robertson "one of the best investors." The Discovery site frames the lineage plainly: he "trained under Julian Robertson in the heyday of Tiger Management in the mid-90s before launching Discovery in 1999," and "Rob managed money for the Soros family" (https://discoverycapitalmanagement.com/).
+> It’s hard to know exactly which companies will be the biggest winners,
 
-Outside investing, Citrone and his wife Cindy are minority owners of the Pittsburgh Steelers: "He and Cindy are minority owners of the Pittsburgh Steelers" (https://en.wikipedia.org/wiki/Robert_Citrone), described in his firm bio as the "largest non-Rooney owners of their hometown football team, the Pittsburgh Steelers," having been "owners for over 15 years, and they serve on the Board of Trustees" (https://milkeninstitute.org/events/global-investors-symposium-mexico-city-2024/speakers/rob-citrone). He also worked alongside Scott Bessent earlier in his career: "Bessent and Citrone had been colleagues while working for Soros Fund Management" (https://en.wikipedia.org/wiki/Robert_Citrone).
+**How they think**, [Rob Citrone — Discovery: Macro Stock-Picker Giant (The Hedge Fund...](https://thehedgefundjournal.com/50-giants/rob-citrone-discovery-macro-stock-picker-giant/)
 
-## Lessons, mistakes, and advice
+> but it may be easier to identify the ones that will be left behind.
 
-Citrone's advice centers on original, independent, in-person research. On avoiding groupthink: "It's really important to not have groupthink within an organization, to be thinking and talking to people outside the organization" (https://theideafarm.com/podcast/5083-2/). On the primacy of first-hand work: "First-person diligence is critical and becoming even rarer in today's investment world" (https://www.institutionalinvestor.com/article/2drq6xm0vga6hahnkju9s/hedge-funds/discoverys-robert-citrone-turns-25-as-one-of-the-top-hedge-funds).
+**How they think**, [Rob Citrone — Discovery: Macro Stock-Picker Giant (The Hedge Fund...](https://thehedgefundjournal.com/50-giants/rob-citrone-discovery-macro-stock-picker-giant/)
 
-A recurring lesson from his career is the market impact of central-bank liquidity, which he traces to the 1987 crash: "I can remember the crash in '87, and I can remember it was one of the longest days that I ever experienced... But then the Fed came in and just eased liquidity massively... The amount of liquidity they pumped into the system had a huge impact" (https://www.insidermonkey.com/blog/rob-citrone-podcast-and-stock-picks-1166405/).
+> Markets aren’t as forward-looking as they once were—passive index trackers, retail investors, and quants tend to react quickly, but do not anticipate events. We connect the dots and make sense of them in ways others can’t, and our network of information sources is impossible to replicate. I’m fortunate to love what I do and can’t imagine focusing on anything else. While my primary goal is to deliver strong investment returns, it’s also rewarding to know that our investments and dialogue can help shape policy in countries like Argentina and Mexico. It’s gratifying to work hard and see it make a difference.
 
-The firm's hardest stretch — the losses from 2014 to 2019 — is well documented. The 2019 drawdown was driven heavily by its 5G theme: "November's large loss was heavily driven by Discovery's 5G theme, especially its big bet on Intelsat," and "Most of Discovery's losses this year have come from the short book, including its negative bet on Italian credit and makers of memory chips" (https://www.institutionalinvestor.com/article/b1jdj9fhklgkqv/Robert-Citrone-s-Discovery-Posts-Double-Digit-Monthly-Loss).
+**How they analyse a company**, [A World of Opportunity: Rob Citrone's Best Ideas — Goldman Sachs...](https://www.goldmansachs.com/pdfs/insights/goldman-sachs-exchanges/a-world-of-opportunity-rob-citrones-best-ideas/transcript.pdf), 2025-05
 
-## Best primary sources
+> So we did it the way you're supposed to, the old-fashioned way. We had longs and good shorts. And those individual shorts were hugely valuable.
 
-- Firm website — self-description, strategy, and Citrone's role: https://discoverycapitalmanagement.com/
-- Goldman Sachs Exchanges, "A world of opportunity: Rob Citrone's best ideas" (recorded May 14, 2025; published May 22, 2025), with GS's Tony Pasquariello: https://www.goldmansachs.com/insights/goldman-sachs-exchanges/a-world-of-opportunity-rob-citrones-best-ideas
-- Capital Allocators with Ted Seides, Ep. 261, "Rob Citrone – Emerging Markets, Hedge Funds, and Staying in the Game" (July 11, 2022): https://www.capitalallocators.com/podcast/emerging-markets-hedge-funds-and-staying-in-the-game/
-- Institutional Investor, "Discovery's Robert Citrone Turns 25 as One of the Top Hedge Funds" (2024): https://www.institutionalinvestor.com/article/2drq6xm0vga6hahnkju9s/hedge-funds/discoverys-robert-citrone-turns-25-as-one-of-the-top-hedge-funds
-- Bloomberg Línea Argentina interviews (October 2024; January 2025): https://www.bloomberglinea.com/2024/10/18/exclusive-rob-citrone-says-argentina-will-lead-golden-decade-for-latin-america/ and https://www.bloomberglinea.com/2025/01/20/argentina-could-reach-investment-grade-under-milei-says-top-performing-macro-fund-of-2024/
-- CNBC interview (February 17, 2026): https://www.cnbc.com/2026/02/17/hedge-fund-manager-rob-citrone-is-short-us-stocks-heres-why.html
-- SEC filings — IAPD / Form ADV (CRD 161263): https://adviserinfo.sec.gov/firm/summary/161263; EDGAR 13F filer page (CIK 0001389507): https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001389507&type=13F-HR
-- Milken Institute speaker bio (firm-provided): https://milkeninstitute.org/events/global-investors-symposium-mexico-city-2024/speakers/rob-citrone
+**How they analyse a company**, [A World of Opportunity: Rob Citrone's Best Ideas — Goldman Sachs...](https://www.goldmansachs.com/pdfs/insights/goldman-sachs-exchanges/a-world-of-opportunity-rob-citrones-best-ideas/transcript.pdf), 2025-05
 
-## Open questions
+> Example, we cut three of the four regional banks and went bankrupt. We were short. And we wrote in our outlook in the beginning of '23 that regional banks were some of the best areas to be short in the United States.
 
-- The Hedge Fund Journal "50 Giants" profile (https://thehedgefundjournal.com/50-giants/rob-citrone-discovery-macro-stock-picker-giant/) describes Discovery's senior analyst bench ("core group of senior analysts who have worked with him for more than a decade," including "senior tech analysts, each with 15–20 years of experience") and carries his line that "Two thirds of my time is spent with my outside network rather than sell side analysts or the in-house team." The page returned an access error on repeated attempts, so these quotes come from search-engine indexing of that page rather than a confirmed page read.
-- Chief Financial Officer: Nicholas (Nick) Squitieri is identified as "CFO at Discovery Capital Management" on an aggregator page title (https://alpha-maven.com/industry/hedge-fund/contact-profile/nicholas-squitieri-discovery-capital-management, reported as CFO since 2016) and listed on Bloomberg (https://www.bloomberg.com/profile/person/18676462), but the body text could not be opened to confirm the title verbatim; his SEC individual report is at https://reports.adviserinfo.sec.gov/reports/individual/individual_2436788.pdf.
-- Full-year 2021 return is reported as up 18% to 19% depending on the source (e.g. "posted 19% returns," https://www.insidermonkey.com/blog/10-stocks-billionaire-tiger-cub-rob-citrone-is-buying-1050903/); the underlying pages could not be opened to confirm the exact figure, and the two values could not be reconciled.
-- The Goldman Sachs Exchanges transcript (May 2025), where Citrone is reported to have called shorting "a lost art" and described investing "the old-fashioned way" with "longs and good shorts," returned an access error; those exact phrasings come from search snippets rather than a confirmed read of the transcript PDF (https://www.goldmansachs.com/pdfs/insights/goldman-sachs-exchanges/a-world-of-opportunity-rob-citrones-best-ideas/transcript.pdf).
-- The 2025 Sohn Investment Conference recaps indicate Citrone also named a commodity alongside his América Móvil equity pick, but the specific commodity sits behind a paywall (https://hedgefundalpha.com/conferences/2025-sohn-nyc-rob-citrone-karen-karniol-tambour/) and could not be confirmed.
-- The account of Discovery's January 2015 Swiss franc short — that the firm "had been short the Swiss currency for years but was able to mitigate the damage by acting quickly, the manager told investors" — sits behind a subscriber paywall (https://www.institutionalinvestor.com/article/2bsuze0bc2gepns13gtfk/premium/discovery-capital-clocks-losses-on-swiss-franc-bet) and could not be opened to confirm the quote.
-- A recollection that Citrone's best returns came at a smaller size — with roughly "20 investment staff or less" when the fund ran "$7 billion or less" — appears without a cited source and could not be confirmed.
-- No specific book or reading recommendation from Citrone could be found in accessible interviews, podcasts, or transcripts.
+**How they analyse a company**, [A World of Opportunity: Rob Citrone's Best Ideas — Goldman Sachs...](https://www.goldmansachs.com/pdfs/insights/goldman-sachs-exchanges/a-world-of-opportunity-rob-citrones-best-ideas/transcript.pdf), 2025-05
+
+> I break the portfolio down into kind of themes. So instead of having to think about each individual line item, I'm thinking about the big themes that we have. Like, Argentina long has been a big theme for us. India on the long side has been a big theme. Short regional banks has been a big theme for us. China over the last few years has generally been a short theme for us.
+
+**How they analyse a company**, [A World of Opportunity: Rob Citrone's Best Ideas — Goldman Sachs...](https://www.goldmansachs.com/pdfs/insights/goldman-sachs-exchanges/a-world-of-opportunity-rob-citrones-best-ideas/transcript.pdf), 2025-05
+
+> And then the latest one is Argentina where, you know, I saw the movie happen in 1991. I was in Argentina in '91, and this was a very similar movie where Argentina in '91 had a reform program that generated a good fiscal balance. They were able to bring inflation down coming from a very depressed level. And the market in all asset classes was the best-performing market for four years in a row.
+
+**How they analyse a company**, [A World of Opportunity: Rob Citrone's Best Ideas — Goldman Sachs...](https://www.goldmansachs.com/pdfs/insights/goldman-sachs-exchanges/a-world-of-opportunity-rob-citrones-best-ideas/transcript.pdf), 2025-05
+
+> And we got very large in all the asset classes. And we do it in a way where we use all the assets. So having many tools in your toolbox, not just doing equities, but we do local rates or currencies or credit is a very big advantage for us. But we took a concentrated bet, but we also took it in a way that we minimize the risk as much as possible.
+
+**How they analyse a company**, [A World of Opportunity: Rob Citrone's Best Ideas — Goldman Sachs...](https://www.goldmansachs.com/pdfs/insights/goldman-sachs-exchanges/a-world-of-opportunity-rob-citrones-best-ideas/transcript.pdf), 2025-05
+
+> For instance, in the dollar credit bonds that I took, I only did bonds that basically amortized out during Milei's term. And yet those bonds were yielding 35%, which was crazy because the probability of default was very, very low.
+
+**How they analyse a company**, [A World of Opportunity: Rob Citrone's Best Ideas — Goldman Sachs...](https://www.goldmansachs.com/pdfs/insights/goldman-sachs-exchanges/a-world-of-opportunity-rob-citrones-best-ideas/transcript.pdf), 2025-05
+
+> One thing that was very helpful in Argentina, especially early on, is the equities actually were performing in '23 and the bonds were not. So we were losing money in the dollar bonds, and the equities were actually going up. And that helped to counteract some of the decline, so you do get some benefit of having some diversification. But the key is to have liquidity exit and also get another trade effectively.
+
+**How they analyse a company**, [A World of Opportunity: Rob Citrone's Best Ideas — Goldman Sachs...](https://www.goldmansachs.com/pdfs/insights/goldman-sachs-exchanges/a-world-of-opportunity-rob-citrones-best-ideas/transcript.pdf), 2025-05
+
+> I mean, I've always had a number of technology individual analysts because if you don't understand what's happening in technology, I don't know how you can invest. So it's been so helpful to our macro view to have understanding of what's happening in technology.
+
+**How they analyse a company**, [A World of Opportunity: Rob Citrone's Best Ideas — Goldman Sachs...](https://www.goldmansachs.com/pdfs/insights/goldman-sachs-exchanges/a-world-of-opportunity-rob-citrones-best-ideas/transcript.pdf), 2025-05
+
+> Well, keeping up at night is not a problem because I get up for the last 25 years at night at 3:00 in the morning every night for the close of Asia and the open of Europe.
+
+**How they analyse a company**, [A World of Opportunity: Rob Citrone's Best Ideas — Goldman Sachs...](https://www.goldmansachs.com/pdfs/insights/goldman-sachs-exchanges/a-world-of-opportunity-rob-citrones-best-ideas/transcript.pdf), 2025-05
+
+> And when we do trades, you know, I'm involved in making decisions in that period of time. And I'm planning ahead of that, but I do make decisions at that time. It's really a tremendous advantage because it gives you the feel for the market on a 24-hour basis.
+
+**How they analyse a company**, [Rob Citrone — Discovery: Macro Stock-Picker Giant (The Hedge Fund...](https://thehedgefundjournal.com/50-giants/rob-citrone-discovery-macro-stock-picker-giant/)
+
+> I target 3-4 hours of uninterrupted sleep, rise at 3:15am U.S. time to place closing Asian market and opening European market trades, rest, and wake again around 6:30am to walk a few feet to my Orlando office or take a short commute in Connecticut,
+
+**How they analyse a company**, [Rob Citrone — Discovery: Macro Stock-Picker Giant (The Hedge Fund...](https://thehedgefundjournal.com/50-giants/rob-citrone-discovery-macro-stock-picker-giant/)
+
+> I chat to the trading desk 150-200 times per day, and always keep my phone close,
+
+**How they analyse a company**, [Rob Citrone — Discovery: Macro Stock-Picker Giant (The Hedge Fund...](https://thehedgefundjournal.com/50-giants/rob-citrone-discovery-macro-stock-picker-giant/)
+
+> I was so full of adrenaline I jumped up and hit the ceiling. We could see pressures on the central bank’s balance sheet as they could not fund the current account or fiscal deficit so had to print money, while the commercial banks were failing due to bad real estate loans. The trade was carefully structured through 6 to 12-month instruments to withstand retaliatory central bank rate rises.
+
+**How they analyse a company**, [Rob Citrone — Discovery: Macro Stock-Picker Giant (The Hedge Fund...](https://thehedgefundjournal.com/50-giants/rob-citrone-discovery-macro-stock-picker-giant/)
+
+> I anticipated Russia’s invasion of Ukraine based on my contacts, but position sizing was tricky given the risk of regulatory restrictions,
+
+**How they analyse a company**, [Rob Citrone — Discovery: Macro Stock-Picker Giant (The Hedge Fund...](https://thehedgefundjournal.com/50-giants/rob-citrone-discovery-macro-stock-picker-giant/)
+
+> When the crisis is resolved, there will be compelling opportunities to invest in both Russia and Ukraine. If sanctions persist, we’ll explore proxy investments instead.
+
+**How they analyse a company**, [Rob Citrone — Discovery: Macro Stock-Picker Giant (The Hedge Fund...](https://thehedgefundjournal.com/50-giants/rob-citrone-discovery-macro-stock-picker-giant/)
+
+> Two thirds of my time is spent with my outside network rather than sell side analysts or the in-house team,
+
+**How they analyse a company**, [Rob Citrone — Discovery: Macro Stock-Picker Giant (The Hedge Fund...](https://thehedgefundjournal.com/50-giants/rob-citrone-discovery-macro-stock-picker-giant/)
+
+> I analyse a country like a company, and the management are key. I still like to travel to hear the story on the ground, though I do now avoid war zones. Knowing people in every country means I can call them and get up to speed in hours. I do not have to spend days in each place. 10-15% of my year is spent on the road,
+
+**How they analyse a company**, [Rob Citrone — Discovery: Macro Stock-Picker Giant (The Hedge Fund...](https://thehedgefundjournal.com/50-giants/rob-citrone-discovery-macro-stock-picker-giant/)
+
+> We have taken profits on rates and are mainly in equities with a bit in currencies. We own well-managed quality compounders with strong free cashflows, with consumer stocks especially attractive. The auto sector could benefit from the USMCA requirements for higher content and may also attract Chinese FDI. The new President Claudia Sheinbaum is doing a great job,
+
+**How they analyse a company**, [Rob Citrone — Discovery: Macro Stock-Picker Giant (The Hedge Fund...](https://thehedgefundjournal.com/50-giants/rob-citrone-discovery-macro-stock-picker-giant/)
+
+> I have known finance minister Luis Caputo since the 1990s, so for nearly 35 years, and got more excited when he became finance minister. Once I had multiple meetings with the new president and learned in detail about his plans to implement these views, my confidence in the position—and in increasing its size—grew significantly.
+
+**How they analyse a company**, [Rob Citrone — Discovery: Macro Stock-Picker Giant (The Hedge Fund...](https://thehedgefundjournal.com/50-giants/rob-citrone-discovery-macro-stock-picker-giant/)
+
+> We have moved exposure around amongst equities, banks, local market Pesos through the blue-chip swap. Rates have come down from 70% to 30% and could fall much further. Argentina could even attain investment grade status if Milei secures a second term in two years’ time.
+
+**How they analyse a company**, [Rob Citrone — Discovery: Macro Stock-Picker Giant (The Hedge Fund...](https://thehedgefundjournal.com/50-giants/rob-citrone-discovery-macro-stock-picker-giant/)
+
+> Some investors may be prematurely expecting a repeat of the Argentina playbook. Opinion polls can be unreliable, and I’m cautious about assuming that the outcome is already decided,
+
+**How they analyse a company**, [Rob Citrone — Discovery: Macro Stock-Picker Giant (The Hedge Fund...](https://thehedgefundjournal.com/50-giants/rob-citrone-discovery-macro-stock-picker-giant/)
+
+> In 2013, George Soros and I each made a billion dollars shorting the Japanese yen—George called it the best idea he’d heard in a decade. The appointment of Haruhiko Kuroda as central bank governor was a game changer: tightening monetary policy, creating very high real interest rates amid deflation, and intervening in the currency market,
+
+**How they analyse a company**, [Rob Citrone — Discovery: Macro Stock-Picker Giant (The Hedge Fund...](https://thehedgefundjournal.com/50-giants/rob-citrone-discovery-macro-stock-picker-giant/)
+
+> One of my Tokyo-based contacts, who I’ve known since my Tiger days, saw that inflation was becoming entrenched and rates would have to rise.
+
+**How they analyse a company**, [Rob Citrone — Discovery: Macro Stock-Picker Giant (The Hedge Fund...](https://thehedgefundjournal.com/50-giants/rob-citrone-discovery-macro-stock-picker-giant/)
+
+> Citigroup was a 20-bagger, going from USD 5 to USD 95, while IBJ’s share price fell twentyfold, from 95,000 yen to 5,000 yen,
+
+**How they analyse a company**, [Rob Citrone — Discovery: Macro Stock-Picker Giant (The Hedge Fund...](https://thehedgefundjournal.com/50-giants/rob-citrone-discovery-macro-stock-picker-giant/)
+
+> After the Household Financial subprime write-down in February 2007, the market collapsed, and we wrote to the Fed Governor in July 2007 warning of the biggest ever credit event if they did not cut rates. Credit markets started to freeze, and we shorted equities while avoiding leverage or counterparty risk,
+
+**How they analyse a company**, [Rob Citrone — Discovery: Macro Stock-Picker Giant (The Hedge Fund...](https://thehedgefundjournal.com/50-giants/rob-citrone-discovery-macro-stock-picker-giant/)
+
+> We were 30% net short when the new tariff rates were announced, and our Washington, D.C. intel immediately told us the headline numbers were far worse than expected,
+
+**How they analyse a company**, [Rob Citrone — Discovery: Macro Stock-Picker Giant (The Hedge Fund...](https://thehedgefundjournal.com/50-giants/rob-citrone-discovery-macro-stock-picker-giant/)
+
+> We also expect to profit from currency appreciation as the fundamentals are getting better in terms of reserves, the currency, fiscal situation, deficit, current account surpluses, remittances and much more. Nigeria’s new government has excellent polices, is much less corrupt and has created a real FX market with no controls for the first time
+
+**Mistakes and lessons**, [A World of Opportunity: Rob Citrone's Best Ideas — Goldman Sachs...](https://www.goldmansachs.com/pdfs/insights/goldman-sachs-exchanges/a-world-of-opportunity-rob-citrones-best-ideas/transcript.pdf), 2025-05
+
+> This is the best trade. And you have to do that. But you have to manage the risk, right? If we're wrong and things were to change, we'd have to be liquid enough to get out. And both, the yen and Argentina, are good examples of things that we structured in ways that we could get out pretty quickly.
+
+**Mistakes and lessons**, [Rob Citrone — Discovery: Macro Stock-Picker Giant (The Hedge Fund...](https://thehedgefundjournal.com/50-giants/rob-citrone-discovery-macro-stock-picker-giant/)
+
+> We were flat in the first half but lost money in the second, even with leverage at zero. We thought Lehman would be rescued like Bear Stearns and were surprised when they let Lehman default on everything. We saw the GFC coming, but October 2008 was still the scariest thing ever. Without TARP+QE, all counterparty exposures and bank assets would have been frozen,
+
+**Mistakes and lessons**, [Rob Citrone — Discovery: Macro Stock-Picker Giant (The Hedge Fund...](https://thehedgefundjournal.com/50-giants/rob-citrone-discovery-macro-stock-picker-giant/)
+
+> I was short of Greek debt and saw the contagion spreading to Italy and Ireland, where I met with the senior finance minister. I exited too early on both the short and long sides but made money on the Greek recovery,
+
+**Mistakes and lessons**, [Rob Citrone — Discovery: Macro Stock-Picker Giant (The Hedge Fund...](https://thehedgefundjournal.com/50-giants/rob-citrone-discovery-macro-stock-picker-giant/)
+
+> I feel for investors and refocus on highest conviction ideas while also cutting others where we have less edge or conviction. I never cut all positions, and I do not want to be like a deer in the headlights. Realistically we sometimes must take down risk and rebuild it gradually. I have recovered well from drawdowns many times even when it was not easy to believe in myself
+
+**Mistakes and lessons**, [Rob Citrone — Discovery: Macro Stock-Picker Giant (The Hedge Fund...](https://thehedgefundjournal.com/50-giants/rob-citrone-discovery-macro-stock-picker-giant/)
+
+> Assets peaking at USD 15 billion and the larger team of investment professionals both grew far too big for my style of trading and the deteriorating liquidity of some markets. Our best returns came when we ran USD 7 billion or less and had 20 investment staff or less. Today Discovery is the best version of itself – smaller, nimbler and more liquid.
+
+**People and books**, [A World of Opportunity: Rob Citrone's Best Ideas — Goldman Sachs...](https://www.goldmansachs.com/pdfs/insights/goldman-sachs-exchanges/a-world-of-opportunity-rob-citrones-best-ideas/transcript.pdf), 2025-05
+
+> And, you know, I kind of combine what I think are the best of the two. You know, Julian with a little bit of a long-term strategic view, crosschecking all the ideas with his Rolodex that he had. And then George was a master trader, putting on big positions, taking risk, and then taking it off quickly if things change and managing the risk. So I kind of try to combine the two of those in Discovery.
+
+**People and books**, [A World of Opportunity: Rob Citrone's Best Ideas — Goldman Sachs...](https://www.goldmansachs.com/pdfs/insights/goldman-sachs-exchanges/a-world-of-opportunity-rob-citrones-best-ideas/transcript.pdf), 2025-05
+
+> You know, I think it came from my dad when I was really young, from the day I can remember. You know, he always basically said whatever you do, do it 100%. And if you can't do it 100%, you don't do it. So I always thought you had to do 100%, so I never thought otherwise. And I think that really helped me from an early age on. And when you have success early on and you can compound it over time, it makes things easier.
+
+**People and books**, [A World of Opportunity: Rob Citrone's Best Ideas — Goldman Sachs...](https://www.goldmansachs.com/pdfs/insights/goldman-sachs-exchanges/a-world-of-opportunity-rob-citrones-best-ideas/transcript.pdf), 2025-05
+
+> Well, I certainly admire the two of them, and I learned from them. And I think they're two of the greatest. I admire what Dave Tepper's done for many years. You know, he's a Pittsburgh guy as well, so I think there's a special affinity there.
+
+**People and books**, [Rob Citrone — Discovery: Macro Stock-Picker Giant (The Hedge Fund...](https://thehedgefundjournal.com/50-giants/rob-citrone-discovery-macro-stock-picker-giant/)
+
+> and Julian Robertson used to say the best companies have the lowest multiples and the worst companies high multiples.
+
+**People and books**, [Rob Citrone — Discovery: Macro Stock-Picker Giant (The Hedge Fund...](https://thehedgefundjournal.com/50-giants/rob-citrone-discovery-macro-stock-picker-giant/)
+
+> We spoke daily, and he was very bright and thoughtful. He didn’t look at every market, but he knew exactly what to focus on. The key lesson I took from him was that if you lose an ounce of conviction, you get out fast,
+
+## Harry Krensky, Co-founder, Managing Partner and Lead Portfolio Manager; later left to found Discovery Americas
+
+**The firm**, [Discovery Americas: A la caza del rendimiento — Revista Fortuna](https://revistafortuna.com.mx/2010/10/28/discovery-americas-a-la-caza-del-rendimiento/), 2010-10-28
+
+> Discovery Americas es uno de los administradores de capital privado más exitosos en México. Estamos enfocados en hacer inversiones en compañías medianas con potencial de crecimiento y dedicadas al mercado de consumo interno
+
+## Facts
+
+- He was at Tiger for over five years. ([A World of Opportunity: Rob Citrone's Best Ideas — Goldman Sachs...](https://www.goldmansachs.com/pdfs/insights/goldman-sachs-exchanges/a-world-of-opportunity-rob-citrones-best-ideas/transcript.pdf), 2025-05)
+- He learned from and worked closely with Julian Robertson and George Soros. ([A World of Opportunity: Rob Citrone's Best Ideas — Goldman Sachs...](https://www.goldmansachs.com/pdfs/insights/goldman-sachs-exchanges/a-world-of-opportunity-rob-citrones-best-ideas/transcript.pdf), 2025-05)
+- Citrone cut his teeth under Julian Robertson at Tiger during the 1990s. ([Rob Citrone — Discovery: Macro Stock-Picker Giant (The Hedge Fund...](https://thehedgefundjournal.com/50-giants/rob-citrone-discovery-macro-stock-picker-giant/))
+- His shorting discipline took shape in 1995 at Tiger, where he learned to press shorts. ([Rob Citrone — Discovery: Macro Stock-Picker Giant (The Hedge Fund...](https://thehedgefundjournal.com/50-giants/rob-citrone-discovery-macro-stock-picker-giant/))
+- Citrone joined Tiger in January 1995 and shorted Mexican toll roads and construction companies. ([Rob Citrone — Discovery: Macro Stock-Picker Giant (The Hedge Fund...](https://thehedgefundjournal.com/50-giants/rob-citrone-discovery-macro-stock-picker-giant/))
+- Before founding Discovery, Citrone worked at Fidelity Investments helping establish its emerging markets fixed income and currency group, and had previously been at Tiger Management. ([Thematic Investors: A Front Row Macro Investing Seat to the World...](https://www.vidrio.com/blog/thematic-investors-a-front-row-macro-investing-seat-with-rob-citrone), 2026)
+- He resigned from Fidelity in 1995 and joined Tiger Management. ([Robert Citrone — Wikipedia](https://en.wikipedia.org/wiki/Robert_Citrone))
+- At Tiger Management he worked as a managing director and led global emerging market investments. ([Robert Citrone — Wikipedia](https://en.wikipedia.org/wiki/Robert_Citrone))
+- Discovery Capital Management is listed as a Tiger Cub, a firm founded by a former Tiger Management employee. ([List of Tiger Cubs (finance) — Wikipedia (Citrone,...](https://en.wikipedia.org/wiki/List_of_Tiger_Cubs_(finance)))
+- He has been investing for almost 35 years. ([A World of Opportunity: Rob Citrone's Best Ideas — Goldman Sachs...](https://www.goldmansachs.com/pdfs/insights/goldman-sachs-exchanges/a-world-of-opportunity-rob-citrones-best-ideas/transcript.pdf), 2025-05)
+- He worked at Fidelity and Tiger before Discovery. ([A World of Opportunity: Rob Citrone's Best Ideas — Goldman Sachs...](https://www.goldmansachs.com/pdfs/insights/goldman-sachs-exchanges/a-world-of-opportunity-rob-citrones-best-ideas/transcript.pdf), 2025-05)
+- He and Cindy have been on the Pittsburgh Steelers board for about 17 years. ([A World of Opportunity: Rob Citrone's Best Ideas — Goldman Sachs...](https://www.goldmansachs.com/pdfs/insights/goldman-sachs-exchanges/a-world-of-opportunity-rob-citrones-best-ideas/transcript.pdf), 2025-05)
+- Citrone is 60 and still does hands-on research, trading almost around the clock. ([Rob Citrone — Discovery: Macro Stock-Picker Giant (The Hedge Fund...](https://thehedgefundjournal.com/50-giants/rob-citrone-discovery-macro-stock-picker-giant/))
+- Citrone's work ethic began at age 13 cutting grass and funding his first investment. ([Rob Citrone — Discovery: Macro Stock-Picker Giant (The Hedge Fund...](https://thehedgefundjournal.com/50-giants/rob-citrone-discovery-macro-stock-picker-giant/))
+- Citrone belongs to a group of working-class Pennsylvania hedge fund managers alongside Tepper and Druckenmiller. ([Rob Citrone — Discovery: Macro Stock-Picker Giant (The Hedge Fund...](https://thehedgefundjournal.com/50-giants/rob-citrone-discovery-macro-stock-picker-giant/))
+- His early career in economics and fixed income research was at First Boston and Fidelity. ([Rob Citrone — Discovery: Macro Stock-Picker Giant (The Hedge Fund...](https://thehedgefundjournal.com/50-giants/rob-citrone-discovery-macro-stock-picker-giant/))
+- Citrone has more than three decades of experience across emerging and developed markets. ([Thematic Investors: A Front Row Macro Investing Seat to the World...](https://www.vidrio.com/blog/thematic-investors-a-front-row-macro-investing-seat-with-rob-citrone), 2026)
+- Citrone has 35 years in investing. ([Thematic Investors: A Front Row Macro Investing Seat to the World...](https://www.vidrio.com/blog/thematic-investors-a-front-row-macro-investing-seat-with-rob-citrone), 2026)
+- Citrone was born on November 8, 1964 in Latrobe, Pennsylvania. ([Robert Citrone — Wikipedia](https://en.wikipedia.org/wiki/Robert_Citrone))
+- He earned a bachelor's degree in Economics and Math with honors from Hampden–Sydney College in 1987. ([Robert Citrone — Wikipedia](https://en.wikipedia.org/wiki/Robert_Citrone))
+- He briefly worked in the fixed income trading group at First Boston. ([Robert Citrone — Wikipedia](https://en.wikipedia.org/wiki/Robert_Citrone))
+- He earned an MBA from the University of Virginia Darden School of Business, graduating as a Shermet Scholar in 1990. ([Robert Citrone — Wikipedia](https://en.wikipedia.org/wiki/Robert_Citrone))
+- In 1990 he was hired as a corporate-bond analyst at Fidelity Investments. ([Robert Citrone — Wikipedia](https://en.wikipedia.org/wiki/Robert_Citrone))
+- At Fidelity he ran the Emerging Market Fixed Income and Currency Group, growing it to over $7 billion in assets under management. ([Robert Citrone — Wikipedia](https://en.wikipedia.org/wiki/Robert_Citrone))
+- Citrone and Scott Bessent had been colleagues while working for Soros Fund Management. ([Robert Citrone — Wikipedia](https://en.wikipedia.org/wiki/Robert_Citrone))
+- Vadim Kovshov left Discovery to found Monolit Capital Management, active since 2015. ([List of Tiger Cubs (finance) — Wikipedia (Citrone,...](https://en.wikipedia.org/wiki/List_of_Tiger_Cubs_(finance)))
+- Jasjit Rekhi left Discovery to found Sanoor Capital Management, active since 2015. ([List of Tiger Cubs (finance) — Wikipedia (Citrone,...](https://en.wikipedia.org/wiki/List_of_Tiger_Cubs_(finance)))
+- Harry Frederick Krensky is listed as a partner, with that status acquired in March 2017. ([Discovery Capital Management, LLC — SEC Form ADV (PDF)](https://reports.adviserinfo.sec.gov/reports/ADV/288040/PDF/288040.pdf), 2026-03)
+- Harry Krensky is an indirect owner and control person of Discovery Americas Investment Partners, Corp. since November 2016. ([Discovery Capital Management, LLC — SEC Form ADV (PDF)](https://reports.adviserinfo.sec.gov/reports/ADV/288040/PDF/288040.pdf), 2026-03)
+- Krensky is a Managing Partner and Founder of Discovery Americas, leading its investment strategy and portfolio management. ([Discovery Americas — Team (Harry Krensky)](https://www.discoveryamericas.com/people))
+- Krensky has over 30 years of experience across private equity, venture capital and liquid market investing. ([Discovery Americas — Team (Harry Krensky)](https://www.discoveryamericas.com/people))
+- Krensky holds a BA from Colby College, a master's from the London School of Economics, and an MBA from Columbia. ([Discovery Americas — Team (Harry Krensky)](https://www.discoveryamericas.com/people))
+- Harry Krensky is a partner at Discovery Americas. ([Discovery Americas: A la caza del rendimiento — Revista Fortuna](https://revistafortuna.com.mx/2010/10/28/discovery-americas-a-la-caza-del-rendimiento/), 2010-10-28)
+- Krensky was a founding partner of Atlas Discovery Capital in White Plains and a 1985 Colby graduate. ([Harry Krensky of Bedford Corners Named Colby College Trustee](http://readme.readmedia.com/Harry-Krensky-of-Bedford-Corners-Named-Colby-College-Trustee/983328))
+- Krensky founded and is managing partner of the Mexican private equity funds Discovery Americas I and II. ([Harry Krensky of Bedford Corners Named Colby College Trustee](http://readme.readmedia.com/Harry-Krensky-of-Bedford-Corners-Named-Colby-College-Trustee/983328))
+- Krensky was previously a director and senior portfolio manager at Deutsche Bank, where he founded and managed the DB New World Fund. ([Harry Krensky of Bedford Corners Named Colby College Trustee](http://readme.readmedia.com/Harry-Krensky-of-Bedford-Corners-Named-Colby-College-Trustee/983328))
+- Krensky served as a director in the emerging markets group at Bear Stearns. ([Harry Krensky of Bedford Corners Named Colby College Trustee](http://readme.readmedia.com/Harry-Krensky-of-Bedford-Corners-Named-Colby-College-Trustee/983328))
+- Krensky majored in government at Colby and holds a master's from the London School of Economics and an M.B.A. from Columbia University. ([Harry Krensky of Bedford Corners Named Colby College Trustee](http://readme.readmedia.com/Harry-Krensky-of-Bedford-Corners-Named-Colby-College-Trustee/983328))
+- Jasjit S. Rekhi is named as a director of Sanoor Capital Offshore Ltd. ([Form ADV — Sanoor Capital Management](https://reports.adviserinfo.sec.gov/reports/ADV/282590/PDF/282590.pdf))
+- Jasjit Rekhi is listed as a general partner, manager, trustee or director of Sanoor Capital Offshore Ltd., the firm he founded after leaving Discovery. ([Form ADV — Sanoor Capital Management](https://reports.adviserinfo.sec.gov/reports/ADV/282590/PDF/282590.pdf))
+- Jasjit S. Rekhi is named as a General Partner, Manager, Trustee or Director of Sanoor Capital Offshore Ltd. ([Form ADV — Sanoor Capital Management](https://reports.adviserinfo.sec.gov/reports/ADV/282590/PDF/282590.pdf))
+- Jasjit Singh Rekhi has been Chief Investment Officer of Sanoor Capital since October 2015. ([Form ADV — Sanoor Capital Management](https://reports.adviserinfo.sec.gov/reports/ADV/282590/PDF/282590.pdf))
+- For the last 25 years he has gotten up at 3:00 a.m. for the close of Asia and open of Europe. ([A World of Opportunity: Rob Citrone's Best Ideas — Goldman Sachs...](https://www.goldmansachs.com/pdfs/insights/goldman-sachs-exchanges/a-world-of-opportunity-rob-citrones-best-ideas/transcript.pdf), 2025-05)
+- His short of the Thai Baht made over USD 2 billion and drove a 70% gain in 1997. ([Rob Citrone — Discovery: Macro Stock-Picker Giant (The Hedge Fund...](https://thehedgefundjournal.com/50-giants/rob-citrone-discovery-macro-stock-picker-giant/))
+- During the 2015 Swiss franc de-pegging he limited losses to 1.5%. ([Rob Citrone — Discovery: Macro Stock-Picker Giant (The Hedge Fund...](https://thehedgefundjournal.com/50-giants/rob-citrone-discovery-macro-stock-picker-giant/))
+- The 2017-2019 period was a larger and longer setback for the firm. ([Rob Citrone — Discovery: Macro Stock-Picker Giant (The Hedge Fund...](https://thehedgefundjournal.com/50-giants/rob-citrone-discovery-macro-stock-picker-giant/))
+- Citrone was an external manager for George Soros's Quantum Fund. ([Rob Citrone — Discovery: Macro Stock-Picker Giant (The Hedge Fund...](https://thehedgefundjournal.com/50-giants/rob-citrone-discovery-macro-stock-picker-giant/))
+- Rob Citrone is the founder of Discovery Capital Management, which manages about $3 billion. ([A World of Opportunity: Rob Citrone's Best Ideas — Goldman Sachs...](https://www.goldmansachs.com/pdfs/insights/goldman-sachs-exchanges/a-world-of-opportunity-rob-citrones-best-ideas/transcript.pdf), 2025-05)
+- Discovery focuses on macro investing with a focus on emerging markets and returned about 50% in 2023 and 2024. ([A World of Opportunity: Rob Citrone's Best Ideas — Goldman Sachs...](https://www.goldmansachs.com/pdfs/insights/goldman-sachs-exchanges/a-world-of-opportunity-rob-citrones-best-ideas/transcript.pdf), 2025-05)
+- He has combined top-down and bottom-up investing for 26 years at Discovery. ([A World of Opportunity: Rob Citrone's Best Ideas — Goldman Sachs...](https://www.goldmansachs.com/pdfs/insights/goldman-sachs-exchanges/a-world-of-opportunity-rob-citrones-best-ideas/transcript.pdf), 2025-05)
+- Discovery made over a billion dollars long dollar-yen in 2013. ([A World of Opportunity: Rob Citrone's Best Ideas — Goldman Sachs...](https://www.goldmansachs.com/pdfs/insights/goldman-sachs-exchanges/a-world-of-opportunity-rob-citrones-best-ideas/transcript.pdf), 2025-05)
+- Over the last two years the fund compounded about 120% while holding net 10% equity exposure on average. ([A World of Opportunity: Rob Citrone's Best Ideas — Goldman Sachs...](https://www.goldmansachs.com/pdfs/insights/goldman-sachs-exchanges/a-world-of-opportunity-rob-citrones-best-ideas/transcript.pdf), 2025-05)
+- Citrone is the sole risk-taker and manages all of the firm's capital. ([Rob Citrone — Discovery: Macro Stock-Picker Giant (The Hedge Fund...](https://thehedgefundjournal.com/50-giants/rob-citrone-discovery-macro-stock-picker-giant/))
+- The firm launched in 1999, seeded with USD 5 million of Citrone's own money, and net returns have beaten the S&P 500 by about 4 points a year. ([Rob Citrone — Discovery: Macro Stock-Picker Giant (The Hedge Fund...](https://thehedgefundjournal.com/50-giants/rob-citrone-discovery-macro-stock-picker-giant/))
+- In 2007 the fund made profits of around 75%. ([Rob Citrone — Discovery: Macro Stock-Picker Giant (The Hedge Fund...](https://thehedgefundjournal.com/50-giants/rob-citrone-discovery-macro-stock-picker-giant/))
+- In 2009 the portfolio was up every month, delivering a 75% gross return. ([Rob Citrone — Discovery: Macro Stock-Picker Giant (The Hedge Fund...](https://thehedgefundjournal.com/50-giants/rob-citrone-discovery-macro-stock-picker-giant/))
+- Assets were around USD 3 billion in August 2025 with optimal capacity seen at USD 4-5 billion. ([Rob Citrone — Discovery: Macro Stock-Picker Giant (The Hedge Fund...](https://thehedgefundjournal.com/50-giants/rob-citrone-discovery-macro-stock-picker-giant/))
+- Most staff are based in Connecticut and the main office is an old factory in Norwalk. ([Rob Citrone — Discovery: Macro Stock-Picker Giant (The Hedge Fund...](https://thehedgefundjournal.com/50-giants/rob-citrone-discovery-macro-stock-picker-giant/))
+- Citrone is founder and portfolio manager of Discovery Capital, a global macro firm he launched in 1999. ([Thematic Investors: A Front Row Macro Investing Seat to the World...](https://www.vidrio.com/blog/thematic-investors-a-front-row-macro-investing-seat-with-rob-citrone), 2026)
+- Nigeria is described as a roughly 6.5% performance contributor to Discovery's fund. ([Thematic Investors: A Front Row Macro Investing Seat to the World...](https://www.vidrio.com/blog/thematic-investors-a-front-row-macro-investing-seat-with-rob-citrone), 2026)
+- In 1999 he co-founded Discovery Capital Management. ([Robert Citrone — Wikipedia](https://en.wikipedia.org/wiki/Robert_Citrone))
+- Sanoor Capital Management is a hedge fund manager based in Greenwich, Connecticut. ([Sanoor Capital Management — Preqin hedge fund manager profile...](https://www.preqin.com/data/profile/fund-manager/sanoor-capital-management/183036))
+- Sanoor ran three long/short equity hedge funds, all now liquidated. ([Sanoor Capital Management — Preqin hedge fund manager profile...](https://www.preqin.com/data/profile/fund-manager/sanoor-capital-management/183036))
+- Robert Citrone founded Discovery Capital Management, which has been active since 1999. ([List of Tiger Cubs (finance) — Wikipedia (Citrone,...](https://en.wikipedia.org/wiki/List_of_Tiger_Cubs_(finance)))
+- Before Discovery Americas, Krensky was a founder and managing partner of Discovery Capital Management and Atlas Capital Management, and founder and lead portfolio manager of the Deutsche Bank emerging market hedge fund. ([Discovery Americas — Team (Harry Krensky)](https://www.discoveryamericas.com/people))
+- Sanoor Capital Management manages about $406,991,223 in regulatory assets, all discretionary across 3 accounts. ([Form ADV — Sanoor Capital Management](https://reports.adviserinfo.sec.gov/reports/ADV/282590/PDF/282590.pdf))
+- Sanoor Capital's master fund is a hedge fund with roughly $406,991,223 gross asset value and about 25 beneficial owners. ([Form ADV — Sanoor Capital Management](https://reports.adviserinfo.sec.gov/reports/ADV/282590/PDF/282590.pdf))
+- About 87% of the Sanoor Capital private fund is beneficially owned by non-United States persons. ([Form ADV — Sanoor Capital Management](https://reports.adviserinfo.sec.gov/reports/ADV/282590/PDF/282590.pdf))
+
+## Sources
+
+1. [A World of Opportunity: Rob Citrone's Best Ideas — Goldman Sachs...](https://www.goldmansachs.com/pdfs/insights/goldman-sachs-exchanges/a-world-of-opportunity-rob-citrones-best-ideas/transcript.pdf), transcript, 2025-05
+2. [Rob Citrone — Discovery: Macro Stock-Picker Giant (The Hedge Fund...](https://thehedgefundjournal.com/50-giants/rob-citrone-discovery-macro-stock-picker-giant/), article, unknown
+3. [Thematic Investors: A Front Row Macro Investing Seat to the World...](https://www.vidrio.com/blog/thematic-investors-a-front-row-macro-investing-seat-with-rob-citrone), interview, 2026
+4. [Robert Citrone — Wikipedia](https://en.wikipedia.org/wiki/Robert_Citrone), article, unknown
+5. [The Words of the Tiger — Julian Robertson Speaks (includes Citrone...](https://www.catawba.edu/news/all-news/archives/the-words-of-the-tiger-a-julian-robertson-speaks/), article, unknown
+6. [Sanoor Capital Management — Preqin hedge fund manager profile...](https://www.preqin.com/data/profile/fund-manager/sanoor-capital-management/183036), article, unknown
+7. [List of Tiger Cubs (finance) — Wikipedia (Citrone,...](https://en.wikipedia.org/wiki/List_of_Tiger_Cubs_(finance)), article, unknown
+8. [Discovery Capital Management, LLC — SEC Form ADV (PDF)](https://reports.adviserinfo.sec.gov/reports/ADV/288040/PDF/288040.pdf), filing, 2026-03
+9. [Discovery Americas — Team (Harry Krensky)](https://www.discoveryamericas.com/people), firm, unknown
+10. [Forum: Investment & Finance — The Business Year (Mexico)](https://thebusinessyear.com/interview/forum-investment-finance-mexico-2024/), interview, 2024
+11. [Discovery Americas: A la caza del rendimiento — Revista Fortuna](https://revistafortuna.com.mx/2010/10/28/discovery-americas-a-la-caza-del-rendimiento/), article, 2010-10-28
+12. [Harry Krensky of Bedford Corners Named Colby College Trustee](http://readme.readmedia.com/Harry-Krensky-of-Bedford-Corners-Named-Colby-College-Trustee/983328), article, unknown
+13. [Form ADV — Sanoor Capital Management](https://reports.adviserinfo.sec.gov/reports/ADV/282590/PDF/282590.pdf), filing, unknown
+14. [Sanoor Capital Management LP — Hedge Fund Database](https://hedgefunddb.com/Home/FundDetails/801-107526/SANOOR-CAPITAL-MANAGEMENT-LP), firm, unknown
+15. [Monolit Capital Management LP — Fund and Executive Details](https://privatefunddata.com/fund-companies/monolit-capital-management-lp/), filing, unknown

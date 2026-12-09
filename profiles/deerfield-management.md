@@ -1,99 +1,281 @@
-# Deerfield Management
+# Deerfield Management: quotes and facts
 
-Deerfield Management is a New York–based investment firm dedicated to healthcare. Its own description of its mission is "Advancing healthcare® through investment, intelligence, and philanthropy. We aim to cure disease, improve quality of life, and reduce the cost of care" ([deerfield.com/about](https://deerfield.com/about)). It is "considered to be one of the largest dedicated healthcare investment firms in the world" ([Wikipedia](https://en.wikipedia.org/wiki/Deerfield_Management)), investing across public equities, private structured financings, and venture creation, and is one of the "Tiger Cubs" funds.
+## James E. Flynn, Managing Partner & CEO, lead portfolio manager/CIO (joined 2000, leading the firm since 2005)
 
-## Founder and firm origins
+**Background**, [LEADERS Interview with James Flynn, Managing Partner, Deerfield](https://www.leadersmag.com/issues/2022.3_Jul/Purpose/LEADERS_James_Flynn_Deerfield.html), 2022-07
 
-The firm was founded by Arnold H. Snider III. Deerfield's own site dates its launch to 1994; Snider's obituary states "In 1993, he founded Deerfield Management Company, which specialized in healthcare equities" ([towntopics.com](https://www.towntopics.com/wordpress/2014/02/06/obituaries-2514/)). Wikipedia records that "Deerfield was founded in 1994 by Arnold Snider with $17 million in equity" ([Wikipedia](https://en.wikipedia.org/wiki/Deerfield_Management)). The sources differ on the year; the firm and Wikipedia use 1994, the obituaries 1993.
+> The point is that if we went back to when I began my career in the late 1980s, everything was siloed. Today, it is all integrated and, in the future, it will be even more integrated so part of the purpose of this building is to integrate all of the different components of care to get to the future, because the future offers much better and much cheaper care.
 
-The Tiger Management link runs through Snider directly. Before asset management he was "a financial analyst specializing in pharmaceuticals at Kidder Peabody," where he "established and led a recognized team of health care analysts, served as Head of the Healthcare Research Group as Managing Director," and was "selected to the Institutional Investor All-America Research Team in 1986 and 1987" ([towntopics.com](https://www.towntopics.com/wordpress/2014/02/06/obituaries-2514/)). He then "moved to the field of asset management in 1988 when he joined Tiger Management, bringing his business acumen and deep knowledge of the pharmaceutical industry to his oversight of the firm's global healthcare investments" ([towntopics.com](https://www.towntopics.com/wordpress/2014/02/06/obituaries-2514/)). Wikipedia summarizes that "Snider was previously a pharmaceutical analyst for Kidder Peabody and then a managing director at Tiger Management," and describes Deerfield as one of "the Tiger Cubs funds founded by former Tiger Management employees" ([Wikipedia](https://en.wikipedia.org/wiki/Deerfield_Management)). "In 2005, Snider formally retired from Deerfield" ([Wikipedia](https://en.wikipedia.org/wiki/Deerfield_Management)).
+**Background**, [Imagining the New Frontier of Health Care Research on Park Avenue...](https://commercialobserver.com/2020/02/jim-flynn-deerfield-345-park-avenue-south-medical-research/), 2020-02
 
-## The founder's story: early life, education, influences, legacy
+> Small pharma. I went to University of Michigan, did some science and economics, came to New York, had no idea what I wanted to do, like most people that age, and just wanted to get into a business where I could understand things a little bit better. I interviewed with the Federal Reserve and I interviewed with consulting firms and investment banks, and I ended up really hitting it off with a guy who was the biotechnology analyst in the research group at Kidder Peabody, an investment bank.
 
-Snider graduated from Davidson College in 1966, where he was a member of Pi Kappa Alpha, worked on the *Quips and Cranks* staff and in Student Government, and was recognized in Omicron Delta Epsilon, Omicron Delta Kappa, and "Who's Who Among Students in American Universities and Colleges," and "Received ROTC Commission" ([inmemoriam.davidson.edu](https://inmemoriam.davidson.edu/2014/01/arnold-snider-66/)). "He received an M.B.A. from the Darden School of Business at the University of Virginia and later served two years in the U.S. Army" ([inmemoriam.davidson.edu](https://inmemoriam.davidson.edu/2014/01/arnold-snider-66/)). His twin brother was Britt Snider '66; "Snider is survived by his twin brother Britt '66, his wife, Kit, daughter, Sarah, son, Ned, and three grandchildren" ([inmemoriam.davidson.edu](https://inmemoriam.davidson.edu/2014/01/arnold-snider-66/)).
+**Background**, [Imagining the New Frontier of Health Care Research on Park Avenue...](https://commercialobserver.com/2020/02/jim-flynn-deerfield-345-park-avenue-south-medical-research/), 2020-02
 
-He joined Tiger Management in 1988 ([towntopics.com](https://www.towntopics.com/wordpress/2014/02/06/obituaries-2514/)). As a philanthropist, "In 2005, Snider served on the Davidson College Board of Trustees," he co-founded "with Kit, in honor of her mother, the Mary Kirkland Center for Lupus Research at Hospital for Special Surgery," and "served as vice chairman of the board of the Christopher and Dana Reeve Foundation" ([inmemoriam.davidson.edu](https://inmemoriam.davidson.edu/2014/01/arnold-snider-66/)). He died "Jan. 3 in New York City after being diagnosed in September with a rare and aggressive form of soft-tissue sarcoma" ([inmemoriam.davidson.edu](https://inmemoriam.davidson.edu/2014/01/arnold-snider-66/)).
+> And so I worked as an assistant for him for a while and then Kidder promoted me to being an investment analyst there and that sort of cast the die so to speak in terms of what I became more specialized at, which was health care investment. But I did feel like a little bit of a pretender to the throne since I was opining on businesses and never worked in one.
 
-## Current investment leadership
+**Background**, [Imagining the New Frontier of Health Care Research on Park Avenue...](https://commercialobserver.com/2020/02/jim-flynn-deerfield-345-park-avenue-south-medical-research/), 2020-02
 
-Deerfield is led as a partnership rather than through a single titled Chief Investment Officer; the senior investment authority sits with the Managing Partner and the "Portfolio Oversight" team. (The firm does have a "CIO," but the title denotes its Chief Information Officer, who runs the data and technology arm — see Stock selection and investment process below.)
+> The guy who started Deerfield actually was at Kidder Peabody and I knew him from there. He gave me a call and said, ‘Do you want to come here?’ and I really didn’t want to go to an investment firm. But I really liked him. I wasn’t quite sure what I wanted to do [but] I said, ‘Okay.’
 
-### Jim Flynn — Managing Partner (Portfolio Oversight)
+**How they think**, [LEADERS Interview with James Flynn, Managing Partner, Deerfield](https://www.leadersmag.com/issues/2022.3_Jul/Purpose/LEADERS_James_Flynn_Deerfield.html), 2022-07
 
-Flynn is the firm's leader. He "is the Managing Partner of Deerfield. He joined Deerfield in 2000 and is responsible for the management of the Firm" ([deerfield.com/team/jim-flynn](https://deerfield.com/team/jim-flynn)). An outside bio adds that he "joined Deerfield in 2000, focusing on pharmaceutical companies and gradually assuming broader responsibility throughout the firm. In 2004 Jim began co-managing the firm with Deerfield's founder, Arnold Snider. Upon Arnie's retirement in 2005, Jim assumed his current role overseeing Deerfield's investment activities as well as the management of the firm" ([investforkidschicago.org](https://investforkidschicago.org/speakers/james-e-flynn/)).
+> I think a lot of investment people are in the guru business, thinking they are the smartest and know what is best and where the market is going – that is not actually a business. You have to think about it as a business, and businesses need to evolve to maintain a margin. If you have the exact same business model with many more competitors, either your margin goes away or you need to innovate in some way. We have always tried to ask what tools we can apply to do things differently or better, including our new building in New York City.
 
-His career path before Deerfield, in the firm's words: "Before joining Deerfield, Jim was an analyst at Furman Selz, covering pharmaceutical and medical device companies. Prior to that, he served as Vice President of Corporate Development of Alpharma Inc.... Jim began his career in healthcare investing at Kidder, Peabody & Co., where he ultimately served as a senior analyst covering the specialty pharmaceutical industry" ([deerfield.com/team/jim-flynn](https://deerfield.com/team/jim-flynn)). The investforkids bio dates these roles: "a top ranked analyst at Furman Selz from 1996 to 2000," "from 1993 to 1996 as Vice President of Corporate Development of Alpharma Inc.," and "from 1988 to 1993 at Kidder, Peabody & Co." ([investforkidschicago.org](https://investforkidschicago.org/speakers/james-e-flynn/)). He "holds a B.S. in Cellular and Molecular Biology and Economics from the University of Michigan and a M.S. in Biotechnology from Johns Hopkins University" ([deerfield.com/team/jim-flynn](https://deerfield.com/team/jim-flynn)). He "is a member of the Board of Trustees of the New York Academy of Medicine and is a member of the University of Michigan Life Sciences Institute Leadership Council" ([deerfield.com/team/jim-flynn](https://deerfield.com/team/jim-flynn)); the investforkids bio also lists service on the board of the Mount Sinai Health System ([investforkidschicago.org](https://investforkidschicago.org/speakers/james-e-flynn/)).
+**How they think**, [LEADERS Interview with James Flynn, Managing Partner, Deerfield](https://www.leadersmag.com/issues/2022.3_Jul/Purpose/LEADERS_James_Flynn_Deerfield.html), 2022-07
 
-Under his leadership, "Deerfield has built deep healthcare information expertise through Deerfield Intelligence; expanded its investment capabilities to include venture and private structured financings; established the Deerfield Foundation to contribute toward the health and welfare of disadvantaged children; created Deerfield Discovery and Development, LLC, which organizes Deerfield's discovery research efforts; and founded Cure, a healthcare innovation center at 345 Park Avenue South in New York City" ([deerfield.com/team/jim-flynn](https://deerfield.com/team/jim-flynn)).
+> I could not see being in a financial business for only financial reasons being fulfilling at the end of the day, and if you think about healthcare, while the for-profit part is going to take care of a lot of the challenges, there are still a lot of areas that do not lend themselves to the for-profit model.
 
-Flynn in his own words on what shaped him: "My dad was a physicist and scientific thinking was always very prevalent in my household. My mom was a social worker, so human welfare was always a strong topic" ([spoken.md](https://spoken.md/episode/jim-flynn-building-a-healthcare-investment-platform-1000772334093)). On his entry to the field: "I ended up meeting a guy who became my mentor at Kidder Peabody, who was a biotechnology and pharmaceutical analyst" ([spoken.md](https://spoken.md/episode/jim-flynn-building-a-healthcare-investment-platform-1000772334093)).
+**How they think**, [LEADERS Interview with James Flynn, Managing Partner, Deerfield](https://www.leadersmag.com/issues/2022.3_Jul/Purpose/LEADERS_James_Flynn_Deerfield.html), 2022-07
 
-### Portfolio Oversight team
+> It is easy to be optimistic in healthcare right now because every disease is a finite puzzle with a finite number of pieces, and every day people are turning pieces over and the more you can see the picture, the faster the puzzle gets put together.
 
-Alongside Flynn, the Portfolio Oversight team is "Brian Bizoza, M.D. – Partner," "Andrew ElBardissi, M.D. – Partner," and "Katherine Lazar – Principal, Investment Strategy" ([deerfield.com/teams/portfolio-oversight](https://deerfield.com/teams/portfolio-oversight)). On the firm directory, ElBardissi is tagged to "Medical Technologies, Portfolio Oversight, Private Investment Process Oversight" and Bizoza to "Therapeutics, Portfolio Oversight" ([deerfield.com/team](https://deerfield.com/team)).
+**How they think**, [Deerfield's Jim Flynn on CRISPR, and that $550M new fund](https://medcitynews.com/2015/07/deerfield-management-crispr/), 2015-07
 
-### Sector partners and portfolio managers
+> What we're seeing in that: You really do have the ability to take diseases where people either die or have very significant morbidity, and correct that,
 
-Investment leadership is organized by sector team.
+**How they think**, [Deerfield's Jim Flynn on CRISPR, and that $550M new fund](https://medcitynews.com/2015/07/deerfield-management-crispr/), 2015-07
 
-Therapeutics partners are "Konstantinos Aprilakis, M.D.," "Nicholas Bishop, Ph.D.," "Brian Bizoza, M.D.," "Anne Daub," "Jason Fuller, Ph.D.," "Howard Furst, M.D.," "Jonathan Leff," "William Slattery," and "Cameron Wheeler, Ph.D.," along with "Frank Nestle, M.D. – Partner and Chief Executive Officer, 3DC" ([deerfield.com/teams/therapeutics](https://deerfield.com/teams/therapeutics)).
+> This will progress to things like gene editing – another area of tech that's evolving extremely quickly right now.
 
-Medical Technologies partners are "Andrew ElBardissi, M.D." and "Abraham Kometz, M.D." ([deerfield.com/teams/medical-technologies](https://deerfield.com/teams/medical-technologies)).
+**How they think**, [Deerfield's Jim Flynn on CRISPR, and that $550M new fund](https://medcitynews.com/2015/07/deerfield-management-crispr/), 2015-07
 
-Healthcare Services partners are "Leslie Henshaw," "Timothy Leahy," and "Vincent Mellet," with Operating Partners "Julian Harris, M.D." and "Richard Rubino" ([deerfield.com/teams/healthcare-services](https://deerfield.com/teams/healthcare-services)).
+> These things are really exciting, and are going to start coming to market soon,
 
-Public Structured Finance partners are "Sumner Anderson," "Elliot Press," and "Terence Fox-Karnal – Partner and Head Equity Linked and Credit Trader," with "David Greenwald, Ph.D. – Managing Director" ([deerfield.com/teams/public-structured-finance](https://deerfield.com/teams/public-structured-finance)).
+**How they think**, [Deerfield's Jim Flynn on CRISPR, and that $550M new fund](https://medcitynews.com/2015/07/deerfield-management-crispr/), 2015-07
 
-Business operations partners include "Lawrence Atinsky – Partner, Business Operations, Legal and Compliance," "Karen Heidelberger – Partner and Chief Partnerships Officer," and "Jonathan Isler – Partner and Chief Financial Officer, Funds" ([deerfield.com/team](https://deerfield.com/team)).
+> In the next year or two, you're going to see a much more visible role and profile for CRISPR products being developed.
 
-Steven Hochberg has been an Operating Partner at Deerfield Management on the private side and is co-founder of Triatomic Capital ([signal.nfx.com](https://signal.nfx.com/investors/steven-hochberg)).
+**How they think**, [Imagining the New Frontier of Health Care Research on Park Avenue...](https://commercialobserver.com/2020/02/jim-flynn-deerfield-345-park-avenue-south-medical-research/), 2020-02
 
-## Investment style and philosophy
+> I think a lot of life science infrastructure buildings are kind of—they’re buildings and the objective is to rent. Our objective as an investment firm is not to lease; it is to produce things that actually work with, will help the funds.
 
-In the firm's own words, "Collaboration, intellectual curiosity, and pragmatism drive Deerfield's approach" ([deerfield.com/about](https://deerfield.com/about)), and it aims to "connect people, capital, ideas, and technology in new and often unexpected ways" ([deerfield.com/what-we-do](https://deerfield.com/what-we-do)).
+**How they think**, [Imagining the New Frontier of Health Care Research on Park Avenue...](https://commercialobserver.com/2020/02/jim-flynn-deerfield-345-park-avenue-south-medical-research/), 2020-02
 
-Flynn frames the firm's evolution as a mission: "We have spent the past 20 years on a journey to take the roots and foundation of Deerfield and evolve into an integrated, diversified organization which we believe is fundamentally advancing healthcare through supporting both for-profit as well as not-for-profit work" ([leadersmag.com](https://www.leadersmag.com/issues/2022.3_Jul/Purpose/LEADERS_James_Flynn_Deerfield.html)). On the economic logic he applies to businesses: "If you have the exact same business model with many more competitors, either your margin goes away or you need to innovate in some way" ([leadersmag.com](https://www.leadersmag.com/issues/2022.3_Jul/Purpose/LEADERS_James_Flynn_Deerfield.html)). On the sector thesis: "Healthcare is converging – even if you are developing a drug or a device, someone has to pay for it, someone has to prescribe it, someone has to take it" ([leadersmag.com](https://www.leadersmag.com/issues/2022.3_Jul/Purpose/LEADERS_James_Flynn_Deerfield.html)). On the distinctive not-for-profit arm: "The not-for-profit element makes us a particularly interesting partner for academic institutions" ([medcitynews.com](https://medcitynews.com/2015/07/deerfield-management-crispr/)).
+> Two years later, he said, ‘I’m going to retire, I’d like you to run Deerfield.’ I didn’t really want to run Deerfield, because Deerfield was mostly focused on public investment. And I just didn’t think that was very valuable.
 
-A recurring theme in Flynn's thinking is "the importance of probabilistic thinking" and reducing analytical bias in the investment process, applied across a portfolio that spans public markets, private investments, venture creation, drug development, data science, and philanthropy ([Value Investing with Legends](https://podcasts.apple.com/us/podcast/jim-flynn-building-a-healthcare-investment-platform/id1459993408?i=1000772334093)).
+**How they think**, [James Flynn - Commercial Observer Power Series profile](https://commercialobserver.com/power-series/player/james-flynn/)
 
-## Stock selection and investment process
+> This is a time where there's going to be breakthrough cures for all kinds of diseases, and there's a huge investment in early stage biotechnology research right now,
 
-Deerfield is "primarily interested in therapeutics, medical devices, and healthcare services" and supports "a diverse portfolio of more than two hundred private and public investments" ([deerfield.com/what-we-do](https://deerfield.com/what-we-do)). On the private and structured side, its infrastructure can "acquire, transform, mature, and integrate development-stage and commercial assets prior to or in preparation for a corporate acquisition" ([deerfield.com/what-we-do](https://deerfield.com/what-we-do)).
+**How they think**, [James Flynn - Commercial Observer Power Series profile](https://commercialobserver.com/power-series/player/james-flynn/)
 
-A core input to selection is proprietary healthcare research and data science through Deerfield Intelligence, "the data, technology, and AI arm of Deerfield" ([deerfield.com/what-we-do/intelligence](https://deerfield.com/what-we-do/intelligence)). Its team is "working to develop advanced data models to uncover differentiated investment insights, surface unmet needs in healthcare, and power new product and company creation," and aims to "identify, build, and deploy cutting-edge AI products that solve high-impact problems at the intersection of data, medicine, software, and capital" ([deerfield.com/what-we-do/intelligence](https://deerfield.com/what-we-do/intelligence)). This arm is led by Chief Information Officer Mark Michalski, M.D., who joined in 2025; announcing the hire, Flynn said "Software is changing our ability to understand data, drive organizational efficiency, and, within healthcare, improve patient care" ([prnewswire.com](https://www.prnewswire.com/news-releases/deerfield-management-welcomes-mark-michalski-md-as-chief-information-officer-302433721.html)). Michalski was previously chief executive of Ascertain and is a board-certified radiologist ([prnewswire.com](https://www.prnewswire.com/news-releases/deerfield-management-welcomes-mark-michalski-md-as-chief-information-officer-302433721.html)).
+> But there are more ideas than there are labs.
 
-On venture creation, Flynn has described a deliberate scaling of company formation: "That's why we opened this fund: To meaningfully increase the amount of companies we start," with investments ranging from a half-million dollars up to roughly $50 million depending on a startup's needs, in connection with a then-new $550 million healthcare fund ([medcitynews.com](https://medcitynews.com/2015/07/deerfield-management-crispr/)). Of that fund's targets he said, "You really do have the ability to take diseases where people either die or have very significant morbidity, and correct that" ([medcitynews.com](https://medcitynews.com/2015/07/deerfield-management-crispr/)).
+**Mistakes and lessons**, [Imagining the New Frontier of Health Care Research on Park Avenue...](https://commercialobserver.com/2020/02/jim-flynn-deerfield-345-park-avenue-south-medical-research/), 2020-02
 
-## Lessons and advice
+> That’s why I went and became VP of corporate development for like a 2,000-employee pharma company. That’s kind of small pharma, but there’s enough to sink your teeth into. I did that for a while and then came back and felt a little bit more educated about what businesses actually do and how they actually do it.
 
-Flynn's test for the people he backs and hires is simple and often repeated: "People need to have two things: they have to be competent, and they have to care" ([leadersmag.com](https://www.leadersmag.com/issues/2022.3_Jul/Purpose/LEADERS_James_Flynn_Deerfield.html)). His broader discipline is an emphasis on probabilistic thinking and on reducing analytical bias in the investment process ([Value Investing with Legends](https://podcasts.apple.com/us/podcast/jim-flynn-building-a-healthcare-investment-platform/id1459993408?i=1000772334093)). His caution on competitive erosion of returns — that with "many more competitors, either your margin goes away or you need to innovate in some way" — functions as a warning against static theses ([leadersmag.com](https://www.leadersmag.com/issues/2022.3_Jul/Purpose/LEADERS_James_Flynn_Deerfield.html)).
+**The firm**, [LEADERS Interview with James Flynn, Managing Partner, Deerfield](https://www.leadersmag.com/issues/2022.3_Jul/Purpose/LEADERS_James_Flynn_Deerfield.html), 2022-07
 
-In 2017 Deerfield settled an SEC matter arising from its use of political-intelligence research. The firm "failed to establish, maintain, and enforce policies and procedures reasonably designed to prevent the misuse of material, nonpublic information" over the period "From at least May 2012 to November 2013," and paid more than $4.6 million — disgorgement of $714,110, prejudgment interest of $97,585, and a civil money penalty of $3,946,267 — consenting to the order without admitting or denying the findings ([securitieslawyer101.com](https://www.securitieslawyer101.com/2017/08/30/deerfield-settle-charges/)). The matter concerned the firm's reliance on consultants and research firms that specialized in providing "political intelligence" about upcoming legislative and regulatory action, including decisions at the Centers for Medicare and Medicaid Services ([securitieslawyer101.com](https://www.securitieslawyer101.com/2017/08/30/deerfield-settle-charges/); [jdsupra.com](https://www.jdsupra.com/legalnews/adviser-settles-with-sec-over-insider-38564/)).
+> Deerfield was founded in 1994 by a small, collegial group of very senior people who had been leaders in the industry and specialized in healthcare. They had started the firm because they felt it would be fun and meaningful, and had planned to retire in three years. Most of them did, in fact, retire after three years and I replaced one of them. Deerfield became a successful firm with an enjoyable culture to work at, and we had several people who were interested and passionate about pursuing our mission to fundamentally advance healthcare. I took over the leadership of the firm in 2005.
 
-## Size and status
+**The firm**, [LEADERS Interview with James Flynn, Managing Partner, Deerfield](https://www.leadersmag.com/issues/2022.3_Jul/Purpose/LEADERS_James_Flynn_Deerfield.html), 2022-07
 
-Deerfield is active and operating as a large multi-strategy healthcare investment firm (not a family office). Its own site reports "over three decades of experience and over $16B under management," and the About page states "As of December 2025, the firm manages more than $16 billion in assets" ([deerfield.com/what-we-do](https://deerfield.com/what-we-do); [deerfield.com/about](https://deerfield.com/about)). Its most recent Form ADV reports regulatory assets under management of approximately $19.1 billion across 12 private-fund clients, per aggregators quoting the filing ([fundcensus.com](https://fundcensus.com/advisers/157876); [indyfin.com](https://indyfin.com/financial-advisor-firm/new-york/new-york/deerfield-management-157876/)). It is a registered investment adviser with the SEC under CRD #157876, registered since March 30, 2012 ([adviserinfo.sec.gov](https://adviserinfo.sec.gov/firm/summary/157876); [fintrx.com](https://fintrx.com/firms/firm/deerfield-management-company-157876)). For earlier reference, Wikipedia cites "US$15 billion (March 2023)" and a staff of "175 (March 2023)" ([Wikipedia](https://en.wikipedia.org/wiki/Deerfield_Management)). The firm is located at 345 Park Avenue South in New York City, home to its Cure healthcare innovation center ([commercialobserver.com](https://commercialobserver.com/2020/02/jim-flynn-deerfield-345-park-avenue-south-medical-research/); [deerfield.com/team/jim-flynn](https://deerfield.com/team/jim-flynn)).
+> We have spent the past 20 years on a journey to take the roots and foundation of Deerfield and evolve into an integrated, diversified organization which we believe is fundamentally advancing healthcare through supporting both for-profit as well as not-for-profit work.
 
-## Publicly reported performance
+**The firm**, [LEADERS Interview with James Flynn, Managing Partner, Deerfield](https://www.leadersmag.com/issues/2022.3_Jul/Purpose/LEADERS_James_Flynn_Deerfield.html), 2022-07
 
-As a private firm Deerfield does not publish fund returns, and it did not return a call seeking comment for the main press account of its performance. Institutional Investor reported that the firm "has been profitable for at least the past five years, posting double-digit gains in four of them, including nearly 11 percent last year when broad equity indexes finished in the red," referring to 2018, and noted that "Deerfield did not return a call seeking comment" ([Institutional Investor](https://www.institutionalinvestor.com/article/b1d7hrkxb9sfnk/Deerfield-Posts-Another-Double-Digit-Gain-in-2018); [Wikipedia](https://en.wikipedia.org/wiki/Deerfield_Management)).
+> For me, when attracting new talent, people need to have two things: they have to be competent, and they have to care. If those two things are true, you can start anywhere and move ahead because you make observations over time about what you can do better – if you care, you adapt, and if you’re competent, you succeed. We focus on building a culture with people who care about improvement and doing things the best they can, and who are capable of doing that. If you are constantly elevating in lots of different ways, you actually get somewhere.
 
-## Best primary sources
+**The firm**, [LEADERS Interview with James Flynn, Managing Partner, Deerfield](https://www.leadersmag.com/issues/2022.3_Jul/Purpose/LEADERS_James_Flynn_Deerfield.html), 2022-07
 
-- Value Investing with Legends (Columbia Business School), "Jim Flynn – Building a Healthcare Investment Platform Across Public, Private, and Venture," with Michael Mauboussin and Tano Santos — the most substantive Flynn interview on philosophy and process ([Apple Podcasts](https://podcasts.apple.com/us/podcast/jim-flynn-building-a-healthcare-investment-platform/id1459993408?i=1000772334093); partial transcript at [spoken.md](https://spoken.md/episode/jim-flynn-building-a-healthcare-investment-platform-1000772334093)).
-- LEADERS Magazine interview with James Flynn, July 2022 ([leadersmag.com](https://www.leadersmag.com/issues/2022.3_Jul/Purpose/LEADERS_James_Flynn_Deerfield.html)).
-- MedCity News, "Deerfield's Jim Flynn on CRISPR, and that $550M new fund," 2015 ([medcitynews.com](https://medcitynews.com/2015/07/deerfield-management-crispr/)).
-- Commercial Observer, "Imagining the New Frontier of Health Care Research on Park Avenue South," 2020 ([commercialobserver.com](https://commercialobserver.com/2020/02/jim-flynn-deerfield-345-park-avenue-south-medical-research/)).
-- Firm site: About, What We Do, Intelligence, and team pages ([deerfield.com/about](https://deerfield.com/about), [deerfield.com/what-we-do](https://deerfield.com/what-we-do), [deerfield.com/what-we-do/intelligence](https://deerfield.com/what-we-do/intelligence)).
-- SEC: Form ADV / IAPD record (CRD 157876) and the 2017 settlement order ([adviserinfo.sec.gov](https://adviserinfo.sec.gov/firm/summary/157876); [SEC order](https://www.sec.gov/files/litigation/admin/2017/ia-4749.pdf)).
-- Founder biography and obituaries: Davidson College In Memoriam ([inmemoriam.davidson.edu](https://inmemoriam.davidson.edu/2014/01/arnold-snider-66/)), Town Topics ([towntopics.com](https://www.towntopics.com/wordpress/2014/02/06/obituaries-2514/)).
+> Brand is important to attract good managers and good scientists. Deerfield is still not that well known in some innovation circles, but we are working hard to get our message out to the people it is important for us to reach.
 
-## Open questions
+**The firm**, [LEADERS Interview with James Flynn, Managing Partner, Deerfield](https://www.leadersmag.com/issues/2022.3_Jul/Purpose/LEADERS_James_Flynn_Deerfield.html), 2022-07
 
-- The full Value Investing with Legends transcript is paywalled beyond the opening minutes, so Flynn's detailed remarks on probabilistic thinking and analytical-bias reduction are drawn from the episode summary and partial transcript rather than quoted in full ([spoken.md](https://spoken.md/episode/jim-flynn-building-a-healthcare-investment-platform-1000772334093)).
-- The Town Topics obituary records that Snider "joined Tiger Management" in 1988 but does not name Julian Robertson; the earlier attribution of Tiger Management to Julian Robertson, which rested on that citation, was removed.
-- No book or reading recommendation could be attributed to Arnold Snider or to Jim Flynn; a "Torchlight List" of book recommendations circulating under the name "James Flynn" belongs to the intelligence researcher James R. Flynn, a different person.
-- The Salisbury Post obituary on Legacy.com returned a 403 and could not be read, so claims resting on it alone were removed: that Tiger Management was "formed by another Salisbury native, Julian Robertson," the shared Salisbury, North Carolina hometown, and the endowment of a "Kate Mills Snider Geropsychiatry Outreach Program" at Wake Forest Baptist Medical Center.
-- Snider's age at death ("68") was removed; the Davidson In Memoriam page states the death date and place but not his age.
-- Several Steven Hochberg details were removed as unsupported by the cited NFX profile (year of joining, structured-transaction focus, co-founding Ascent Biomedical Ventures, Harvard M.B.A. and University of Michigan degree, and a Mount Sinai vice-chairman role); the page lists him only as an Operating Partner at Deerfield and co-founder of Triatomic Capital.
-- The investforkids bio of Jim Flynn differs from the firm's own current bio on two minor points: it mentions only his University of Michigan B.S. (not the Johns Hopkins M.S.) and lists Mount Sinai Health System rather than the University of Michigan Life Sciences Institute Leadership Council among his board service. The deerfield.com page is the current primary source.
+> The building allows us to integrate the capabilities of innovators from academia, government, industry, and the not-for-profit sectors to tackle unmet needs in healthcare.
+
+**The firm**, [Deerfield's Jim Flynn on CRISPR, and that $550M new fund](https://medcitynews.com/2015/07/deerfield-management-crispr/), 2015-07
+
+> That's why we opened this fund: To meaningfully increase the amount of companies we start,
+
+**The firm**, [Deerfield's Jim Flynn on CRISPR, and that $550M new fund](https://medcitynews.com/2015/07/deerfield-management-crispr/), 2015-07
+
+> The not-for-profit element makes us a particularly interesting partner for academic institutions,
+
+**The firm**, [Imagining the New Frontier of Health Care Research on Park Avenue...](https://commercialobserver.com/2020/02/jim-flynn-deerfield-345-park-avenue-south-medical-research/), 2020-02
+
+> Our mission as a firm is to advance health care, and that means cure people of stuff.
+
+**The firm**, [Imagining the New Frontier of Health Care Research on Park Avenue...](https://commercialobserver.com/2020/02/jim-flynn-deerfield-345-park-avenue-south-medical-research/), 2020-02
+
+> The real question was, could we turn Deerfield into something that does something really valuable? So we started the foundation, we started the concept of investing in early stage technologies and creating new therapeutics and delivery systems, between what we can do in terms of inventing things that will really mattered to people’s health and filling in the cracks from the foundation.
+
+**The firm**, [James Flynn - Commercial Observer Power Series profile](https://commercialobserver.com/power-series/player/james-flynn/)
+
+> We're big investors in early-stage biotechnology companies, early-stage digital health companies and early-stage medical technology companies,
+
+## Alex Karnal, Partner, Managing Director & Co-Portfolio Manager (2005–2021); left to co-found Braidwell
+
+**Background**, [Brian Kreiter & Alex Karnal — Leadership Matters](https://www.leadershipmattersshow.com/episodes/alex-karnal-brian-kreiter)
+
+> I grew up in Bricktown, New Jersey, and my role models growing up were my parents. They were both just remarkable in so many ways.
+
+**Background**, [Brian Kreiter & Alex Karnal — Leadership Matters](https://www.leadershipmattersshow.com/episodes/alex-karnal-brian-kreiter)
+
+> Selling bread in a flea market, you learn really quickly — people always love a two-for-one deal. That works every time, all the time.
+
+**Background**, [Brian Kreiter & Alex Karnal — Leadership Matters](https://www.leadershipmattersshow.com/episodes/alex-karnal-brian-kreiter)
+
+> I was so fortunate — I was the first in my family to get to go to college, went to MIT. It was an incredible experience. I learned so much being there, both academically, but really more how to work together in pursuit of complex problems with the people around you.
+
+**Background**, [Brian Kreiter & Alex Karnal — Leadership Matters](https://www.leadershipmattersshow.com/episodes/alex-karnal-brian-kreiter)
+
+> Then, for me, I think the irony of what I so love today is that I ended up finding biotech and innovation and my passion to just absolutely crush disease because it was assigned to me at Merrill Lynch in my first job coming out of school. I'm grateful for that assignment. I never knew how it would progress, but it was a real pivot point for me.
+
+**Background**, [Brian Kreiter & Alex Karnal — Leadership Matters](https://www.leadershipmattersshow.com/episodes/alex-karnal-brian-kreiter)
+
+> Hopkins is where I finally got the chance to go to the level of depth that was required to deeply understand the science. I definitely needed some maturing over time. I think I was probably still a little bit on the immature zone when I was leaving college. But the combination of my time and the mentorship that I got from the folks at Merrill Lynch, my early days at Deerfield, and such an amazing academic environment that Jim Flynn had created there, led me to want to go back and pursue more knowledge and more depth.
+
+**Background**, [Biotech Investor Alex Karnal: GLP-1 Drugs Signal 'Trillion-Dollar...](https://finance.yahoo.com/sectors/healthcare/articles/biotech-investor-alex-karnal-glp-162429520.html), 2026-04
+
+> 2025 was probably the single most exciting year in my entire journey.
+
+**How they think**, [Brian Kreiter & Alex Karnal — Leadership Matters](https://www.leadershipmattersshow.com/episodes/alex-karnal-brian-kreiter)
+
+> Because we take an incredibly long-term perspective both in the formation of our partnership and in what we are trying to achieve, it allows us to stay focused on bringing service first, and figuring out what the opportunity is, or the return on that time is, slower and with a different timeline than maybe the increasingly more transactional world that we live in today.
+
+**How they think**, [Brian Kreiter & Alex Karnal — Leadership Matters](https://www.leadershipmattersshow.com/episodes/alex-karnal-brian-kreiter)
+
+> The more academic s around that, and all the amazing learners I had from my time at MIT, and then the incredible first opportunity at Merrill to actually go and test those skills and see how they're applied — and then all of a sudden, when the risk reward was not whether or not we sold the rocking chair that we bought for $20 for $200, but really life and death, all of a sudden the equation changed, and it became really inspiring and interesting. And then I just pushed all in.
+
+**How they think**, [Brian Kreiter & Alex Karnal — Leadership Matters](https://www.leadershipmattersshow.com/episodes/alex-karnal-brian-kreiter)
+
+> And alignment happens organically because we are intentionally choosing to spend our time and our capital focused on solving the biggest problems that face humankind, but not just because they're the biggest, but the biggest problems that then intersect with today having the tools, technologies, biological insights, etc., that lend that problem to actually being solvable today.
+
+**How they think**, [Brian Kreiter & Alex Karnal — Leadership Matters](https://www.leadershipmattersshow.com/episodes/alex-karnal-brian-kreiter)
+
+> There are plenty of problems that we wish we could solve, but that the science, the technology, the tools we have, have not yet advanced far enough. If we were to pursue those, yes, we would be solving big problems, but we'd be taking a lot of risk, and we might not produce a return. And so, looking at the intersection of what are the biggest problems that must be solved and can be solved today, and then aligning it with what is actually possible, gives us a chance to be advancing our mission, while working in a space where, if success is had, the returns will be quite significant, and doing well by our fiduciary responsibility.
+
+**How they think**, [Biotech Investor Alex Karnal: GLP-1 Drugs Signal 'Trillion-Dollar...](https://finance.yahoo.com/sectors/healthcare/articles/biotech-investor-alex-karnal-glp-162429520.html), 2026-04
+
+> This is a class of medicines that will easily be in excess of $100 billion a year in revenue.
+
+**How they think**, [Biotech Investor Alex Karnal: GLP-1 Drugs Signal 'Trillion-Dollar...](https://finance.yahoo.com/sectors/healthcare/articles/biotech-investor-alex-karnal-glp-162429520.html), 2026-04
+
+> the first commercial proof that we are ready for what I think we're gonna look back on in time as a once-in-a-lifetime trillion-dollar revolution in all of public health.
+
+**How they analyse a company**, [Brian Kreiter & Alex Karnal — Leadership Matters](https://www.leadershipmattersshow.com/episodes/alex-karnal-brian-kreiter)
+
+> How do you bring together people that have so many different skill sets and backgrounds to be able to do something that you probably couldn't do alone?
+
+**How they analyse a company**, [Brian Kreiter & Alex Karnal — Leadership Matters](https://www.leadershipmattersshow.com/episodes/alex-karnal-brian-kreiter)
+
+> And then huge thanks to everything I was able to gain from my time at Hopkins — it really gave me the academic preparation to marry with all the real world experience that I was developing, going paper to paper and medicine to medicine.
+
+**How they analyse a company**, [Brian Kreiter & Alex Karnal — Leadership Matters](https://www.leadershipmattersshow.com/episodes/alex-karnal-brian-kreiter)
+
+> That's a company that we have backed in lots of different ways, from participating in equity financings that they've done. There was a period of time when the capital markets were really difficult for life science companies, in the 2022 to 2024 time period, and capital markets almost were essentially closed. In that period of time, the company needed capital to bridge their growth strategy to continue getting this into the hands of more and more people. In that situation, when the public capital markets were closed, we showed up with a direct structured financing to help really bridge them to a time period when the capital markets would open, and when they could do a financing at better terms for them.
+
+**How they analyse a company**, [Brian Kreiter & Alex Karnal — Leadership Matters](https://www.leadershipmattersshow.com/episodes/alex-karnal-brian-kreiter)
+
+> That solved the problem for them, because they needed capital, and we had it. And it was a great win for our investors, because we were able to get an outsized return for the type of risks that we thought we were taking.
+
+**How they analyse a company**, [Brian Kreiter & Alex Karnal — Leadership Matters](https://www.leadershipmattersshow.com/episodes/alex-karnal-brian-kreiter)
+
+> One on the other extreme is one that is now beginning as an idea on a napkin, and is a medicine that we think should exist but doesn't. This is a medicine that we think might potentially be a cure for multiple myeloma that could be broadly distributed to any cancer patient that shows up really in any hospital system.
+
+**How they analyse a company**, [Brian Kreiter & Alex Karnal — Leadership Matters](https://www.leadershipmattersshow.com/episodes/alex-karnal-brian-kreiter)
+
+> The best way to go about solving it as quickly as possible with the most rational amount of capital, the highest probability of success, is in partnership with Lila Sciences and using their AI-driven science factories.
+
+**Mistakes and lessons**, [Brian Kreiter & Alex Karnal — Leadership Matters](https://www.leadershipmattersshow.com/episodes/alex-karnal-brian-kreiter)
+
+> Despite the fact that my dad didn't have much major success as an entrepreneur, what I really learned from him was resilience. I saw that no matter what the world sort of threw at him, he just kept on going.
+
+**Mistakes and lessons**, [Brian Kreiter & Alex Karnal — Leadership Matters](https://www.leadershipmattersshow.com/episodes/alex-karnal-brian-kreiter)
+
+> My mom taught me something that I really carry in my core, and as a big part of my values today, and my wife and I are trying real hard to share with our daughters, which is this idea that we never quit, we always commit, and if you do that, we can pretty much overcome everything. That fits remarkably well with innovation — medicines, devices, diagnostics, technology in general.
+
+**People and books**, [Brian Kreiter & Alex Karnal — Leadership Matters](https://www.leadershipmattersshow.com/episodes/alex-karnal-brian-kreiter)
+
+> I didn't know that because I was growing up, but I'm really grateful to both my parents — my dad for the resilience and my mom for the optimism to keep on going in the fight.
+
+**People and books**, [Brian Kreiter & Alex Karnal — Leadership Matters](https://www.leadershipmattersshow.com/episodes/alex-karnal-brian-kreiter)
+
+> Maybe one thing I would just say is, embrace the uncertainty. A lot of times — I think Ken Stanley has this phrase, "greatness can't always be planned."
+
+## Facts
+
+- Snider was a pharmaceutical analyst at Kidder Peabody and then a managing director at Tiger Management, making Deerfield a Tiger Cub fund. ([Deerfield Management — Wikipedia](https://en.wikipedia.org/wiki/Deerfield_Management))
+- Snider was a managing director at Tiger Management before founding Deerfield Management. ([In Memory of Davidson Trustee Arnold Snider '66](https://inmemoriam.davidson.edu/2014/01/arnold-snider-66/), 2014-01)
+- Alex Karnal received a B.S. from MIT and an M.S. from Johns Hopkins University. ([Brian Kreiter & Alex Karnal — Leadership Matters](https://www.leadershipmattersshow.com/episodes/alex-karnal-brian-kreiter))
+- Earlier in his career Alex Karnal was a member of Merrill Lynch's Global Equity Linked Products Group and its Capital Markets team. ([Brian Kreiter & Alex Karnal — Leadership Matters](https://www.leadershipmattersshow.com/episodes/alex-karnal-brian-kreiter))
+- Alex Karnal is Chief Investment Officer, Partner and Co-Founder of Braidwell and leads its investment team. ([Brian Kreiter & Alex Karnal — Leadership Matters](https://www.leadershipmattersshow.com/episodes/alex-karnal-brian-kreiter))
+- Alex Karnal was the first in his family to attend college and went to MIT. ([Brian Kreiter & Alex Karnal — Leadership Matters](https://www.leadershipmattersshow.com/episodes/alex-karnal-brian-kreiter))
+- Alex Karnal grew up in Bricktown, New Jersey. ([Brian Kreiter & Alex Karnal — Leadership Matters](https://www.leadershipmattersshow.com/episodes/alex-karnal-brian-kreiter))
+- Alex Karnal co-founded and served as chairman of The Institute for Life Changing Medicines, a nonprofit developing medicines for less common, life-threatening diseases. ([Brian Kreiter & Alex Karnal — Leadership Matters](https://www.leadershipmattersshow.com/episodes/alex-karnal-brian-kreiter))
+- Alex Karnal is a co-founder of the life science investment firm Braidwell. ([Brian Kreiter & Alex Karnal — Leadership Matters](https://www.leadershipmattersshow.com/episodes/alex-karnal-brian-kreiter))
+- Flynn joined Deerfield in 2000 and runs the firm. ([LEADERS Interview with James Flynn, Managing Partner, Deerfield](https://www.leadersmag.com/issues/2022.3_Jul/Purpose/LEADERS_James_Flynn_Deerfield.html), 2022-07)
+- Before Deerfield he was a top ranked analyst at Furman Selz covering pharmaceutical and medical device companies. ([LEADERS Interview with James Flynn, Managing Partner, Deerfield](https://www.leadersmag.com/issues/2022.3_Jul/Purpose/LEADERS_James_Flynn_Deerfield.html), 2022-07)
+- He served as Vice President of Corporate Development of Alpharma Inc. ([LEADERS Interview with James Flynn, Managing Partner, Deerfield](https://www.leadersmag.com/issues/2022.3_Jul/Purpose/LEADERS_James_Flynn_Deerfield.html), 2022-07)
+- He began his healthcare investing career at Kidder, Peabody & Co., becoming a senior analyst covering specialty pharmaceuticals. ([LEADERS Interview with James Flynn, Managing Partner, Deerfield](https://www.leadersmag.com/issues/2022.3_Jul/Purpose/LEADERS_James_Flynn_Deerfield.html), 2022-07)
+- He holds a BS from the University of Michigan and an MS in biotechnology from Johns Hopkins. ([LEADERS Interview with James Flynn, Managing Partner, Deerfield](https://www.leadersmag.com/issues/2022.3_Jul/Purpose/LEADERS_James_Flynn_Deerfield.html), 2022-07)
+- He took over leadership of Deerfield in 2005. ([LEADERS Interview with James Flynn, Managing Partner, Deerfield](https://www.leadersmag.com/issues/2022.3_Jul/Purpose/LEADERS_James_Flynn_Deerfield.html), 2022-07)
+- Andrew ElBardissi is a partner on Deerfield Management's medical technologies team. ([Deerfield Management On Fund Building, Philanthropy, And Optimism...](https://insights.citeline.com/IV146700/Deerfield-Management-On-Fund-Building-Philanthropy-And-Optimism-For-The-Future/))
+- Flynn is Deerfield's president and managing partner. ([Deerfield's Jim Flynn on CRISPR, and that $550M new fund](https://medcitynews.com/2015/07/deerfield-management-crispr/), 2015-07)
+- Flynn has spent the last 15 years running Deerfield. ([Imagining the New Frontier of Health Care Research on Park Avenue...](https://commercialobserver.com/2020/02/jim-flynn-deerfield-345-park-avenue-south-medical-research/), 2020-02)
+- Flynn is 54, goes by Jim, and lives in Tribeca. ([Imagining the New Frontier of Health Care Research on Park Avenue...](https://commercialobserver.com/2020/02/jim-flynn-deerfield-345-park-avenue-south-medical-research/), 2020-02)
+- Flynn studied science and economics at the University of Michigan. ([Imagining the New Frontier of Health Care Research on Park Avenue...](https://commercialobserver.com/2020/02/jim-flynn-deerfield-345-park-avenue-south-medical-research/), 2020-02)
+- Flynn started as an assistant to Kidder Peabody's biotech analyst and was then promoted to investment analyst specializing in health care. ([Imagining the New Frontier of Health Care Research on Park Avenue...](https://commercialobserver.com/2020/02/jim-flynn-deerfield-345-park-avenue-south-medical-research/), 2020-02)
+- Flynn became VP of corporate development for a roughly 2,000-employee pharma company. ([Imagining the New Frontier of Health Care Research on Park Avenue...](https://commercialobserver.com/2020/02/jim-flynn-deerfield-345-park-avenue-south-medical-research/), 2020-02)
+- Deerfield's founder, whom Flynn knew from Kidder Peabody, recruited him and later asked him to run the firm upon retiring. ([Imagining the New Frontier of Health Care Research on Park Avenue...](https://commercialobserver.com/2020/02/jim-flynn-deerfield-345-park-avenue-south-medical-research/), 2020-02)
+- Karnal spent 20 years building and backing biotech companies. ([Biotech Investor Alex Karnal: GLP-1 Drugs Signal 'Trillion-Dollar...](https://finance.yahoo.com/sectors/healthcare/articles/biotech-investor-alex-karnal-glp-162429520.html), 2026-04)
+- Flynn joined Deerfield in 2000 and later became CEO. ([Deerfield Management — Wikipedia](https://en.wikipedia.org/wiki/Deerfield_Management))
+- Snider formally retired from Deerfield in 2005. ([Deerfield Management — Wikipedia](https://en.wikipedia.org/wiki/Deerfield_Management))
+- Konstantinos Aprilakis is a Partner on the Investment team working in Therapeutics. ([Deerfield — Team](https://deerfield.com/team))
+- Brian Bizoza is a Partner on the Investment team in Therapeutics and Portfolio Oversight. ([Deerfield — Team](https://deerfield.com/team))
+- Andrew ElBardissi is a Partner on the Investment team in Medical Technologies, with Portfolio Oversight and Private Investment Process Oversight. ([Deerfield — Team](https://deerfield.com/team))
+- Snider received an M.B.A. from the Darden School of Business at the University of Virginia. ([In Memory of Davidson Trustee Arnold Snider '66](https://inmemoriam.davidson.edu/2014/01/arnold-snider-66/), 2014-01)
+- Deerfield historically launched about two companies per year from the ground up. ([Deerfield's Jim Flynn on CRISPR, and that $550M new fund](https://medcitynews.com/2015/07/deerfield-management-crispr/), 2015-07)
+- With the new fund Deerfield wants to launch between six and 10 new startups per year. ([Deerfield's Jim Flynn on CRISPR, and that $550M new fund](https://medcitynews.com/2015/07/deerfield-management-crispr/), 2015-07)
+- A book associated with Alex Karnal's thinking is Why Greatness Cannot be Planned: The Myth of the Objective, by Ken Stanley and Joel Lehman. ([Brian Kreiter & Alex Karnal — Leadership Matters](https://www.leadershipmattersshow.com/episodes/alex-karnal-brian-kreiter))
+- Alex Karnal was a partner, managing director and co-portfolio manager at Deerfield Management from 2005 until 2021. ([Brian Kreiter & Alex Karnal — Leadership Matters](https://www.leadershipmattersshow.com/episodes/alex-karnal-brian-kreiter))
+- Jim Flynn created the academic/mentorship environment at Deerfield that Alex Karnal experienced in his early days there. ([Brian Kreiter & Alex Karnal — Leadership Matters](https://www.leadershipmattersshow.com/episodes/alex-karnal-brian-kreiter))
+- Jim Flynn is associated with Deerfield (Deerfield Associates). ([Brian Kreiter & Alex Karnal — Leadership Matters](https://www.leadershipmattersshow.com/episodes/alex-karnal-brian-kreiter))
+- Braidwell had operated for about five years at the time of the interview. ([Brian Kreiter & Alex Karnal — Leadership Matters](https://www.leadershipmattersshow.com/episodes/alex-karnal-brian-kreiter))
+- Braidwell began building its company-building platform, Braidwell Labs, in 2022. ([Brian Kreiter & Alex Karnal — Leadership Matters](https://www.leadershipmattersshow.com/episodes/alex-karnal-brian-kreiter))
+- Braidwell provided iRhythm a direct structured financing when public capital markets were closed in the 2022 to 2024 period. ([Brian Kreiter & Alex Karnal — Leadership Matters](https://www.leadershipmattersshow.com/episodes/alex-karnal-brian-kreiter))
+- Braidwell partnered with Lila Sciences to develop a potential multiple myeloma medicine using AI-driven science factories. ([Brian Kreiter & Alex Karnal — Leadership Matters](https://www.leadershipmattersshow.com/episodes/alex-karnal-brian-kreiter))
+- Deerfield was founded in 1994. ([LEADERS Interview with James Flynn, Managing Partner, Deerfield](https://www.leadersmag.com/issues/2022.3_Jul/Purpose/LEADERS_James_Flynn_Deerfield.html), 2022-07)
+- Deerfield is an investment management firm advancing healthcare through investment, information, and philanthropy. ([LEADERS Interview with James Flynn, Managing Partner, Deerfield](https://www.leadersmag.com/issues/2022.3_Jul/Purpose/LEADERS_James_Flynn_Deerfield.html), 2022-07)
+- Deerfield expanded its investment capabilities to include venture and private structured financings. ([LEADERS Interview with James Flynn, Managing Partner, Deerfield](https://www.leadersmag.com/issues/2022.3_Jul/Purpose/LEADERS_James_Flynn_Deerfield.html), 2022-07)
+- The Deerfield Foundation was created in 2006. ([LEADERS Interview with James Flynn, Managing Partner, Deerfield](https://www.leadersmag.com/issues/2022.3_Jul/Purpose/LEADERS_James_Flynn_Deerfield.html), 2022-07)
+- Deerfield has approximately 20 research collaborations that can publish. ([LEADERS Interview with James Flynn, Managing Partner, Deerfield](https://www.leadersmag.com/issues/2022.3_Jul/Purpose/LEADERS_James_Flynn_Deerfield.html), 2022-07)
+- Deerfield is a healthcare and biotech firm investing across private and public markets. ([James Flynn on Horizon & Valeant Pharma: Invest For Kids Chicago...](https://www.marketfolly.com/2015/11/james-flynn-on-horizon-valeant-pharma.html), 2015-11)
+- Deerfield Management controls more than $13bn of its clients' money. ([Deerfield Management On Fund Building, Philanthropy, And Optimism...](https://insights.citeline.com/IV146700/Deerfield-Management-On-Fund-Building-Philanthropy-And-Optimism-For-The-Future/))
+- Deerfield Management is a healthcare-focused investment firm covering pharmaceutical, biotech, medical device and healthcare services sectors. ([Deerfield Management On Fund Building, Philanthropy, And Optimism...](https://insights.citeline.com/IV146700/Deerfield-Management-On-Fund-Building-Philanthropy-And-Optimism-For-The-Future/))
+- Deerfield has existed since 1994. ([Deerfield's Jim Flynn on CRISPR, and that $550M new fund](https://medcitynews.com/2015/07/deerfield-management-crispr/), 2015-07)
+- Deerfield invests across biotech, medical device, health services and healthcare IT. ([Deerfield's Jim Flynn on CRISPR, and that $550M new fund](https://medcitynews.com/2015/07/deerfield-management-crispr/), 2015-07)
+- Deerfield announced a new $550 million healthcare fund directing profits to charity. ([Deerfield's Jim Flynn on CRISPR, and that $550M new fund](https://medcitynews.com/2015/07/deerfield-management-crispr/), 2015-07)
+- The new fund focuses on seed and early stage investment in genetic diseases, cancer and orphan conditions. ([Deerfield's Jim Flynn on CRISPR, and that $550M new fund](https://medcitynews.com/2015/07/deerfield-management-crispr/), 2015-07)
+- The new fund is a 12-year fund Flynn expects fully committed in three or four years. ([Deerfield's Jim Flynn on CRISPR, and that $550M new fund](https://medcitynews.com/2015/07/deerfield-management-crispr/), 2015-07)
+- Deerfield has invested in about a half dozen gene therapy companies, including AveXis. ([Deerfield's Jim Flynn on CRISPR, and that $550M new fund](https://medcitynews.com/2015/07/deerfield-management-crispr/), 2015-07)
+- Deerfield paid $345 million for 345 Park Avenue South. ([Imagining the New Frontier of Health Care Research on Park Avenue...](https://commercialobserver.com/2020/02/jim-flynn-deerfield-345-park-avenue-south-medical-research/), 2020-02)
+- Deerfield operates several funds focused on health care and pharmaceutical research. ([Imagining the New Frontier of Health Care Research on Park Avenue...](https://commercialobserver.com/2020/02/jim-flynn-deerfield-345-park-avenue-south-medical-research/), 2020-02)
+- Alex Karnal is co-founder and CIO of Braidwell, a life sciences investment firm. ([Biotech Investor Alex Karnal: GLP-1 Drugs Signal 'Trillion-Dollar...](https://finance.yahoo.com/sectors/healthcare/articles/biotech-investor-alex-karnal-glp-162429520.html), 2026-04)
+- Deerfield was founded in 1994 by Arnold Snider with $17 million in equity. ([Deerfield Management — Wikipedia](https://en.wikipedia.org/wiki/Deerfield_Management))
+- Deerfield had about US$15 billion in AUM as of March 2023. ([Deerfield Management — Wikipedia](https://en.wikipedia.org/wiki/Deerfield_Management))
+- Deerfield had been profitable for the last five years as of February 2019, with four of them double-digit gains and an 11% return for 2018. ([Deerfield Management — Wikipedia](https://en.wikipedia.org/wiki/Deerfield_Management))
+- Deerfield's assets under management fell 15% by June from the start of the insider trading prosecution. ([Deerfield Management — Wikipedia](https://en.wikipedia.org/wiki/Deerfield_Management))
+- Snider founded Deerfield Management and served as general partner until his retirement. ([In Memory of Davidson Trustee Arnold Snider '66](https://inmemoriam.davidson.edu/2014/01/arnold-snider-66/), 2014-01)
+- Deerfield is a New York-based hedge fund focused on health care and life sciences companies. ([In Memory of Davidson Trustee Arnold Snider '66](https://inmemoriam.davidson.edu/2014/01/arnold-snider-66/), 2014-01)
+- Flynn is managing partner at Deerfield Management. ([James Flynn - Commercial Observer Power Series profile](https://commercialobserver.com/power-series/player/james-flynn/))
+- Deerfield has investments in 300 health care companies. ([James Flynn - Commercial Observer Power Series profile](https://commercialobserver.com/power-series/player/james-flynn/))
+
+## Sources
+
+1. [The Trillion-Dollar Health Revolution — Alex Karnal (Invest Like...](https://colossus.com/episode/trillion-dollar-health-revolution/), transcript, 2026-04
+2. [Jim Flynn — Building a Healthcare Investment Platform Across...](https://spoken.md/podcast/value-investing-with-legends-1459993408), transcript, 2026-06
+3. [Brian Kreiter & Alex Karnal — Leadership Matters](https://www.leadershipmattersshow.com/episodes/alex-karnal-brian-kreiter), transcript, unknown
+4. [LEADERS Interview with James Flynn, Managing Partner, Deerfield](https://www.leadersmag.com/issues/2022.3_Jul/Purpose/LEADERS_James_Flynn_Deerfield.html), interview, 2022-07
+5. [James Flynn on Horizon & Valeant Pharma: Invest For Kids Chicago...](https://www.marketfolly.com/2015/11/james-flynn-on-horizon-valeant-pharma.html), talk, 2015-11
+6. [Deerfield Management On Fund Building, Philanthropy, And Optimism...](https://insights.citeline.com/IV146700/Deerfield-Management-On-Fund-Building-Philanthropy-And-Optimism-For-The-Future/), interview, unknown
+7. [Deerfield's Jim Flynn on CRISPR, and that $550M new fund](https://medcitynews.com/2015/07/deerfield-management-crispr/), article, 2015-07
+8. [Imagining the New Frontier of Health Care Research on Park Avenue...](https://commercialobserver.com/2020/02/jim-flynn-deerfield-345-park-avenue-south-medical-research/), article, 2020-02
+9. [Biotech Investor Alex Karnal: GLP-1 Drugs Signal 'Trillion-Dollar...](https://finance.yahoo.com/sectors/healthcare/articles/biotech-investor-alex-karnal-glp-162429520.html), article, 2026-04
+10. [Deerfield Management — Wikipedia](https://en.wikipedia.org/wiki/Deerfield_Management), article, unknown
+11. [Deerfield — Team](https://deerfield.com/team), firm, unknown
+12. [In Memory of Davidson Trustee Arnold Snider '66](https://inmemoriam.davidson.edu/2014/01/arnold-snider-66/), article, 2014-01
+13. [James Flynn - Commercial Observer Power Series profile](https://commercialobserver.com/power-series/player/james-flynn/), article, unknown

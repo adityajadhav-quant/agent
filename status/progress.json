@@ -67,5 +67,41 @@
     "removed_by_check": 0,
     "removed_by_review": 0,
     "chunks_not_read": 0
+  },
+  "discovery-capital-management": {
+    "attempts": 0,
+    "state": "done",
+    "finished": "2026-12-09",
+    "people": 5,
+    "sources": 15,
+    "quotes": 55,
+    "facts": 68,
+    "removed_by_check": 0,
+    "removed_by_review": 0,
+    "chunks_not_read": 0
+  },
+  "egerton-capital": {
+    "attempts": 0,
+    "state": "done",
+    "finished": "2026-12-09",
+    "people": 6,
+    "sources": 14,
+    "quotes": 141,
+    "facts": 121,
+    "removed_by_check": 0,
+    "removed_by_review": 1,
+    "chunks_not_read": 0
+  },
+  "deerfield-management": {
+    "attempts": 0,
+    "state": "done",
+    "finished": "2026-12-09",
+    "people": 11,
+    "sources": 13,
+    "quotes": 48,
+    "facts": 65,
+    "removed_by_check": 1,
+    "removed_by_review": 0,
+    "chunks_not_read": 0
   }
 }
