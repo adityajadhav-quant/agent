@@ -211,5 +211,17 @@
     "removed_by_check": 0,
     "removed_by_review": 0,
     "chunks_not_read": 0
+  },
+  "alpha-wave-global": {
+    "attempts": 0,
+    "state": "done",
+    "finished": "2026-12-10",
+    "people": 4,
+    "sources": 20,
+    "quotes": 101,
+    "facts": 118,
+    "removed_by_check": 0,
+    "removed_by_review": 0,
+    "chunks_not_read": 0
   }
 }
