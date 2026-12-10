@@ -175,5 +175,41 @@
     "removed_by_check": 0,
     "removed_by_review": 2,
     "chunks_not_read": 0
+  },
+  "srs-investment-management": {
+    "attempts": 0,
+    "state": "done",
+    "finished": "2026-12-10",
+    "people": 2,
+    "sources": 11,
+    "quotes": 1,
+    "facts": 53,
+    "removed_by_check": 0,
+    "removed_by_review": 0,
+    "chunks_not_read": 0
+  },
+  "tybourne-capital": {
+    "attempts": 0,
+    "state": "done",
+    "finished": "2026-12-10",
+    "people": 3,
+    "sources": 24,
+    "quotes": 7,
+    "facts": 97,
+    "removed_by_check": 0,
+    "removed_by_review": 0,
+    "chunks_not_read": 0
+  },
+  "sylebra-capital": {
+    "attempts": 0,
+    "state": "done",
+    "finished": "2026-12-10",
+    "people": 3,
+    "sources": 15,
+    "quotes": 25,
+    "facts": 98,
+    "removed_by_check": 0,
+    "removed_by_review": 0,
+    "chunks_not_read": 0
   }
 }
