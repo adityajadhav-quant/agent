@@ -64,6 +64,11 @@ THIN_SOURCES = 8            # fewer readable sources than this after round 1: se
 MAX_SOURCES = 40            # cap on saved sources per fund
 PER_PERSON = 3              # people with fewer sources than this get a targeted search
 MIN_QUOTES = 5              # people with fewer checked quotes than this get one more search
+FIX_MAX_WORDS = 4000        # briefs longer than this are not rewritten to fix quote rules:
+                            # the rewrite runs out of output and loses the brief, so the
+                            # offending lines are removed instead
+FIX_MIN_KEPT = 0.8          # a fix that comes back with less than this share of the words
+                            # has lost the brief rather than corrected it, and is discarded
 CHUNK_CHARS = 40000         # source text sent to the extractor per call
 CONTEXT_CHARS = 700         # characters kept on each side of a quote as its context
 SECTIONS = ["tiger", "background", "philosophy", "process", "lessons", "influences", "firm"]
@@ -837,12 +842,25 @@ def assemble(name, people, quotes, facts, by_id):
         "assemble", WRITER_MODEL, 3, fallback=RESEARCH_MODEL))
     found = problems(brief, quotes, facts)
     if found:
-        log(f"  {len(found)} problems in the brief; asking for one fix")
-        listed = "\n".join(f"- {msg}" for _, msg in found[:60])
-        brief = first_heading(ask_claude(
-            FIX_PROMPT.format(name=name, problems=listed, quotes=q_text, facts=f_text, brief=brief),
-            "fix", WRITER_MODEL, 3, fallback=RESEARCH_MODEL))
-        found = problems(brief, quotes, facts)
+        words = len(brief.split())
+        if words > FIX_MAX_WORDS:
+            # The fix pass re-emits the whole brief. Past a few thousand words it runs out of
+            # output and saves a fragment, so the lines are removed below instead.
+            log(f"  {len(found)} problems in a {words}-word brief: too long to rewrite safely, "
+                f"removing those lines instead")
+        else:
+            log(f"  {len(found)} problems in the brief; asking for one fix")
+            listed = "\n".join(f"- {msg}" for _, msg in found[:60])
+            fixed = first_heading(ask_claude(
+                FIX_PROMPT.format(name=name, problems=listed, quotes=q_text, facts=f_text,
+                                  brief=brief),
+                "fix", WRITER_MODEL, 3, fallback=RESEARCH_MODEL))
+            if len(fixed.split()) < FIX_MIN_KEPT * words:
+                log(f"  the fix came back {len(fixed.split())} words against {words}: keeping "
+                    f"the original brief and removing the failing lines instead")
+            else:
+                brief = fixed
+                found = problems(brief, quotes, facts)
     for _, msg in found:
         log(f"  removed: {msg}")
     return remove_lines(brief, {n for n, _ in found}), len(found)
