@@ -119,12 +119,12 @@
   "pantera-capital": {
     "attempts": 0,
     "state": "done",
-    "finished": "2026-12-09",
-    "people": 8,
-    "sources": 30,
-    "quotes": 329,
-    "facts": 264,
-    "removed_by_check": 3,
+    "finished": "2026-12-10",
+    "people": 6,
+    "sources": 29,
+    "quotes": 321,
+    "facts": 276,
+    "removed_by_check": 48,
     "removed_by_review": 1,
     "chunks_not_read": 0
   },
